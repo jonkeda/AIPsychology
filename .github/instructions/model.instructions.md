@@ -108,7 +108,7 @@ Keep this order consistent across stages within a version. Different versions ma
 The model is descriptive, not empirical — but every claim should be at least **plausibly falsifiable in principle**.
 
 - Avoid claims that are tautological or that explain every outcome post-hoc.
-- When a claim rests on a known body of work (e.g., cognitive dissonance, self-efficacy, Technology Acceptance Model), name it inline with a one-sentence gloss. No formal citations, no bibliography.
+- When a claim rests on a known body of work (e.g., cognitive dissonance, self-efficacy, Technology Acceptance Model), name it inline with a one-sentence gloss. No formal citations, no bibliography. Exception from Version 8 on: sources are cited with links in one separate evidence file per version (`Evidence8.md`), and nowhere else.
 - Mark genuinely speculative material as such ("This is hypothesized, not observed:" or similar).
 
 ## Formatting

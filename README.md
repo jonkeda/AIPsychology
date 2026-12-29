@@ -4,11 +4,23 @@
 
 A descriptive model of how knowledge workers and creatives psychologically adapt to AI — covering identity dynamics, emotional response, delegation depth, social context, and external disruption.
 
+## Version 8 (newest, draft)
+
+**[Start here → Model8.md](.my/Model/v8/Model8.md)**
+
+Version 8 is a shorter rewrite: 8 states, 3 ways out and 3 factors, in plain language.
+
+| File | Purpose |
+|------|---------|
+| [Model8.md](.my/Model/v8/Model8.md) | The states, the factors and the limits |
+| [Helping8.md](.my/Model/v8/Helping8.md) | What helps people move on, and what backfires |
+| [Evidence8.md](.my/Model/v8/Evidence8.md) | What is supported by research, what is a guess, and the sources |
+
 ## The Model (V6)
 
 **[Start here → Model6.md](.my/Model/v6/Model/Model6.md)**
 
-V6 is the current version. It is a descriptive-first rewrite of V5, split into per-state files with mermaid diagrams. Read `Model6.md` first — it is self-contained in about five minutes and links to everything else.
+V6 is the last fully reviewed version. It is a descriptive-first rewrite of V5, split into per-state files with mermaid diagrams. Read `Model6.md` first — it is self-contained in about five minutes and links to everything else.
 
 ### States
 
@@ -66,6 +78,7 @@ A single-page app (no tracking, no data sent anywhere) that helps you — or you
 
 ## Earlier versions
 
+- [**V7 design drafts**](.my/Model/v7/Design/00-index.md) — design documents and plans, never finished as a model. V8 was built from them.
 - [**V5**](.my/Model/v5/Model5.md) — frozen; the source V6 was built from.
 - [**V5 → V6 implementation plan**](.my/Model/v5/V5V6/00-Plan-Overview.md) — all 10 planning slices documenting what changed and why.
 - [**V5 reviews**](.my/Model/v5/Reviews/) — 12 critical reviews of V5 that informed V6.
