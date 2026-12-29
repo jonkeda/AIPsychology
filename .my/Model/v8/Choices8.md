@@ -6,7 +6,7 @@ Some of these choices rest on research. Others are judgements about values or ab
 
 ## What "better" means
 
-**The choice:** a state is better when it is sustainable and freely chosen.
+**The choice:** a state is better when it is sustainable, freely chosen and worthwhile.
 
 Everything else depends on this. Without a definition, "a better state" quietly comes to mean "more AI". There are at least seven other ways to define it.
 
@@ -24,11 +24,13 @@ Everything else depends on this. Without a definition, "a better state" quietly 
 
 **Good for others.** Colleagues, customers and society benefit too. This can clash with what is good for the person, and the model would then have to choose between them.
 
-**Why these two.** They protect the person, whatever they decide about AI. They also apply to every state, including Values Refusal and Not Using. The need for some freedom at work is a central idea in research on motivation [41]. "Sustainable" fits the research on burnout, in which lasting high demands lead to exhaustion [13].
+**Why these three.** The first two protect the person, whatever they decide about AI. "Sustainable" fits the research on burnout, in which lasting high demands lead to exhaustion [13]. Freedom at work is a central idea in research on motivation [41].
 
-**The strongest objection.** Both mostly describe the absence of harm. Someone can choose a way of working, keep it up for years and still find it empty.
+On their own, those two mostly describe the absence of harm. Someone can choose a way of working, keep it up for years and still find it empty. "Worthwhile" fills that gap. It brings growth, meaning, enjoyment and better work into the definition without forcing any of them on anyone, because the person decides what counts.
 
-**Still open: a third criterion.** *Worthwhile* would mean that the state gives the person something they value, such as growth, meaning, enjoyment or better work. The person decides what counts. It would answer the objection and give gains a firmer place in the model. The price is that "better" becomes harder to judge from outside. The model does not include it at present.
+All three apply to every state. Someone in Values Refusal can find it worthwhile to work by their principles, and someone in Not Using can love their work as it is.
+
+**The strongest objection.** "Worthwhile" cannot be judged from outside, and people can fool themselves. Someone in Overuse may call it worthwhile while their skills fade. That is why it never stands alone: the state also has to be sustainable and freely chosen. The three can still pull in different directions, and the model does not say which one should win. That is up to the person.
 
 ## A state belongs to one kind of work
 

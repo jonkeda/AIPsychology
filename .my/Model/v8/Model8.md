@@ -13,7 +13,7 @@ The model is a set of well-grounded guesses, not a tested theory. [The evidence 
 
 ## What "better" means here
 
-A state is better when it is **sustainable** and **freely chosen**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked.
+A state is better when it is **sustainable**, **freely chosen** and **worthwhile**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked. Worthwhile means that this way of working gives them something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI, and only the person can say what counts.
 
 It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement by the author, not a research finding. [Other definitions](Choices8.md#what-better-means) are possible.
 
@@ -168,7 +168,7 @@ A setback usually follows an event: a new model suddenly does much more, a famil
 
 ## How to use the model
 
-- **For yourself:** pick one kind of work and see which state sounds like you. If it is sustainable and freely chosen, nothing needs to change.
+- **For yourself:** pick one kind of work and see which state sounds like you. If it is sustainable, freely chosen and worthwhile, nothing needs to change.
 - **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 - **For a team:** look at conditions, not people. Ask about barriers, checking, time to practise and whether people can say no.
 

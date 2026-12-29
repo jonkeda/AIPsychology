@@ -13,10 +13,13 @@ The model describes how people respond when AI enters their work, both when it t
 
 ## What "better" means here
 
-A state is better when it is **sustainable** and **freely chosen**. It is not better because it involves more AI.
+A state is better when it is **sustainable**, **freely chosen** and **worthwhile**. It is not better because it involves more AI.
 
 - **Sustainable** means the person could go on like this for a year without harm to their health, skill or standards.
 - **Freely chosen** means the person could do it differently, without being punished and without being blocked.
+- **Worthwhile** means that this way of working gives the person something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI. Someone who refuses AI may value working in line with their principles.
+
+Only the person can say what is worthwhile. A manager can ask, but not decide it for them.
 
 This is a value judgement by the author, not a research finding. It has a clear consequence: someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one.
 
@@ -314,7 +317,7 @@ A setback usually follows an event outside the person:
 
 ## How to use the model
 
-**For yourself:** pick one kind of work, read the states and see which one sounds like you. Then ask whether it is sustainable and freely chosen. If it is, nothing needs to change.
+**For yourself:** pick one kind of work, read the states and see which one sounds like you. Then ask whether it is sustainable, freely chosen and worthwhile. If it is, nothing needs to change.
 
 **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 

@@ -2,7 +2,7 @@
 
 This guide goes with [Model8.md](Model8.md). It covers what keeps people in a state, what tends to backfire, what may help and who can act.
 
-It is meant for someone reading about themselves as much as for a manager. "Better" means sustainable and freely chosen, not more AI. If a situation is already both, nothing has to change and nobody has to move. Often it is the conditions that need changing, not the person.
+It is meant for someone reading about themselves as much as for a manager. "Better" means sustainable, freely chosen and worthwhile, not more AI. If a situation is already all three, nothing has to change and nobody has to move. Often it is the conditions that need changing, not the person.
 
 ## How sure is this advice?
 
@@ -179,7 +179,7 @@ This guide gives no advice on moving someone out of this state. That is their de
 
 **What may help:**
 
-- Leave it alone if it is sustainable and freely chosen. *Follows from the definition of "better".*
+- Leave it alone if it is sustainable, freely chosen and worthwhile. *Follows from the definition of "better".*
 - If the person wants to move the line, make it a small test they can reverse. *Guess.*
 
 **You could:** check once in a while whether your line still sits where you want it.
