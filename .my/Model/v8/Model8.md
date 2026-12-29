@@ -175,7 +175,7 @@ The person is testing AI while protecting something. Failures count as proof. Su
 
 The person declines AI for reasons that do not depend on how well it works. Examples are the use of other people's work without consent, the effect on jobs or the cost to the environment.
 
-- **Recognise it by:** the objection also holds for work where the person has nothing to lose. If it only appears around their own craft, Guarded Evaluation may fit better. Both can be true at once.
+- **Recognise it by:** the objection also holds for work where the person has nothing to lose. If it only appears around their own craft, Guarded Evaluation or Scope Boundary may fit better. Two states can be true at once.
 - **Fine when:** it is the person's own choice and they can keep working without being punished. It can be a lasting, good outcome.
 - **Leads to:** often nowhere, and that is acceptable. It can lead to Calibrated Use if the concern is resolved, or to Guarded Evaluation if a threat to skill was underneath.
 
@@ -197,7 +197,7 @@ If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough.
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-The person has drawn a line: AI here, not there. The line sits around what makes the work theirs.
+The person has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, on enjoyment or on principle.
 
 - **Recognise it by:** asking what they would do if a better model came out for the part they keep. Someone with a Scope Boundary usually answers at once. Someone in Calibrated Use says they would test it.
 - **Fine when:** the line works and the person can live with it. It can last a whole career.
@@ -209,9 +209,9 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 The person's trust in AI roughly matches what AI can do. They use it where it helps, skip it where it does not, and adjust when the tools change. Trust is earned per tool, so a new tool has to be tested again.
 
-Calibrated Use can mean using AI a lot, a little or almost never. Someone who tested it fairly and found it no help in this work is here too. For others AI becomes part of who they are at work, because it lets them do things they could not do before.
+Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are at work, because it lets them do things they could not do before.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
 - **Leads to:** Overuse when volume outruns judgement. Burnout when the checking becomes too much. Back to Guarded Evaluation or Identity Shock when tools or conditions change sharply.
 
@@ -261,7 +261,7 @@ The person concludes, with evidence, that their work no longer has a viable plac
 
 > *"I stopped bothering with it."*
 
-The person used AI and stopped. Two questions show what kind of stop it was. Each is answered as low, medium or high:
+The person used AI and stopped. That can be a sound conclusion: they tried it and it did not help. Two questions show what kind of stop it was. Each is answered as low, medium or high:
 
 - **Practical:** how badly did the tool let them down?
 - **Emotional:** how much did pressure, threat or exhaustion play a part?
@@ -343,7 +343,7 @@ No list covers every case. Before using the model on someone, ask: **"If the mod
 
 A model that explains everything explains nothing. These results would count against it:
 
-- Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use.
+- Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use. A [first test](tests/Results8.md) used AI readers only.
 - People turn out to have one attitude to AI across all their work. The central idea would then fail.
 - People turn out to be in different states for the same work, depending only on the tool. The state would then belong to the tool and not to the work.
 - Identity stakes, measured beforehand, do not predict who has a hard time.

@@ -21,7 +21,7 @@ The table gives the status of each main claim in the model.
 | Identity stakes make the experience harder | **Guess** | Fits [3], [4], [5], [6] | Nobody has measured stakes first and followed people afterwards |
 | Status and enjoyment belong in identity stakes | **Reported** | [2], [3] | One study each |
 | People move both forwards and back | **Reported** | [5], [7] | [7] is short and small, and [5] did not follow individuals |
-| These eight states are the right ones | **Guess** | Similar patterns in [5] | The selection is the author's judgement |
+| These eight states are the right ones | **Guess** | Similar patterns in [5]. A [first test](tests/Results8.md) with five AI readers | The selection is the author's judgement. No people have been tested |
 | Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
@@ -87,7 +87,7 @@ Anyone who wants to test the model should start with these instead of inventing 
 
 ## First tests to run
 
-1. **Can readers tell the states apart?** Write short example cases, remove the names and ask several people to match them. A failure means states should be merged. A success proves little, because the cases come from the model itself.
+1. **Can readers tell the states apart?** Write short example cases, remove the names and ask several people to match them. A failure means states should be merged. A success proves little, because the cases come from the model itself. *Done once with AI readers instead of people: see [the results](tests/Results8.md). The [cases](tests/Cases8.md) can be reused with people.*
 2. **Does it help?** Give the model to about five people. Ask a month later whether they used it again without being asked, and whether they decided anything differently.
 3. **Does attitude really differ per kind of work?** Ask 20 to 30 people about three kinds of work each, one that is central to them and two that are not.
 
