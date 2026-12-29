@@ -1,8 +1,8 @@
 # AI Adaptation Model — Version 8
 
-This model describes how people respond when AI starts to do work they are good at. It names eight states a person can be in, three ways people leave, and three factors that make the experience lighter or heavier. It is written first for the person going through it, and second for managers who want to help.
+This model describes how people respond when AI starts to do work they are good at. It names eight states a person can be in, three ways people leave, and four factors: three that make the experience lighter or heavier, and one, barriers, that limits what a person can do at all. It is written first for the person going through it, and second for managers who want to help.
 
-The model is a set of well-grounded guesses, not a tested theory. Parts of it rest on established research and parts do not. [Evidence8.md](Evidence8.md) says which is which. [Helping8.md](Helping8.md) covers what helps people move on.
+The model is a set of well-grounded guesses, not a tested theory. Parts of it rest on established research and parts do not. [Evidence8.md](Evidence8.md) says which is which. [Helping8.md](Helping8.md) covers what helps people move on. Guarded Evaluation also has [its own page](states/GuardedEvaluation.md) with example cases, as a sample for the other states.
 
 ## Four ideas that carry the model
 
@@ -16,7 +16,7 @@ The model is a set of well-grounded guesses, not a tested theory. Parts of it re
 A state is better when it is **sustainable** and **freely chosen**. It is not better because it involves more AI.
 
 - **Sustainable** means the person could go on like this for a year without harm to their health, skill or standards.
-- **Freely chosen** means the person could do it differently without being punished.
+- **Freely chosen** means the person could do it differently, without being punished and without being blocked.
 
 This is a value judgement by the author, not a research finding. It has a clear consequence: someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one.
 
@@ -32,9 +32,9 @@ It fits less well, or not at all, for these groups:
 - **Physical and care work,** where the threat is to the job more than to the skill.
 - **AI as a companion or therapist.** That is a different subject.
 
-## Three factors
+## Four factors
 
-The factors do not decide which state a person is in. They change how strongly the state is felt and which moves are likely.
+The first three factors do not decide which state a person is in. They change how strongly the state is felt and which moves are likely. The fourth, barriers, works differently: it limits which states a person can reach at all.
 
 ### Identity stakes
 
@@ -78,6 +78,30 @@ Verification burden is how much of the work has become checking what AI produced
 
 At "too much", a person can approve work unread, lower the standard, refuse the volume or redesign the process. Only the last one solves the problem. The burden often comes from how work is organised, so it says nothing about the person's attitude.
 
+### Barriers
+
+A barrier is something outside the person's attitude that limits their use of AI.
+
+| Barrier | Examples |
+| --- | --- |
+| **Access** | No tool, no licence, no suitable device, not available in the person's language |
+| **Money and credits** | No budget, a plan that is too expensive, credits that run out halfway through the work |
+| **Rules** | Company policy, privacy law, client contracts, professional rules |
+| **Time and training** | No time to learn, nobody to ask |
+| **Disapproval** | Colleagues or clients who look down on people who use AI |
+
+Barriers matter in every state, not only at the start:
+
+- **Before use,** they hide what a person would choose. "I don't want to" and "I'm not able to" look the same from outside.
+- **During use,** they interrupt. Someone who runs out of credits may stop, ration what is left, switch tools or pay for it themselves.
+- **At the end,** they can force a stop that has nothing to do with how the person feels about AI.
+
+A barrier stops the use, not the reason behind it. To find the state, ask: **"What would you do if this barrier were gone tomorrow?"**
+
+Some people go around a barrier and use AI in secret. That is not a separate state. A person can hide Calibrated Use or Overuse. Hiding does add strain, and it means nobody can help or check the work.
+
+Not every barrier is bad. A sound privacy rule protects people. A limit on credits can make someone think about what is worth asking. The question is whether the barrier has a good reason, and whether the person knows that reason.
+
 ## The eight states
 
 The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead. The quotes are illustrations, not real interviews.
@@ -86,10 +110,13 @@ The states are described in the same order each time: how it sounds, what it is,
 
 > *"I haven't really tried it."*
 
-The person has not used AI for this work in any serious way. They may have opinions, but those have not been tested.
+The person has not used AI for this work in any serious way. They may have opinions, but those have not been tested. There are two kinds:
 
-- **Recognise it by:** no real use, and no strong need to defend that.
-- **Fine when:** AI has little to offer in this work, or the person has other priorities.
+- **Not wanting to:** the person could use AI and has not taken it up.
+- **Not able to:** a barrier is in the way.
+
+- **Recognise it by:** no real use, and no strong need to defend that. Ask about barriers before drawing conclusions.
+- **Fine when:** the person could use AI and has other priorities, or AI has little to offer in this work. Being blocked is not freely chosen, so it does not count as a good place yet.
 - **Leads to:** a first real encounter. That is an event, not a state: the first time AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. With low stakes and earlier experience they may go straight to Calibrated Use. When use is compulsory they may go straight to Overuse.
 
 Do not mistake Not Using for resistance. Nothing is being resisted.
@@ -178,6 +205,8 @@ There is always something that keeps it going, and usually more than one thing:
 - **Fine when:** it is a short phase of trying things out.
 - **Leads to:** Calibrated Use when the reason falls away. Burnout when the cost becomes too high.
 
+Running out of credits often does not end Overuse. It pauses it. The pause is informative: relief, mild annoyance and real unease point to different reasons. Running out is not proof of Overuse either, because a small plan runs out under sensible use too.
+
 ## Three ways out
 
 People can also stop. These are not failures, and none has to be final.
@@ -206,6 +235,8 @@ The person used AI and stopped. Two questions show what kind of stop it was. Eac
 - **Emotional:** how much did pressure, threat or exhaustion play a part?
 
 Disengagement can happen from any state. A person can return through Open Evaluation.
+
+Check for barriers first. Someone whose licence was withdrawn did not disengage. They were stopped, and may go straight back to their old state when access returns.
 
 ## How the states connect
 
@@ -246,7 +277,7 @@ Solid arrows are the moves the model expects to be common. Dotted arrows are exp
 A setback usually follows an event outside the person:
 
 - ⚡ A new model suddenly does much more in their field.
-- ⚡ A tool they relied on disappears, changes or becomes too expensive.
+- ⚡ A tool they relied on disappears, changes, becomes too expensive or gets a lower limit.
 - ⚡ AI use becomes compulsory or is tracked.
 - ⚡ A colleague overtakes them with AI.
 - ⚡ AI makes a serious mistake that they or others notice.
@@ -257,7 +288,7 @@ A setback usually follows an event outside the person:
 
 **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 
-**For a team:** look at conditions, not people. Ask how much checking there is, whether people can say no and whether they get time to practise.
+**For a team:** look at conditions, not people. Ask which barriers there are, how much checking there is, whether people can say no and whether they get time to practise.
 
 ### What it must not be used for
 
@@ -274,6 +305,7 @@ A model that explains everything explains nothing. These results would count aga
 - Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use.
 - People turn out to have one attitude to AI across all their work. The central idea would then fail.
 - Identity stakes, measured beforehand, do not predict who has a hard time.
+- Barriers explain nearly all of the difference between people. The states would then be unnecessary.
 - Hours of AI use predict exhaustion as well as verification burden does. That factor would then add nothing.
 
 ## Names in earlier versions

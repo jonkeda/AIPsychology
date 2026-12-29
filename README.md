@@ -8,11 +8,12 @@ A descriptive model of how knowledge workers and creatives psychologically adapt
 
 **[Start here → Model8.md](.my/Model/v8/Model8.md)**
 
-Version 8 is a shorter rewrite: 8 states, 3 ways out and 3 factors, in plain language.
+Version 8 is a shorter rewrite: 8 states, 3 ways out and 4 factors, in plain language.
 
 | File | Purpose |
 |------|---------|
 | [Model8.md](.my/Model/v8/Model8.md) | The states, the factors and the limits |
+| [Guarded Evaluation](.my/Model/v8/states/GuardedEvaluation.md) | Sample page for one state, with example cases |
 | [Helping8.md](.my/Model/v8/Helping8.md) | What helps people move on, and what backfires |
 | [Evidence8.md](.my/Model/v8/Evidence8.md) | What is supported by research, what is a guess, and the sources |
 

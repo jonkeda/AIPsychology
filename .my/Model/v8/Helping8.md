@@ -32,11 +32,50 @@ Most of this guide is still a guess. Treat it as something to try and watch, not
 | **Your manager** | Workload, targets, time to practise, whether "no" is safe |
 | **The organisation** | Tools, tracking, how much output must be checked, job security |
 
+## Barriers come first
+
+Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. In a Danish survey, workers named a need for training and employer restrictions most often as obstacles. Fear of being replaced was among the least mentioned. *Reported.*
+
+**What backfires:**
+
+- Treating a blocked person as unwilling. *Guess.*
+- Banning AI without offering an alternative. People who pay for AI themselves also report more unapproved use. *Reported, as a link and not as a cause.*
+
+**What may help** depends on the barrier. These are guesses unless marked:
+
+| Barrier | What to do | Who |
+| --- | --- | --- |
+| **Access** | Offer at least one approved tool to everyone whose work could use it | Organisation |
+| **Money and credits** | Make the limit and the remaining amount visible. Agree in advance what happens when it runs out | Organisation, manager |
+| **Rules** | Explain the reason. Say what is allowed, not only what is forbidden. Remove rules nobody can explain | Organisation |
+| **Time and training** | Give paid time to practise on real work | Manager |
+| **Disapproval** | Make it normal to say when AI was used and when it was not | Manager |
+
+Keep a barrier that has a good reason, and say what the reason is.
+
+### When credits run out
+
+Running out in the middle of a task is disruptive. In a survey of software engineers, about 30% had hit a limit. Some switched tools, some upgraded and some borrowed access from others. *Reported.*
+
+**You could:**
+
+- Notice your first reaction. Annoyance about lost time is ordinary. Relief may mean the pace was too high. Unease about working alone may point to the anxiety kind of Overuse. *Guess.*
+- Look at what used up the credits. Would you have asked all of it if each question had cost you something? *Guess.*
+- Decide beforehand which work deserves the credits, and keep some work that you do yourself. *Guess.*
+
+If most of it was worth asking, the plan is too small, and that is a budget question. If much of it was not, more credits will not solve the problem.
+
+**Managers:** more budget helps someone whose limit is too low for sensible use. It can make Overuse worse. Ask which it is. *Guess.*
+
+### When people use AI in secret
+
+Ask what they need before asking who broke the rule. Fear of punishment pushes use further out of sight. *Guess.* In one study, people who felt supported in using AI hid it less. *Reported.* A real breach, such as sharing client data, still has to be dealt with.
+
 ## State by state
 
 ### Not Using
 
-**What keeps people here:** no need, no time, no access, or no idea where to begin.
+**What keeps people here:** a barrier, or simply no need. If it is a barrier, start with [the section above](#barriers-come-first).
 
 **What backfires:** treating it as resistance. That creates a conflict where there was none. *Guess.*
 
@@ -68,15 +107,19 @@ Most of this guide is still a guess. Treat it as something to try and watch, not
 **What backfires:**
 
 - Calling it resistance. *Guess.*
+- Making people feel that their skills are out of date. Auditors who had just written about their weakest skills rated AI-based advice lower. *Reported.*
 - Piling on arguments. Facts do reach people in general, so this rarely makes things worse. But the problem here is not a lack of facts. *Guess.*
 
 **What may help:**
 
+- Recognise what the person is good at, in specific terms. Auditors who first wrote about their strongest skills no longer marked the advice down. *Reported.*
 - Ask the person to find the tool's limits, and use what they find. Their doubt is valuable. *Guess.*
 - Let them test on low-stakes work first. *Guess.*
 - Say clearly what will happen to their role, if you know. If you do not know, say so. *Reported: uncertainty was a common source of distress in one software company.*
 
 **You could:** ask yourself which result would change your mind. If the answer is "none", something other than quality is at stake.
+
+[The page on Guarded Evaluation](states/GuardedEvaluation.md) has example cases and more detail.
 
 ### Values Refusal
 
@@ -218,6 +261,8 @@ When a role truly requires skills a person does not have, treat that as a questi
 
 ## A short checklist for managers
 
+- [ ] Do I know which barriers my team has, and can I explain the ones we keep?
+- [ ] Does everyone know what to do when their credits run out?
 - [ ] Do I know how much time my team spends checking AI output?
 - [ ] Can people say no to AI for a task without explaining themselves?
 - [ ] Do we measure results instead of AI use?
