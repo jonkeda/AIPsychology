@@ -45,6 +45,7 @@ The same sentence, "I don't trust it", can come from very different places. This
 | **Values Refusal** | The objection stays the same however well AI works | "Suppose it were perfect. Would you use it then?" |
 | **Scope Boundary** | The person already uses AI and has settled on a line | "Which parts do you use it for?" |
 | **Calibrated Use** | The person can say when it works as well as when it fails | "What is it actually good at?" |
+| **An old conclusion** | The person tested fairly, but with a tool that has changed since | "Which tool was that, and when?" |
 | **A barrier** | The person would use it if they could | "What would you do if you had full access tomorrow?" |
 
 One conversation is not enough. Look for a pattern over several weeks, and remember that a well-informed sceptic can sound exactly the same.

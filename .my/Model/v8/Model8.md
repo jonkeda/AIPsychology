@@ -1,13 +1,13 @@
 # AI Adaptation Model — Version 8
 
-This model describes how people respond when AI starts to do work they are good at. It names eight states a person can be in, three ways people leave, and four factors: three that make the experience lighter or heavier, and one, barriers, that limits what a person can do at all. It is written first for the person going through it, and second for managers who want to help.
+This model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors: three that make the experience lighter or heavier, and one, barriers, that limits what a person can do at all. It is written first for the person going through it, and second for managers who want to help.
 
-The model is a set of well-grounded guesses, not a tested theory. Parts of it rest on established research and parts do not. [Evidence8.md](Evidence8.md) says which is which. [Helping8.md](Helping8.md) covers what helps people move on. Guarded Evaluation also has [its own page](states/GuardedEvaluation.md) with example cases, as a sample for the other states.
+The model is a set of well-grounded guesses, not a tested theory. Parts of it rest on established research and parts do not. [Evidence8.md](Evidence8.md) says which is which. [Helping8.md](Helping8.md) covers what helps people move on. [Uses8.md](Uses8.md) covers what else the model is good for. Guarded Evaluation also has [its own page](states/GuardedEvaluation.md) with example cases, as a sample for the other states.
 
 ## Four ideas that carry the model
 
-1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI in the morning and happily let it plan a trip in the afternoon. The first question is always "which work are we talking about?"
-2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for can hurt, even when it works well.
+1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI in the morning and happily let it plan a trip in the afternoon. The first question is always "which work are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same work.
+2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for can hurt, even when it works well. The same tool can also give someone an ability they never had.
 3. **People move in both directions.** Setbacks are normal, because the tools and the workplace keep changing. A person who has been through a state can enter it again.
 4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
 
@@ -26,7 +26,7 @@ The model fits people who built up a professional skill before AI could perform 
 
 It fits less well, or not at all, for these groups:
 
-- **People who learned their profession with AI already present.** The names of the states may help, but Identity Shock may not apply. There was no earlier version of the work to lose.
+- **People who learned their profession with AI already present.** Overuse, verification burden and barriers can apply to them as to anyone else. Identity Shock may not, because there was no earlier version of the work to lose. They may meet a different problem: finding out that they cannot do something without AI.
 - **People who rely on AI for access,** for example because of a disability. AI gives them an ability instead of competing with one.
 - **People AI is used on,** such as job applicants filtered by software. They never chose how much to hand over.
 - **Physical and care work,** where the threat is to the job more than to the skill.
@@ -101,6 +101,32 @@ A barrier stops the use, not the reason behind it. To find the state, ask: **"Wh
 Some people go around a barrier and use AI in secret. That is not a separate state. A person can hide Calibrated Use or Overuse. Hiding does add strain, and it means nobody can help or check the work.
 
 Not every barrier is bad. A sound privacy rule protects people. A limit on credits can make someone think about what is worth asking. The question is whether the barrier has a good reason, and whether the person knows that reason.
+
+## What people gain
+
+AI is not only a threat. Three gains come up often:
+
+| Gain | What it sounds like |
+| --- | --- |
+| **Relief** | "The boring part is gone." |
+| **Reach** | "I can make things now that I could never make before." |
+| **Company** | "I have something to think out loud with." |
+
+A gain and a loss can come from the same tool on the same day. Someone may enjoy the reach and miss the craft. Asking only about the loss gives half the picture.
+
+Gains occur in any state, but they last best in Calibrated Use, where the person knows what the tool did and what they did themselves. Enjoying AI is not a sign of Overuse.
+
+## When the tools keep changing
+
+AI tools change faster than people form opinions about them. That affects every state in three ways:
+
+- **Conclusions go out of date.** "I tried it and it was useless" may have been right two years ago. The person did not become stubborn. The test became old.
+- **People have to learn again.** Knowing where a tool fails is a skill, and an update can undo part of it. Even a better version can cause new mistakes at first.
+- **Waiting can make sense.** Some people hold off because next year's tools will be different. That is a choice, not resistance.
+
+So three questions come before any state: **which work, which tool, and when was it last tried?**
+
+Speed is not a fifth factor here. It acts through old conclusions, the time it takes to learn and the setbacks described [below](#what-sets-off-a-setback-).
 
 ## The eight states
 
@@ -179,11 +205,15 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 > *"It's good for this and useless for that, and I know which is which."*
 
-The person's trust in AI roughly matches what AI can do. They use it where it helps, skip it where it does not, and adjust when the tools change. For some people AI also becomes part of how they see their work, or their values shape how they use it.
+The person's trust in AI roughly matches what AI can do. They use it where it helps, skip it where it does not, and adjust when the tools change. Trust is earned per tool, so a new tool has to be tested again.
+
+Calibrated Use can mean using AI a lot, a little or almost never. Someone who tested it fairly and found it no help in this work is here too. For others AI becomes part of who they are at work, because it lets them do things they could not do before.
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it.
-- **Fine when:** the use is freely chosen. **Forced calibration** only looks the same: people do what is required while their own view has not changed.
+- **Fine when:** the use is freely chosen.
 - **Leads to:** Overuse when volume outruns judgement. Burnout when the checking becomes too much. Back to Guarded Evaluation or Identity Shock when tools or conditions change sharply.
+
+**Going along** looks like Calibrated Use but is not a state. The person does what is required, and their own view has not changed. To find the state underneath, ask: "What would you do if nobody checked?" The answer may point to Guarded Evaluation, Values Refusal or something else.
 
 ### Overuse
 
@@ -288,7 +318,7 @@ A setback usually follows an event outside the person:
 
 **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 
-**For a team:** look at conditions, not people. Ask which barriers there are, how much checking there is, whether people can say no and whether they get time to practise.
+**For a team:** look at conditions, not people. Ask which barriers there are, how much checking there is, whether people can say no and whether they get time to practise. [Uses8.md](Uses8.md) works this out for planning, team agreements and measuring.
 
 ### What it must not be used for
 
@@ -304,6 +334,7 @@ A model that explains everything explains nothing. These results would count aga
 
 - Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use.
 - People turn out to have one attitude to AI across all their work. The central idea would then fail.
+- People turn out to be in different states for the same work, depending only on the tool. The state would then belong to the tool and not to the work.
 - Identity stakes, measured beforehand, do not predict who has a hard time.
 - Barriers explain nearly all of the difference between people. The states would then be unnecessary.
 - Hours of AI use predict exhaustion as well as verification burden does. That factor would then add nothing.

@@ -27,6 +27,14 @@ The table gives the status of each main claim in the model.
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
 | Burnout follows from high demands and few resources | **Established** | [12], [13] | Not specific to AI |
 | Verification burden leads to burnout | **Guess** | Combines [10] and [12] | Mental fatigue is not the same as burnout |
+| People lean on different AI tools for different tasks | **Reported** | [32] | The author works for a company in this market |
+| Conclusions about AI go out of date | **Guess** | Fits [33] and [34] | No study found that followed people's opinions over versions |
+| A better version can cause new mistakes at first | **Reported** | [33] | A small task, not a chatbot |
+| Constant change in tools is a strain | **Reported** | [35], [36] | [35] is a small survey of software professionals. [36] covers workplace technology in general |
+| Waiting for better tools can be sensible | **Guess** | Model | No study read |
+| AI can bring positive feelings and let people work beyond their own field | **Reported** | [37] | One company |
+| Gains last best in Calibrated Use | **Guess** | Model | In [38], people were less motivated and more bored in later work without AI |
+| Colleagues look down on people who use AI | **Reported** | [39] | Mostly imagined situations. The authors expect it may fade |
 | Forced use only looks like acceptance | **Guess** | Experience | No good study was found in this search |
 | Skill fades when AI does the work | **Reported** | [14], [15] | [14] is mostly medical and still limited |
 | Barriers keep many people from using AI | **Reported** | [27], [28] | [28] dates from the early days of ChatGPT |
@@ -45,6 +53,9 @@ The table gives the status of each main claim in the model.
 | Success of your own builds confidence | **Established** | [19] | General psychology |
 | Recognising strengths reduces defensive reactions | **Reported** | [25] | One profession, measured directly afterwards |
 | Support makes people hide their AI use less | **Reported** | [31] | Shows a link, not a cause |
+| People do not reliably notice that a system was updated | **Reported** | [34] | Face recognition |
+| Changing tools less often and warning people helps | **Guess** | Follows from [33] and [34] | Not tested |
+| The uses in [Uses8.md](Uses8.md) work | **Guess** | Model | Nobody has tried them |
 | Clear credit limits and agreements help | **Guess** | Model | No study found |
 | Advice matched to a stage works better | **Not supported** | [20] | Health behaviour, not work |
 | Arguing makes people more stubborn | **Not supported** | [21] | Political facts, not professional identity |
@@ -103,6 +114,13 @@ Recent studies on AI and work:
 - **[28]** Humlum and Vestergaard. [The Adoption of ChatGPT](https://docs.iza.org/dp16992.pdf). Danish workers. As obstacles, 43% named a need for training and 35% employer restrictions. Fear of replacement and fear of dependence were each below 10%.
 - **[30]** The Pragmatic Engineer (2026). [The impact of AI on software engineers](https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026). More than 900 readers. About 30% had hit a usage limit.
 - **[31]** Lovett and Yang (2026). [Beyond Curiosity](https://arxiv.org/pdf/2611.16931v1). 510 workers who use AI. About 22% sometimes used unapproved tools, and about 21% reported ways of avoiding detection. Preprint.
+- **[32]** Zou (2026). [Platform Choice, Trust, and Privacy in the Consumer AI Assistant Market](https://arxiv.org/pdf/2607.15134) †. 1,999 US users of AI assistants. About 43% deliberately use different assistants for different tasks. Preprint.
+- **[34]** Mohanty, Lim and Luther (2025). [What Lies Beneath? Exploring the Impact of Underlying AI Model Updates](https://arxiv.org/html/2311.10652v6) †. 252 people in the experiment. They judged correctly in 49% of cases whether the system had changed.
+- **[35]** De Souza Santos and others (2026). [Technostress in the Age of AI](https://arxiv.org/pdf/2609.15686) †. 121 software professionals. 31 described pressure to keep adapting their careers, and 29 described new strain from using and adapting to AI. Preprint.
+- **[36]** Kotek, Vranjes and others (2025). [When do employees perceive technology as stressful?](https://research.tilburguniversity.edu/en/publications/when-do-employees-perceive-technology-as-stressful-a-meta-analysi/) †. *Information & Management*. A review of 84 studies. Uncertainty from constant change is one of its five sources of stress.
+- **[37]** [The Cybernetic Teammate](https://nber.org/papers/w33641) (2025) †. Field experiment with 776 professionals at Procter & Gamble.
+- **[38]** Liu, Wu, Ruan, Chen and Xie (2025). [Gen AI Makes People More Productive and Less Motivated](https://hbr.org/2025/05/research-gen-ai-makes-people-more-productive-and-less-motivated) †. Four experiments with about 3,500 people.
+- **[39]** Reif, Larrick and Soll (2025). Evidence of a social evaluation penalty for using AI †. *Proceedings of the National Academy of Sciences*. Four studies with almost 4,500 people, read through a [university summary](https://www.fuqua.duke.edu/duke-fuqua-insights/Is-AI-Damaging-Your-Professional-Image).
 
 Older research the model builds on:
 
@@ -116,4 +134,5 @@ Older research the model builds on:
 - **[21]** Wood and Porter (2017). [The Elusive Backfire Effect](https://papers.ssrn.com/abstract=2819073) †. More than 10,100 people and 52 topics.
 - **[22]** Bainbridge (1983). *Ironies of Automation*. *Automatica*. Read through a [summary](https://en.wikipedia.org/wiki/Ironies_of_Automation) †.
 - **[23]** Parasuraman, Sheridan and Wickens (2000). [A model for types and levels of human interaction with automation](https://vufind.lboro.ac.uk/PrimoRecord/cdi_ieee_primary_844354) †.
+- **[33]** Bansal and others (2019). [A Case for Backward Compatibility for Human-AI Teams](https://arxiv.org/pdf/1906.01148) †. Workshop paper.
 - **[29]** Michie, van Stralen and West (2011). [The behaviour change wheel](https://discovery.ucl.ac.uk/1305716) †. *Implementation Science*. Behaviour depends on capability, opportunity and motivation.

@@ -32,6 +32,20 @@ Most of this guide is still a guess. Treat it as something to try and watch, not
 | **Your manager** | Workload, targets, time to practise, whether "no" is safe |
 | **The organisation** | Tools, tracking, how much output must be checked, job security |
 
+## Before anything else: is the conclusion still current?
+
+Ask which tool the person tried and when. An opinion based on an old version is not a state to work on. It is a test to repeat. *Guess.*
+
+**What may help when tools keep changing:**
+
+- Change tools less often, and say in advance when a change is coming. *Guess.*
+- Give paid time to test again after a major change. In an experiment, a more accurate update made people and AI perform worse together, because people had learned the old mistakes. *Reported, in a small task and not with chatbots.*
+- Do not expect people to notice changes themselves. In another experiment, people guessed about as well as chance whether a system had been updated. *Reported, for face recognition.*
+- Let one or two people follow the news and report what matters, so that not everyone has to. *Guess.*
+- Accept "I'll wait" as an answer, and agree when to look again. *Guess.*
+
+**You could:** note the date and the tool next to each conclusion about AI, and look at the oldest one twice a year.
+
 ## Barriers come first
 
 Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. In a Danish survey, workers named a need for training and employer restrictions most often as obstacles. Fear of being replaced was among the least mentioned. *Reported.*
@@ -97,6 +111,7 @@ Ask what they need before asking who broke the rule. Fear of punishment pushes u
 
 - Be honest about what the tool does badly. *Guess.*
 - Give examples from the person's own job, not general training. Staff in the same pilot asked for this. *Reported.*
+- Ask what the person would like to be able to do, and not only what they fear. *Guess.*
 
 **You could:** write down three things it did well and three it did badly.
 
@@ -176,15 +191,16 @@ This guide gives no advice on moving someone out of this state. That is their de
 **What backfires:**
 
 - Taking good judgement as proof that the volume can go up. *Guess.*
-- Requiring a fixed level of AI use. It can produce behaviour that looks right while nothing underneath has changed. *Guess.*
+- Requiring a fixed level of AI use. People may go along with it while their own view stays the same. That looks like Calibrated Use from outside. *Guess.*
 
 **What may help:**
 
 - Plan time for checking, as real work. *Guess.*
 - Keep some work without AI, so that skills stay alive. Early medical evidence suggests that skill can fade. *Reported.*
-- Give people time to test again after a major change in the tools. *Guess.*
+- Make room for what the person gains, such as work they could not do before. In a field experiment with 776 professionals, those with AI reported more positive feelings and produced work that crossed the borders of their own field. *Reported, in one company.*
+- Test again after a [change in the tools](#before-anything-else-is-the-conclusion-still-current). *Guess.*
 
-**You could:** do one task a week without AI and notice how it feels.
+**You could:** do one task a week without AI and notice how it feels. Also name one thing AI lets you do that you would not want to lose.
 
 ### Overuse
 
