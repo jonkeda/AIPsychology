@@ -149,22 +149,7 @@ People can also stop. None of these is a failure, and none has to be final.
 
 These are the moves the model expects most. Nobody has measured them, and the [full overview](Overview8.md#how-the-states-connect) shows more.
 
-```mermaid
-flowchart TD
-    NU[Not Using] --> OE[Open Evaluation]
-    NU --> GE[Guarded Evaluation]
-    NU --> VR[Values Refusal]
-    OE --> CU[Calibrated Use]
-    OE --> GE
-    GE --> SB[Scope Boundary]
-    GE --> IS[Identity Shock]
-    IS --> SB
-    SB --> CU
-    CU --> OU[Overuse]
-    OU --> CU
-    OU --> BO[/Burnout/]
-    BO --> CU
-```
+<img src="images/states.png" width="436" alt="Diagram of the most common moves. Not Using leads to Open Evaluation, Guarded Evaluation or Values Refusal. Open Evaluation leads to Calibrated Use or Guarded Evaluation. Guarded Evaluation leads to Scope Boundary or Identity Shock. Identity Shock leads to Scope Boundary, and Scope Boundary to Calibrated Use. Calibrated Use and Overuse lead to each other. Overuse can lead to Burnout, and Burnout back to Calibrated Use.">
 
 A setback usually follows an event: a new model suddenly does much more, a familiar tool changes or gets too expensive, AI becomes compulsory, someone else overtakes them with it, or it makes a serious mistake.
 

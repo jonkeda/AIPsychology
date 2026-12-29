@@ -1,0 +1,14 @@
+flowchart TD
+    NU[Not Using] --> OE[Open Evaluation]
+    NU --> GE[Guarded Evaluation]
+    NU --> VR[Values Refusal]
+    OE --> CU[Calibrated Use]
+    OE --> GE
+    GE --> SB[Scope Boundary]
+    GE --> IS[Identity Shock]
+    IS --> SB
+    SB --> CU
+    CU --> OU[Overuse]
+    OU --> CU
+    OU --> BO[/Burnout/]
+    BO --> CU
