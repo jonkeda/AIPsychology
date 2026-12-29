@@ -16,9 +16,22 @@ The person can name a moment when AI changed their mind, in either direction. Th
 
 Doubt fits here perfectly well. Someone can be sceptical and open at the same time.
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- "Okay, that was better than I expected."
+- "I take that back. It's actually good at this."
+- "It made a mess of the schedule, but the letter was fine."
+- "I asked it the same thing in spring and it got it wrong. Now it gets it right."
+- "I'm not sure yet. Ask me again in a month."
+- "I let it plan the vegetable garden this year. We'll see which of us was right."
+
+**Listen for:** good and bad results in the same story, and an opinion that has moved.
+
+**Sounds like it, but isn't:** "Have you seen the new one? It can do everything!" There is no test in that sentence. It may be Overuse, kept going by excitement.
+
+## Example cases
 
 **The event planner.** Saskia lets AI draft three seating plans. Two are useless. The third solves a problem she had missed. She now thinks it is good at puzzles and bad at people, and she wants to test that on the next event. *Open Evaluation.*
 

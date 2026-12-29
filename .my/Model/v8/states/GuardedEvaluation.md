@@ -20,9 +20,22 @@ The criticism is often right, because AI does make these mistakes. What makes th
 
 Sometimes the person protects the quality of the work or the safety of a client. Then the caution may simply be good judgement.
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- "Sure, it did well this time. That was an easy one."
+- "Yes, the new version fixed that. Wait until you give it a real case."
+- "Everyone is raving about it. Nobody is reading what it actually says."
+- "It's good, I'll give you that. But you can tell there's nobody behind it."
+- "I spent longer correcting it than I would have spent doing it myself."
+- "It plays all the right notes. It still isn't music."
+
+**Listen for:** the "but" that follows every good result. Any of these sentences can also be true, so look for the pattern over several weeks.
+
+**Sounds like it, but isn't:** "It still gets contract dates wrong, so I check those. The rest is fine." That is Calibrated Use.
+
+## Example cases
 
 **The translator.** Mira has translated novels for twenty years. She tests AI on the hardest paragraph she can find, and it fails. A colleague shows her a good result, and she says that text was easy. She uses AI for her invoices without giving it a thought. *Guarded Evaluation for translating, Calibrated Use for administration.*
 

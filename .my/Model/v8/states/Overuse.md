@@ -24,9 +24,22 @@ Most people have more than one. The reason matters more than the amount, because
 
 **Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- **Excitement:** "One more prompt and then I'm going to bed."
+- **Anxiety:** "I run every message past it now, even the ones to my sister."
+- **Pressure to produce:** "I haven't read all of it, but it looks good and it has to go out."
+- **Fitting in:** "If you're not using it for everything, you're behind."
+- **Obligation:** "I let it write a summary nobody reads, because it counts."
+- **Any reason:** "I couldn't tell you why it says that. It usually knows."
+
+**Listen for:** much about speed and amount, little about what was wrong or thrown away.
+
+**Sounds like it, but isn't:** "I'm in it all day. I threw away half of what it made." That is heavy use with judgement, so Calibrated Use.
+
+## Example cases
 
 **The recruiter.** Lotte has AI write every rejection letter, job advert and interview report. She used to reread them. A candidate now points out that his letter names the wrong job. She fixes the letter and changes nothing else, because the week's target is forty. *Overuse, kept going by pressure.*
 

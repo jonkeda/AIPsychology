@@ -28,9 +28,22 @@ This is the state where the gains last best. People mention **relief** from dull
 
 In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- "I just use it. It's not a big thing any more."
+- "An email I skim. A contract I read word for word."
+- "It always gets our part numbers wrong, so I do those myself."
+- "There was an update, so I'm keeping a closer eye on it for a while."
+- "I make my own little games now. I'd never have managed that alone."
+- "I use it, and I tell my clients when I do."
+
+**Listen for:** ease together with a specific weak spot, like a driver who knows which bend is slippery.
+
+**Sounds like it, but isn't:** "It works fine. I never have any trouble with it." Without a reason or a check, the honest answer is "not known yet".
+
+## Example cases
 
 **The physiotherapist.** Anouk writes exercise plans with AI and corrects them from memory. It often suggests too many repetitions for older people, so she always checks that. *Calibrated Use, settled.*
 

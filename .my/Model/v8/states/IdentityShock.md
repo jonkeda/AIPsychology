@@ -14,9 +14,22 @@ Underneath may be a question that is hard to say out loud: "If this can be done 
 
 Not everyone feels this. AI that takes over a task someone never cared about is simply handy.
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- "It did in a minute what takes me a week. And it was fine."
+- "People used to come to me with this. Now they ask it first."
+- "So what was all that practice for?"
+- "I used to say I was a translator. Now I say I do something with languages."
+- "I haven't really felt like playing lately."
+- "It's nothing. I'm just tired."
+
+**Listen for:** the past tense, and what someone no longer mentions. Few people say it directly while it is happening. If it goes on for weeks, a doctor or psychologist is the right person to talk to.
+
+**Sounds like it, but isn't:** "I'm worried they'll cut my hours." That is a worry about income, and it deserves a clear answer.
+
+## Example cases
 
 **The arranger.** Hugo writes arrangements for brass bands. A student plays him one made by AI, and it is decent. He laughs, goes home and does not open the piano for two weeks. When his wife asks, he says he is tired. *Identity Shock.*
 

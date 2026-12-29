@@ -26,9 +26,27 @@ For some there is a small unease: everybody seems to be further along. For other
 
 From outside, the two look the same. The question that separates them is: **"What would you do if this were gone tomorrow?"**
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+From people who don't want to:
+
+- "I keep hearing about it. It just hasn't come up in what I do."
+- "My daughter uses it for everything. I've never opened it for this."
+- "I'm sure it's handy. I've got enough on my plate."
+
+From people who aren't able to:
+
+- "I'd love to, but it's blocked at work and nobody can tell me why."
+- "The good ones cost money, and I can't justify that for a hobby."
+- "I wouldn't know where to start, and I don't like to ask."
+
+**Listen for:** no story about a result, good or bad.
+
+**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement, and the conclusion may be out of date.
+
+## Example cases
 
 **The piano tuner.** Geert tunes pianos and keeps his appointments in a paper diary. He has no opinion about AI. His customers have never asked. *Not Using, by choice.*
 

@@ -20,9 +20,22 @@ It can also be lonely or tiring. They may have to explain themselves again and a
 
 These examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
 
-## Example cases
+## What you might hear
 
-*These cases are invented, and so are the quotes on this page.*
+One sentence never proves a state. These are examples of how it can sound.
+
+- "I know it's good. That's not why I don't use it."
+- "I'm not going to help make my own colleagues redundant."
+- "I don't want to burn that much power for an email."
+- "I don't want a handful of companies deciding how everybody writes."
+- "If they paid the artists, we could talk."
+- "I'd rather get a clumsy birthday poem that somebody wrote."
+
+**Listen for:** a reason that would still hold if AI were perfect.
+
+**Sounds like it, but isn't:** "It's theft. For drawings, I mean. I do use it for my invoices." The objection stops at the person's own craft, so this may be a Scope Boundary or Guarded Evaluation.
+
+## Example cases
 
 **The librarian.** Hanneke has seen AI answer visitors' questions well. She does not use it at work or at home, because of the way the texts were collected. If the makers had been asked and paid, she would think again. *Values Refusal, with a condition.*
 
