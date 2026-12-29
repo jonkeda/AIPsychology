@@ -25,6 +25,7 @@ The table gives the status of each main claim in the model.
 | Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
+| Approving work unread, and knowing it, wears people down | **Guess** | Experience | No supporting study is known to the author |
 | Burnout follows from high demands and few resources | **Established** | [12], [13] | Not specific to AI |
 | Verification burden leads to burnout | **Guess** | Combines [10] and [12] | Mental fatigue is not the same as burnout |
 | People lean on different AI tools for different tasks | **Reported** | [32] | The author works for a company in this market |

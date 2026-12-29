@@ -78,6 +78,8 @@ Verification burden is how much of the work has become checking what AI produced
 
 At "too much", a person can approve work unread, lower the standard, refuse the volume or redesign the process. Only the last one solves the problem. The burden often comes from how work is organised, so it says nothing about the person's attitude.
 
+Approving work unread has a cost of its own. A person who knows they did not check it, and signs anyway, goes against their own standards, and that can wear them down even when nothing goes wrong.
+
 ### Barriers
 
 A barrier is something outside the person's attitude that limits their use of AI.
@@ -327,6 +329,15 @@ A setback usually follows an event outside the person:
 - Giving a team one average state. Averages hide the people who struggle.
 - Pushing someone out of a Values Refusal or a Scope Boundary that works for them.
 - Diagnosing a health problem.
+
+No list covers every case. Before using the model on someone, ask: **"If the model is wrong about this person, what happens to them?"**
+
+| Answer | Then |
+| --- | --- |
+| A conversation is a bit awkward | Go ahead |
+| They are offered help they do not need | Fine, if they can say no |
+| A label follows them around | Do not do it |
+| Their pay, role or job is affected | Do not do it |
 
 ## How the model could be wrong
 
