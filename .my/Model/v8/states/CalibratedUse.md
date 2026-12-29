@@ -10,21 +10,29 @@ Mostly it feels ordinary. AI is a tool with known faults, like a colleague who i
 
 It still takes work. The person keeps checking, and now and then changes their mind.
 
+## Three kinds
+
+Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division is a *guess*, and nobody has to be sorted into it.
+
+**Settled.** *"I know what it's for."* AI has become an ordinary tool. The person knows where it helps and where it fails, and thinks about it no more than about a spreadsheet. The risk is that the knowledge gets old without anyone noticing.
+
+**Expanded.** *"I can do things now that I couldn't do before."* The person makes work they could not make alone, and that has become part of who they are. The risk is that it hurts more when the tool disappears, or when it starts doing their share as well. A useful question is: "Which part of this is yours?"
+
+**Values-led.** *"I use it, but not for everything it could do."* The person uses AI, and questions about fairness, honesty or the environment shape how. They may tell clients when AI was used, or avoid certain tools. This differs from a Scope Boundary on principle, where one part of the work is closed to AI. Here the question comes back with every use, which can be tiring.
+
 ## What people gain
 
-This is the state where the gains last best. *Guess.* Three come up often:
-
-- **Relief:** the dull part takes less time.
-- **Reach:** the person makes things they could not make before. For some, this becomes part of who they are at work.
-- **Company:** there is something to think out loud with.
+This is the state where the gains last best. *Guess.* People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
 
 In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
 
 ## Example cases
 
-**The physiotherapist.** Anouk writes exercise plans with AI and corrects them from memory. It often suggests too many repetitions for older people, so she always checks that. *Calibrated Use.*
+**The physiotherapist.** Anouk writes exercise plans with AI and corrects them from memory. It often suggests too many repetitions for older people, so she always checks that. *Calibrated Use, settled.*
 
-**The museum guide.** Farid never learned to draw. With AI he now makes simple pictures for children's tours. He knows it invents historical clothing, so he compares each picture with the collection. "I'm a guide who makes pictures now," he says. *Calibrated Use, with a clear gain.*
+**The museum guide.** Farid never learned to draw. With AI he now makes simple pictures for children's tours. He knows it invents historical clothing, so he compares each picture with the collection. "I'm a guide who makes pictures now," he says. *Calibrated Use, expanded.*
+
+**The editor.** Lucia uses AI to shorten articles. She tells every author, and she does not use tools that copy a living writer's style. *Calibrated Use, values-led.*
 
 **The clerk.** Bea uses the AI tool her office requires. Everything looks fine. Asked what it is bad at, she shrugs: "I just press the button." *Not known yet. She may be going along.*
 
@@ -42,6 +50,10 @@ Calibrated Use is easily chosen too quickly. Someone who uses AI without visible
 People arrive from Open Evaluation when a view settles, from Scope Boundary when they decide to move the line, or from Overuse when the reason for it falls away. Many arrive without any drama, above all when the work is not central to who they are.
 
 It can tip into Overuse when volume outruns judgement, or into Burnout when the checking becomes too much. A sudden change in the tools can bring back Guarded Evaluation or Identity Shock.
+
+## Promoting AI to others
+
+Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person. *Guess.*
 
 ## When the tool changes
 

@@ -36,6 +36,7 @@ The table gives the status of each main claim in the model.
 | AI can bring positive feelings and let people work beyond their own field | **Reported** | [37] | One company |
 | Gains last best in Calibrated Use | **Guess** | Model | In [38], people were less motivated and more bored in later work without AI |
 | Colleagues look down on people who use AI | **Reported** | [39] | Mostly imagined situations. The authors expect it may fade |
+| Calibrated Use comes in three kinds, and Overuse has five reasons | **Guess** | Model | No study has tested either list |
 | Forced use only looks like acceptance | **Guess** | Experience | No good study was found in this search |
 | Skill fades when AI does the work | **Reported** | [14], [15] | [14] is mostly medical and still limited |
 | Barriers keep many people from using AI | **Reported** | [27], [28] | [28] dates from the early days of ChatGPT |

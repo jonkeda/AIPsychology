@@ -12,15 +12,17 @@ Later the feeling can change. The day is full, yet it is hard to say what was ac
 
 ## Five reasons that keep it going
 
-Most people have more than one.
+Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice are *guesses*.
 
-- **Excitement.** Sometimes the result is brilliant, and nobody knows when the next one will come.
-- **Anxiety.** The person no longer trusts their own work until AI has looked at it.
-- **Pressure to produce.** The targets assume AI speed.
-- **Fitting in.** Everyone else seems to use it for everything.
-- **Obligation.** Somebody counts how often it is used.
+**Excitement.** *"Sometimes it's brilliant, so I keep going."* It feels like energy. Nobody knows when the next great result will come, and that keeps people trying. They talk about the hits and forget the misses. It helps to keep a simple log of both for two weeks. Ask: "When did it last disappoint you, and what did you do then?"
 
-The reason matters more than the amount, because each one needs something different.
+**Anxiety.** *"I don't trust my own work without it any more."* It feels like relief each time AI approves, and the relief gets shorter. People ask AI about things they used to decide alone, and check AI with more AI. It helps to do small tasks alone first and compare afterwards. Praise for the person's own part helps more than praise for the result.
+
+**Pressure to produce.** *"I'd never hit my targets otherwise."* It feels like running. Saving time was once a means, and now it is the goal. Use goes up when targets go up. It helps to change the target, or to count quality as well. Ask: "What would you drop if the target were lower?"
+
+**Fitting in.** *"Everyone here uses it for everything."* It feels like not wanting to be left behind. People can describe what the team does with AI, but not what it does for them. It helps when respected colleagues say openly that they do some things without it. Ask: "What would you do with it if nobody could see?"
+
+**Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
 
 ## Example cases
 
@@ -36,6 +38,10 @@ Overuse often ends in a signature under work that nobody has read. The person us
 
 It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
 
+## Promoting AI to others
+
+Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it. *Guess.*
+
 ## States that look alike
 
 - **Calibrated Use:** the person can say what they checked and what they threw away. Ask: "What did it get wrong this week?"
@@ -50,7 +56,7 @@ It leads back to Calibrated Use when the reason falls away, or to Burnout when t
 
 ## What helps
 
-[What helps](../WhatHelps8.md#overuse) lists what to change for each reason. These are guesses.
+What helps depends on the reason, as described above. [What helps](../WhatHelps8.md#overuse) also says who can change it. These are guesses.
 
 **If this is you**
 
