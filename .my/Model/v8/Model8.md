@@ -31,7 +31,17 @@ The first three factors change how strongly a state is felt. The fourth limits w
 
 **Identity stakes** are how much of a person's sense of who they are depends on this work. Did it take years to learn? Do others respect them for it? Would they miss doing it? High stakes make the change heavier, and they lower the most a person is willing to hand over.
 
-**Delegation level** is how much a person hands over in one task. It runs from asking for information (D1) and having something written (D2), through drafting ideas (D3) and working together (D4), to handing over a whole goal (D5). At D5 the person is responsible for something they did not see being made.
+**Delegation level** is how much a person hands over in one task. It can change from one task to the next. There are five levels.
+
+**D1 Information.** *"Summarise this document."* AI looks things up or sums them up. The person still does all the thinking and all the making.
+
+**D2 Execution.** *"Write this email."* AI does the writing or the making. The person has already decided what it should say.
+
+**D3 Creation.** *"Draft the argument."* AI comes up with the content as well. The person judges whether it is good enough.
+
+**D4 Partnership.** *"Work through this with me."* The person and AI go back and forth, and the person has a share in every step.
+
+**D5 Objective.** *"Get this done and report back."* The person sets the goal and decides whether to accept the result. They are responsible for something they did not see being made.
 
 **Verification burden** is how much of the work has become checking what AI produced. When more arrives than anyone could check, people start approving work unread. That goes against their own standards and can wear them down. The cause is usually how the work is organised, not the person.
 
