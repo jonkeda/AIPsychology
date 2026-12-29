@@ -1,0 +1,95 @@
+# Why the Model Is Built This Way — Version 8
+
+[Model8.md](Model8.md) says what the model is. This page defends the choices behind it. For each choice it gives the alternatives, the reason, and the strongest objection.
+
+Some of these choices rest on research. Others are judgements about values or about what is workable, and research cannot settle those. The numbers refer to the [source list](Evidence8.md#sources).
+
+## What "better" means
+
+**The choice:** a state is better when it is sustainable and freely chosen.
+
+Everything else depends on this. Without a definition, "a better state" quietly comes to mean "more AI". There are at least seven other ways to define it.
+
+**More use.** The person uses AI more often or for more tasks. Well-known models of technology acceptance explain the intention to use a technology and the actual use of it [40]. That suits their purpose. As a definition of "better" it would make every refusal a failure, and it would hide Overuse.
+
+**Better results.** The work is faster or of higher quality. This is what employers often want, and it can be measured. But someone can perform well while burning out, so it does not protect the person.
+
+**Feeling better.** There is less stress and more enjoyment. That matters. Still, Overuse can feel great for a while, and a sound decision can feel bad at first.
+
+**Good judgement.** Trust matches what AI can really do. This is close to Calibrated Use. It says little about someone who refuses on principle, because their reason has nothing to do with how well AI works.
+
+**Growth.** The person keeps their skills or learns new ones. This is valuable, but not everyone wants to grow in every part of their work.
+
+**Meaning.** The work still feels like the person's own and fits their values. In a review of 44 studies, people who found their work meaningful were also more engaged and more satisfied, and wanted to leave less often [42]. Only the person can judge this, which makes it hard for anyone else to use.
+
+**Good for others.** Colleagues, customers and society benefit too. This can clash with what is good for the person, and the model would then have to choose between them.
+
+**Why these two.** They protect the person, whatever they decide about AI. They also apply to every state, including Values Refusal and Not Using. The need for some freedom at work is a central idea in research on motivation [41]. "Sustainable" fits the research on burnout, in which lasting high demands lead to exhaustion [13].
+
+**The strongest objection.** Both mostly describe the absence of harm. Someone can choose a way of working, keep it up for years and still find it empty.
+
+**Still open: a third criterion.** *Worthwhile* would mean that the state gives the person something they value, such as growth, meaning, enjoyment or better work. The person decides what counts. It would answer the objection and give gains a firmer place in the model. The price is that "better" becomes harder to judge from outside. The model does not include it at present.
+
+## A state belongs to one kind of work
+
+**The alternative** is one attitude to AI per person. That is simpler, and it fits how people talk: "she is against AI".
+
+**Why not.** People want to hand over some tasks and keep others, and that differs within one person's job [1], [2]. A single label would be wrong for part of their work, and it would stick.
+
+**The strongest objection.** Those studies measured preferences for tasks, not states. If people turn out to have one attitude across all their work, this choice falls, and most of the model with it.
+
+## States, and not steps
+
+**The alternative** is a ladder, with everyone climbing towards the top step.
+
+**Why not.** A ladder says that the last step is best and that standing still is failing. In a small study, sceptics became more positive and enthusiasts less so [7]. People move in both directions. In health research, advice matched to a person's step was not clearly better than other advice [20].
+
+**The strongest objection.** The diagram has arrows, and readers will see a route in it. That is why the texts keep repeating that staying put can be fine.
+
+## Eight states
+
+**The alternatives** are fewer, such as "for, against and undecided", or more, with a separate state for every reason behind Overuse.
+
+**Why eight.** Each state needs something different from the people around it. Someone in Guarded Evaluation and someone in Values Refusal both say no, but the same answer will not help both. Where only the reason differs and the behaviour is the same, as in Overuse, the model describes reasons inside one state.
+
+**The strongest objection.** The number is a judgement, not a finding. In a [first test](tests/Results8.md) with AI readers, no two states had to be merged, but those readers were not people. Calibrated Use was chosen too easily.
+
+## Refusing is a state, and not a problem
+
+**The alternative** is to treat everyone who does not use AI as someone who has not started yet.
+
+**Why not.** Researchers who study technology have argued for years that not using something is a meaningful choice, and more than a gap waiting to be filled [43]. A model that cannot accept a "no" is a sales tool.
+
+**The strongest objection.** Some jobs will really require AI, and calling refusal a good place may give false comfort. The model answers that a job requirement should be stated openly, as a requirement and not as a flaw in the person.
+
+## Barriers are a factor
+
+**The alternative** is to look only at what goes on inside the person.
+
+**Why not.** Someone without access, money or permission cannot show what they would choose. In a representative US survey, 37% of workers said their workplace offers no AI tools [27]. Reading that as reluctance would be a mistake.
+
+**The strongest objection.** If barriers explain nearly all the differences between people, the states are not needed. The model names this as one way it could be wrong.
+
+## Speed and tools are not factors
+
+**The alternatives** are a fifth factor for the speed of change, or separate states for each AI tool.
+
+**Why not.** The speed of change works through things the model already has: old conclusions, lack of time to learn, and setbacks. Separate states per tool would multiply the states, and tool names go out of date quickly. The model asks which tool someone tried, and when.
+
+**The strongest objection.** Constant change is a known source of stress at work [36], and it differs between jobs. That is an argument for making it a factor after all. This was the closest call.
+
+## Conditions before people
+
+**The alternative** is to concentrate on convincing, training or coaching individuals.
+
+**Why not.** Workload, freedom and time are things an organisation can change. Someone's feelings about their craft are not. The research points the same way, but no study here compares the two directly [10], [16], [17].
+
+**The strongest objection.** It can become an excuse. People also have choices of their own, which is why every state page has a part called "If this is you".
+
+## No test, and no scores
+
+**The alternative** is a questionnaire that tells people which state they are in.
+
+**Why not.** Nobody has shown that such a test would measure anything real. A score also looks more certain than it is, and it can end up in someone's file. Descriptions that people can choose for themselves carry less risk.
+
+**The strongest objection.** Without measuring, the model cannot be proved right or wrong. That is true, and it is why the [evidence file](Evidence8.md#first-tests-to-run) lists what to test first.

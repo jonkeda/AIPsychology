@@ -2,7 +2,7 @@
 
 This model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors that shape the experience. It is written first for the person going through it, and second for managers who want to help.
 
-The model is a set of well-grounded guesses, not a tested theory. [The evidence file](Evidence8.md) says which parts rest on research. [What helps](WhatHelps8.md) gives advice for each state, [Other uses](Uses8.md) covers things like planning a rollout, and the [full overview](Overview8.md) has all the details.
+The model is a set of well-grounded guesses, not a tested theory. [The evidence file](Evidence8.md) says which parts rest on research. [What helps](WhatHelps8.md) gives advice for each state, [Other uses](Uses8.md) covers things like planning a rollout, and the [full overview](Overview8.md) has all the details. [Why the model is built this way](Choices8.md) defends the choices behind it.
 
 ## Four ideas that carry the model
 
@@ -15,7 +15,7 @@ The model is a set of well-grounded guesses, not a tested theory. [The evidence 
 
 A state is better when it is **sustainable** and **freely chosen**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked.
 
-It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement by the author, not a research finding.
+It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement by the author, not a research finding. [Other definitions](Choices8.md#what-better-means) are possible.
 
 ## Who the model is for
 

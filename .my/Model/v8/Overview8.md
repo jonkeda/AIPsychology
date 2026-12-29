@@ -2,7 +2,7 @@
 
 This is the full description of the model: every state, factor and limit. [Model8.md](Model8.md) is the short summary and the best place to start.
 
-The model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It is a set of well-grounded guesses, not a tested theory. [Evidence8.md](Evidence8.md) says which parts rest on research.
+The model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It is a set of well-grounded guesses, not a tested theory. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
 
 ## Four ideas that carry the model
 

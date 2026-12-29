@@ -123,6 +123,13 @@ Recent studies on AI and work:
 - **[38]** Liu, Wu, Ruan, Chen and Xie (2025). [Gen AI Makes People More Productive and Less Motivated](https://hbr.org/2025/05/research-gen-ai-makes-people-more-productive-and-less-motivated) †. Four experiments with about 3,500 people.
 - **[39]** Reif, Larrick and Soll (2025). Evidence of a social evaluation penalty for using AI †. *Proceedings of the National Academy of Sciences*. Four studies with almost 4,500 people, read through a [university summary](https://www.fuqua.duke.edu/duke-fuqua-insights/Is-AI-Damaging-Your-Professional-Image).
 
+Research behind the [choices](Choices8.md):
+
+- **[40]** Venkatesh and others (2003). The unified theory of acceptance and use of technology, read through a [summary by Newcastle University](https://open.ncl.ac.uk/theories/2/unified-theory-of-acceptance-and-use-of-technology) †. It explains the intention to use a technology and actual use.
+- **[41]** Van den Broeck, Ferris, Chang and Rosen (2016). [A review of self-determination theory's basic psychological needs at work](https://pure.psu.edu/en/publications/a-review-of-self-determination-theorys-basic-psychological-needs-/) †. *Journal of Management*. 99 studies of autonomy, competence and connection at work. Only the summary was read, and it does not give the results.
+- **[42]** Allan, Batz-Barbarich, Sterling and Tay (2019). [Outcomes of Meaningful Work](https://ideas.repec.org/a/bla/jomstd/v56y2019i3p500-528.html) †. *Journal of Management Studies*. 44 articles with 23,144 people. It shows links, not causes.
+- **[43]** Satchell and Dourish (2009). [Beyond the User: Use and Non-Use in HCI](https://ics.uci.edu/~djpatter/classes/2011_01_INF134/papers/nonuse-ozchi.pdf) †. It names six kinds of non-use, including deliberate refusal and lack of interest.
+
 Older research the model builds on:
 
 - **[8]** Lapointe and Rivard (2005). [A multilevel model of resistance to information technology implementation](https://aisel.aisnet.org/misq/vol29/iss3/6/) †. *MIS Quarterly*. Three hospital cases.
