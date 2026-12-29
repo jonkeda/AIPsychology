@@ -2,13 +2,15 @@
 
 > *"It's good for this and useless for that, and I know which is which."*
 
-A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and leave it where it does not. That can mean using it all day or twice a month. The quotes and cases on this page are invented.
+A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and leave it where it does not. That can mean using it all day or twice a month.
 
 ## What it feels like from the inside
 
-Mostly it feels ordinary. AI is a tool with known faults, like a colleague who is quick but careless with dates. There is little to defend and little to prove.
+It feels comfortable. AI is part of the day and no threat, so there is little to defend and little to prove.
 
-It still takes work. The person keeps checking, and now and then changes their mind.
+It is a bit like driving a car. An experienced driver is at ease behind the wheel and still watches the road. They know when to slow down, and they know which trips are better on foot.
+
+It still takes work. The person stays responsible for where they end up. They keep checking, most of all where a mistake would do harm, and now and then they change their mind. When the tool is new or has changed, they pay closer attention for a while, as they would in an unfamiliar car.
 
 ## Three kinds
 
@@ -27,6 +29,8 @@ This is the state where the gains last best. *Guess.* People mention **relief** 
 In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The physiotherapist.** Anouk writes exercise plans with AI and corrects them from memory. It often suggests too many repetitions for older people, so she always checks that. *Calibrated Use, settled.*
 

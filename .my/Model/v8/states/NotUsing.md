@@ -2,7 +2,7 @@
 
 > *"I haven't really tried it."*
 
-A person in Not Using makes no serious use of AI for this activity, at work or in a hobby. They may have heard a lot about it and may even have opinions, but they have not put those to the test. The quotes and cases on this page are invented.
+A person in Not Using makes no serious use of AI for this activity, at work or in a hobby. They may have heard a lot about it and may even have opinions, but they have not put those to the test.
 
 Not Using is not resistance. Nothing is being resisted.
 
@@ -27,6 +27,8 @@ For some there is a small unease: everybody seems to be further along. For other
 From outside, the two look the same. The question that separates them is: **"What would you do if this were gone tomorrow?"**
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The piano tuner.** Geert tunes pianos and keeps his appointments in a paper diary. He has no opinion about AI. His customers have never asked. *Not Using, by choice.*
 

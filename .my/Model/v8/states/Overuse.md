@@ -2,7 +2,7 @@
 
 > *"I just run everything through it now."*
 
-A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use. The quotes and cases on this page are invented.
+A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use.
 
 ## What it feels like from the inside
 
@@ -25,6 +25,8 @@ Most people have more than one. The reason matters more than the amount, because
 **Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The recruiter.** Lotte has AI write every rejection letter, job advert and interview report. She used to reread them. A candidate now points out that his letter names the wrong job. She fixes the letter and changes nothing else, because the week's target is forty. *Overuse, kept going by pressure.*
 

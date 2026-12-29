@@ -2,7 +2,7 @@
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-A person with a Scope Boundary has drawn a line: AI here, not there. The line runs around what makes the work theirs. It is one of the calmest places in the model, and it can last a lifetime. The quotes and cases on this page are invented.
+A person with a Scope Boundary has drawn a line: AI here, not there. The line runs around what makes the work theirs. It is one of the calmest places in the model, and it can last a lifetime.
 
 ## What it feels like from the inside
 
@@ -24,6 +24,8 @@ All four are legitimate. A line does not have to be about quality.
 The line works in two directions. It protects one part of the work and frees up time for it. Someone who hands over the invoices may get back an afternoon for the thing they love. That is often the best argument for the line. *Guess.*
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The chef.** Noor lets AI plan the orders and write the menu cards. New dishes she invents at the stove. "That's not a task," she says. "That's why I got up this morning." *Scope Boundary, based on enjoyment.*
 

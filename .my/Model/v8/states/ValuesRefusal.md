@@ -2,7 +2,7 @@
 
 > *"I know what it can do. That isn't the point."*
 
-A person in Values Refusal declines AI on principle. The reason does not depend on how well AI works, so a better tool changes nothing. It can be a lasting and good outcome. The quotes and cases on this page are invented.
+A person in Values Refusal declines AI on principle. The reason does not depend on how well AI works, so a better tool changes nothing. It can be a lasting and good outcome.
 
 ## What it feels like from the inside
 
@@ -21,6 +21,8 @@ It can also be lonely or tiring. They may have to explain themselves again and a
 These examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The librarian.** Hanneke has seen AI answer visitors' questions well. She does not use it at work or at home, because of the way the texts were collected. If the makers had been asked and paid, she would think again. *Values Refusal, with a condition.*
 

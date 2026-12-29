@@ -2,7 +2,7 @@
 
 > *"It looks impressive until you check the details."*
 
-A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof, and successes are explained away. This is ordinary human thinking under threat, not stubbornness. The quotes and cases on this page are invented.
+A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof, and successes are explained away. This is ordinary human thinking under threat, not stubbornness.
 
 ## What it feels like from the inside
 
@@ -21,6 +21,8 @@ The criticism is often right, because AI does make these mistakes. What makes th
 Sometimes the person protects the quality of the work or the safety of a client. Then the caution may simply be good judgement.
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The translator.** Mira has translated novels for twenty years. She tests AI on the hardest paragraph she can find, and it fails. A colleague shows her a good result, and she says that text was easy. She uses AI for her invoices without giving it a thought. *Guarded Evaluation for translating, Calibrated Use for administration.*
 

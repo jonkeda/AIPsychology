@@ -2,7 +2,7 @@
 
 > *"Let me see what it can do."*
 
-A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it. It is a healthy way to start, and it does not have to end in using AI. The quotes and cases on this page are invented.
+A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it. It is a healthy way to start, and it does not have to end in using AI.
 
 ## What it feels like from the inside
 
@@ -17,6 +17,8 @@ The person can name a moment when AI changed their mind, in either direction. Th
 Doubt fits here perfectly well. Someone can be sceptical and open at the same time.
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The event planner.** Saskia lets AI draft three seating plans. Two are useless. The third solves a problem she had missed. She now thinks it is good at puzzles and bad at people, and she wants to test that on the next event. *Open Evaluation.*
 

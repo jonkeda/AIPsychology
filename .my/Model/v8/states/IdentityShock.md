@@ -2,7 +2,7 @@
 
 > *"I spent fifteen years learning to do that."*
 
-A person in Identity Shock has seen AI do the thing they built their working life or their free time around. It did not have to be better. It came close enough to make the years of practice seem worth less. The quotes and cases on this page are invented.
+A person in Identity Shock has seen AI do the thing they built their working life or their free time around. It did not have to be better. It came close enough to make the years of practice seem worth less.
 
 If low mood, poor sleep or withdrawal lasts for weeks, this page is not enough. Talk to a doctor or psychologist. Anyone who thinks about harming themselves should call their local emergency number or a crisis line now.
 
@@ -15,6 +15,8 @@ Underneath may be a question that is hard to say out loud: "If this can be done 
 Not everyone feels this. AI that takes over a task someone never cared about is simply handy.
 
 ## Example cases
+
+*These cases are invented, and so are the quotes on this page.*
 
 **The arranger.** Hugo writes arrangements for brass bands. A student plays him one made by AI, and it is decent. He laughs, goes home and does not open the piano for two weeks. When his wife asks, he says he is tired. *Identity Shock.*
 
