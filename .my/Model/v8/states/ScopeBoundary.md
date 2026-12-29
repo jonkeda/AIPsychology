@@ -49,7 +49,7 @@ A new version can put the line under pressure. The person may have to decide aga
 
 ## What helps
 
-The [helping guide](../Helping8.md#scope-boundary) has more. These are guesses.
+[What helps](../WhatHelps8.md#scope-boundary) has more. These are guesses.
 
 **If this is you**
 

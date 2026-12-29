@@ -55,7 +55,7 @@ Ask what the person would like to be able to do, not what AI can do. A dull chor
 
 ## What helps
 
-The [helping guide](../Helping8.md#not-using) has more, and it has [a section on barriers](../Helping8.md#barriers-come-first). These are guesses.
+[What helps](../WhatHelps8.md#not-using) has more, and it has [a section on barriers](../WhatHelps8.md#barriers-come-first). These are guesses.
 
 **If this is you**
 

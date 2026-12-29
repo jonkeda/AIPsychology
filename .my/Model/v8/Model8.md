@@ -1,67 +1,139 @@
 # AI Adaptation Model — Version 8
 
-This model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It has eight states a person can be in, three ways people leave, and four factors. It is written first for the person going through it, and second for managers who want to help.
+This model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors that shape the experience. It is written first for the person going through it, and second for managers who want to help.
 
-It is a set of well-grounded guesses, not a tested theory.
+The model is a set of well-grounded guesses, not a tested theory. [The evidence file](Evidence8.md) says which parts rest on research. [What helps](WhatHelps8.md) gives advice for each state, [Other uses](Uses8.md) covers things like planning a rollout, and the [full overview](Overview8.md) has all the details.
 
-The [full overview](Overview8.md) describes every state and factor. The [helping guide](Helping8.md) covers what helps people move on, and [other uses](Uses8.md) covers things like planning a rollout. The [evidence file](Evidence8.md) says what is supported by research and what is a guess.
+## Four ideas that carry the model
 
-## The main ideas
+1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI in the morning and happily let it plan a trip in the afternoon. The first question is always "which work are we talking about?"
+2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for can hurt, even when it works well.
+3. **People move in both directions.** Setbacks are normal, because the tools and the workplace keep changing.
+4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
 
-1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI and happily let it plan a trip.
-2. **Identity decides how heavy it gets.** AI that takes over what a person is known for can hurt, even when it works well.
-3. **AI also gives.** It can bring relief from dull work, new abilities and something to think out loud with. Enjoying it is not a sign of trouble.
-4. **People move in both directions.** Setbacks are normal, because tools and workplaces keep changing.
-5. **Conditions move people more than arguments do.** Workload, freedom to choose and time to practise matter most.
+## What "better" means here
 
-## What "better" means
+A state is better when it is **sustainable** and **freely chosen**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked.
 
-A state is better when it is **sustainable** (the person could go on like this for a year without harm) and **freely chosen**. It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. This is a value judgement by the author, not a research finding.
+It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement by the author, not a research finding.
+
+## Who the model is for
+
+The model fits people who built up a professional skill before AI could perform it, and who care about that skill. It fits only partly for people who learned their work with AI already present, and for physical and care work. It does not cover people who rely on AI because of a disability, people who are judged by AI, or AI as a companion.
+
+## What people gain
+
+AI is not only a threat. It can bring **relief** from dull work, **reach** to do things that were impossible before, and **company** in thinking something through. A gain and a loss can come from the same tool on the same day. Enjoying AI is not a sign of trouble.
+
+## Four factors
+
+The first three factors change how strongly a state is felt. The fourth limits which states a person can reach at all.
+
+**Identity stakes** are how much of a person's sense of who they are depends on this work. Did it take years to learn? Do others respect them for it? Would they miss doing it? High stakes make the change heavier, and they lower the most a person is willing to hand over.
+
+**Delegation level** is how much a person hands over in one task. It runs from asking for information (D1) and having something written (D2), through drafting ideas (D3) and working together (D4), to handing over a whole goal (D5). At D5 the person is responsible for something they did not see being made.
+
+**Verification burden** is how much of the work has become checking what AI produced. When more arrives than anyone could check, people start approving work unread. That goes against their own standards and can wear them down. The cause is usually how the work is organised, not the person.
+
+**Barriers** are things outside a person's attitude that limit their use: no access, no money or credits, rules, no time to learn, or disapproval from others. They matter in every state, because credits can run out halfway through the work. To see past a barrier, ask: "What would you do if this were gone tomorrow?"
 
 ## The eight states
 
-Each state has its own page with examples and advice.
+The quotes are illustrations, not real interviews. Each name links to a page with examples and advice.
 
-**[Not Using](states/NotUsing.md).** *"I haven't really tried it."* The person makes no serious use of AI for this work, by choice or because something is in the way.
+### [Not Using](states/NotUsing.md)
 
-**[Open Evaluation](states/OpenEvaluation.md).** *"Let me see what it can do."* The person tests AI and accepts either answer.
+> *"I haven't really tried it."*
 
-**[Guarded Evaluation](states/GuardedEvaluation.md).** *"It looks impressive until you check the details."* The person tests AI while protecting something. Good results never change the picture.
+The person has not used AI for this work in any serious way. Either they have not taken it up, or a barrier is in the way. This is not resistance, because nothing is being resisted.
 
-**[Values Refusal](states/ValuesRefusal.md).** *"I know what it can do. That isn't the point."* The person declines AI on principle, however well it works.
+- **Recognise it by:** no real use, and no need to defend that. Ask about barriers before drawing conclusions.
+- **Fine when:** they could use AI and have other priorities.
+- **Leads to:** a first real encounter, and from there to one of the next three states. When little is at stake, it can lead straight to Calibrated Use.
 
-**[Identity Shock](states/IdentityShock.md).** *"I spent fifteen years learning to do that."* The person is shaken, because AI does what their working life was built around.
+### [Open Evaluation](states/OpenEvaluation.md)
 
-**[Scope Boundary](states/ScopeBoundary.md).** *"Fine for the first draft. Not for the parts that matter."* The person uses AI up to a line and keeps the rest.
+> *"Let me see what it can do."*
 
-**[Calibrated Use](states/CalibratedUse.md).** *"It's good for this and useless for that."* The person's trust roughly matches what the tool can do. They may use it a lot or very little.
+The person is testing AI and will accept either answer. Good results raise their opinion and bad results lower it.
 
-**[Overuse](states/Overuse.md).** *"I just run everything through it now."* The person uses AI more than their own judgement supports, and checks less and less.
+- **Recognise it by:** they can name a time AI surprised them and changed their mind.
+- **Fine when:** almost always. It is a healthy way to start.
+- **Leads to:** Calibrated Use when a view settles, or Guarded Evaluation when a test touches something that matters.
 
-Someone who only does what is required, without having changed their mind, is **going along**. That looks like Calibrated Use, but another state lies underneath.
+### [Guarded Evaluation](states/GuardedEvaluation.md)
 
-## The three ways out
+> *"It looks impressive until you check the details."*
 
-- **Burnout:** exhaustion, distance from the job and reduced effectiveness after lasting work stress.
-- **Displacement:** concluding, with evidence, that the work no longer has a viable place.
-- **Disengagement:** having used AI and stopped. That can be a sound decision.
+The person is testing AI while protecting something. Failures count as proof and successes are explained away. This is ordinary human thinking under threat, and the criticism is often correct.
 
-None of these is a failure, and none has to be final.
+- **Recognise it by:** the pattern over several conversations. In one conversation it looks the same as well-founded doubt.
+- **Fine when:** the caution protects quality and the person is not under strain.
+- **Leads to:** Scope Boundary, Calibrated Use, or Identity Shock when the evidence can no longer be explained away.
 
-## The four factors
+### [Values Refusal](states/ValuesRefusal.md)
 
-Four things shape how heavy it feels and what a person can do:
+> *"I know what it can do. That isn't the point."*
 
-- **Identity stakes:** how much of who someone is depends on this work. Skill, status and enjoyment all count.
-- **Delegation level:** how much they hand over, from a simple question (D1) to a whole task they did not see being done (D5).
-- **Verification burden:** how much of the work is now checking what AI made.
-- **Barriers:** what is in the way, such as access, money and credits, rules, lack of time and training, or disapproval.
+The person declines AI on principle, for example because of consent, jobs or the environment. A better tool changes nothing.
 
-Look at barriers first. Someone who is blocked cannot show what they would choose.
+- **Recognise it by:** the objection also holds for work where they have nothing to lose. Motives can be mixed, and that does not make the objection false.
+- **Fine when:** it is their own choice and they are not punished for it.
+- **Leads to:** often nowhere, and that is acceptable.
 
-## How people move
+### [Identity Shock](states/IdentityShock.md)
 
-The diagram shows the most common moves the model expects. The [full overview](Overview8.md#how-the-states-connect) has the complete version.
+> *"I spent fifteen years learning to do that."*
+
+AI does the thing the person's working life was built around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
+
+- **Recognise it by:** withdrawal, irritation, tiredness or compulsive testing. People rarely put it into words while it is happening.
+- **Fine when:** it passes. It is painful and not a weakness.
+- **Leads to:** Scope Boundary most often, and sometimes directly to Calibrated Use.
+
+If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough. Talk to a doctor or psychologist.
+
+### [Scope Boundary](states/ScopeBoundary.md)
+
+> *"Fine for the first draft. Not for the parts that matter."*
+
+The person has drawn a line: AI here, not there. The line sits around what makes the work theirs, and it can rest on skill, enjoyment or principle.
+
+- **Recognise it by:** asking what they would do if a better version came out for the part they keep. They usually answer at once.
+- **Fine when:** the line works and they can live with it. It can last a whole career.
+- **Leads to:** Calibrated Use, if they choose to test the line and move it.
+
+### [Calibrated Use](states/CalibratedUse.md)
+
+> *"It's good for this and useless for that, and I know which is which."*
+
+The person's trust in AI roughly matches what it can do. They use it where it helps and skip it where it does not, which can mean a lot of use or very little.
+
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it.
+- **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
+- **Leads to:** Overuse when volume outruns judgement, or Burnout when the checking becomes too much.
+
+### [Overuse](states/Overuse.md)
+
+> *"I just run everything through it now."*
+
+The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that checking and thinking decline. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
+
+- **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
+- **Fine when:** it is a short phase of trying things out.
+- **Leads to:** Calibrated Use when the reason falls away, or Burnout when the cost becomes too high.
+
+## Three ways out
+
+People can also stop. None of these is a failure, and none has to be final.
+
+- **Burnout.** *"I don't want to look at any of it any more."* Exhaustion, distance from the job and reduced effectiveness after lasting work stress. Involve a doctor, not only a manager.
+- **Displacement.** *"There isn't a version of this job left for me."* The person concludes, with evidence, that their work no longer has a viable place. The way forward is usually a new field.
+- **Disengagement.** *"I stopped bothering with it."* The person used AI and stopped. The tool may have let them down, the pressure may have been too much, or it simply did not help.
+
+## How the states connect
+
+The diagram shows the moves the model expects to be most common. Nobody has measured them, and the [full overview](Overview8.md#how-the-states-connect) shows more.
 
 ```mermaid
 flowchart TD
@@ -80,14 +152,20 @@ flowchart TD
     BO --> CU
 ```
 
-AI tools change quickly, so an opinion can go out of date while the person stays the same. Before naming a state, ask: **which work, which tool, and when was it last tried?**
+A setback usually follows an event: a new model suddenly does much more, a familiar tool changes or gets too expensive, AI becomes compulsory, a colleague overtakes someone with it, or it makes a serious mistake.
 
-## How to use it
+**Tools also change faster than opinions.** "I tried it and it was useless" may have been right two years ago. Trust in one tool says little about another. So ask three things before naming a state: which work, which tool, and when was it last tried?
 
-- **For yourself:** pick one kind of work and see which state sounds like you. Is it sustainable and freely chosen? Then nothing needs to change.
-- **With someone else:** offer the descriptions and let them choose.
-- **For a team:** look at conditions, not people.
+## How to use the model
 
-Do not use it for hiring, dismissal, pay or performance reviews, for labelling people, or for diagnosing health problems. When in doubt, ask: **"If the model is wrong about this person, what happens to them?"** If the answer touches their job or their reputation, do not use it.
+- **For yourself:** pick one kind of work and see which state sounds like you. If it is sustainable and freely chosen, nothing needs to change.
+- **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
+- **For a team:** look at conditions, not people. Ask about barriers, checking, time to practise and whether people can say no.
 
-If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough. Talk to a doctor or psychologist.
+Sometimes the honest answer is "not known yet". One conversation is rarely enough.
+
+Do not use the model for hiring, dismissal, pay or performance reviews, to label people behind their back, to push someone out of a choice that works for them, or to diagnose a health problem. When in doubt, ask: **"If the model is wrong about this person, what happens to them?"** If it touches their job or their reputation, do not use it.
+
+## How the model could be wrong
+
+It would count against the model if readers cannot match example cases to the right state, if people turn out to have one attitude to AI across all their work, or if barriers explain nearly everything. A [first test](tests/Results8.md) used AI readers only, so the real test with people is still to come.

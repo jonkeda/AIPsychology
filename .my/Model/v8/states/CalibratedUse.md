@@ -49,7 +49,7 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 
 ## What helps
 
-The [helping guide](../Helping8.md#calibrated-use) has more. These are guesses.
+[What helps](../WhatHelps8.md#calibrated-use) has more. These are guesses.
 
 **If this is you**
 

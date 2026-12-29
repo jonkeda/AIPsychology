@@ -40,7 +40,7 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 ## What helps
 
-The [helping guide](../Helping8.md#identity-shock) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#identity-shock) has more. These are guesses unless marked.
 
 **If this is you**
 

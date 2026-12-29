@@ -45,7 +45,7 @@ This is where people discover what AI could mean for them, and that is often som
 
 ## What helps
 
-The [helping guide](../Helping8.md#open-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#open-evaluation) has more. These are guesses unless marked.
 
 **If this is you**
 

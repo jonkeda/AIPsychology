@@ -1,6 +1,6 @@
 # Evidence — Version 8
 
-This file lists what supports [the model](Overview8.md) and [Helping8.md](Helping8.md), and what does not. **No study has tested the model as a whole.** The parts have support of very different strength.
+This file lists what supports [the model](Overview8.md) and [What helps](WhatHelps8.md), and what does not. **No study has tested the model as a whole.** The parts have support of very different strength.
 
 Sources were looked up on 29 December 2026. For several of them only the abstract or a summary was read. These are marked † and should be read in full before anything is published.
 
@@ -45,7 +45,7 @@ The table gives the status of each main claim in the model.
 | Some people hide their use of AI | **Reported** | [31] | Preprint. People may report less than they do |
 | The moves in the diagram | **Guess** | Model | No study has measured them |
 
-## Claims about helping people
+## Claims about what helps
 
 | Claim | Status | Basis | Main doubt |
 | --- | --- | --- | --- |

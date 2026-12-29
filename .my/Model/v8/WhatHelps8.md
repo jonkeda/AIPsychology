@@ -1,8 +1,8 @@
-# Helping People Move On — Version 8
+# What Helps — Version 8
 
 This guide goes with [Model8.md](Model8.md). It covers what keeps people in a state, what tends to backfire, what may help and who can act.
 
-"Better" means sustainable and freely chosen, not more AI. If a person's situation is already both, there is nothing to fix.
+It is meant for someone reading about themselves as much as for a manager. "Better" means sustainable and freely chosen, not more AI. If a situation is already both, nothing has to change and nobody has to move. Often it is the conditions that need changing, not the person.
 
 ## How sure is this advice?
 

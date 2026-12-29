@@ -15,7 +15,7 @@ Version 8 has 8 states, 3 ways out and 4 factors, in plain language.
 | [Model8.md](.my/Model/v8/Model8.md) | Summary of the model |
 | [Overview8.md](.my/Model/v8/Overview8.md) | Full overview: every state, factor and limit |
 | [State pages](.my/Model/v8/states/) | One page per state: examples, look-alikes, advice and what is not known |
-| [Helping8.md](.my/Model/v8/Helping8.md) | What helps people move on, and what backfires |
+| [WhatHelps8.md](.my/Model/v8/WhatHelps8.md) | What helps in each state, and what backfires |
 | [Uses8.md](.my/Model/v8/Uses8.md) | Other uses: planning a rollout, team agreements, what to measure |
 | [Example cases](.my/Model/v8/tests/Cases8.md) and [results](.my/Model/v8/tests/Results8.md) | A first test of whether the states can be told apart |
 | [Evidence8.md](.my/Model/v8/Evidence8.md) | What is supported by research, what is a guess, and the sources |

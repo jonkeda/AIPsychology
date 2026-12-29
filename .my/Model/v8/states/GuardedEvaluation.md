@@ -48,7 +48,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 ## What helps
 
-The [helping guide](../Helping8.md#guarded-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#guarded-evaluation) has more. These are guesses unless marked.
 
 **If this is you**
 

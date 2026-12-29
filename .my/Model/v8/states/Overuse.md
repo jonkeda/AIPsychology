@@ -50,7 +50,7 @@ It leads back to Calibrated Use when the reason falls away, or to Burnout when t
 
 ## What helps
 
-The [helping guide](../Helping8.md#overuse) lists what to change for each reason. These are guesses.
+[What helps](../WhatHelps8.md#overuse) lists what to change for each reason. These are guesses.
 
 **If this is you**
 

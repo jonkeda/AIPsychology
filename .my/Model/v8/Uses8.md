@@ -1,6 +1,6 @@
 # Other Uses of the Model — Version 8
 
-[Model8.md](Model8.md) helps people understand where they are, and [Helping8.md](Helping8.md) covers what may help them move on. This page covers what else the model is good for. None of these uses requires placing anyone in a state.
+[Model8.md](Model8.md) helps people understand where they are, and [What helps](WhatHelps8.md) covers what may help in each state. This page covers what else the model is good for. None of these uses requires placing anyone in a state.
 
 All of them are guesses. They follow from the model, and nobody has tested them.
 

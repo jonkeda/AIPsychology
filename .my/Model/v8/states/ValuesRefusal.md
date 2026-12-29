@@ -51,7 +51,7 @@ A team gains too. Someone who refuses often asks the questions that others skip.
 
 ## What helps
 
-The [helping guide](../Helping8.md#values-refusal) has more. This page gives no advice on moving someone out of this state. That is their decision.
+[What helps](../WhatHelps8.md#values-refusal) has more. This page gives no advice on moving someone out of this state. That is their decision.
 
 **If this is you**
 
