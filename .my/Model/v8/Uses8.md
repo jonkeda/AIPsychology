@@ -55,4 +55,4 @@ For people who build tools, the factors point to a few features: show how many c
 - Predicting who will struggle.
 - Selling the model as a test of "AI readiness".
 
-The model has no measurements behind it that could carry such a use. The full list of uses to avoid is in [Model8.md](Model8.md#what-it-must-not-be-used-for).
+The model has no measurements behind it that could carry such a use. The full list of uses to avoid is in [the full overview](Overview8.md#what-it-must-not-be-used-for).

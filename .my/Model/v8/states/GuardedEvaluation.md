@@ -2,7 +2,7 @@
 
 > *"It looks impressive until you check the details."*
 
-A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof. Successes are explained away. This page adds detail to the short description in [Model8.md](../Model8.md). The quotes and cases are invented to make the state recognisable. They are not real people.
+A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof. Successes are explained away. This page adds detail to the description in [the full overview](../Overview8.md#guarded-evaluation). The quotes and cases are invented to make the state recognisable. They are not real people.
 
 ## What it feels like from the inside
 

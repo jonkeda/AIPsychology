@@ -1,6 +1,6 @@
 # Evidence — Version 8
 
-This file lists what supports [Model8.md](Model8.md) and [Helping8.md](Helping8.md), and what does not. **No study has tested the model as a whole.** The parts have support of very different strength.
+This file lists what supports [the model](Overview8.md) and [Helping8.md](Helping8.md), and what does not. **No study has tested the model as a whole.** The parts have support of very different strength.
 
 Sources were looked up on 29 December 2026. For several of them only the abstract or a summary was read. These are marked † and should be read in full before anything is published.
 
@@ -62,7 +62,7 @@ The table gives the status of each main claim in the model.
 | Arguing makes people more stubborn | **Not supported** | [21] | Political facts, not professional identity |
 | Too high expectations lead to disappointment | **Reported** | [7] | Part of the drop may be chance: people who start very high tend to score lower the second time |
 
-Two of these correct earlier versions. The version 7 drafts said that arguing hardens a guarded person's position. Large experiments on political topics rarely find that effect, so version 8 no longer claims it. The version 7 drafts also called skill loss an open question. There is now early evidence.
+It is often said that arguing makes a guarded person dig in. Large experiments on political topics rarely find that effect, so the model does not claim it.
 
 ## What is new here, and what is not
 
@@ -73,7 +73,7 @@ Two of these correct earlier versions. The version 7 drafts said that arguing ha
 - Levels of automation have been described since at least 2000 [23]. A five-level scale for AI agents appeared in 2025 [24]. It runs from operator to observer. D1–D5 is similar, but starts from what the person hands over instead of the role they play.
 - Stages of identity crisis and recovery around AI, with setbacks, have been described for university teachers [5].
 
-**Possibly new:** combining states per kind of work, identity stakes, barriers, movement in both directions and practical help in one model for working people. The search for this version was broad but not systematic, so earlier work may have been missed.
+**Possibly new:** combining states per kind of work, identity stakes, barriers, movement in both directions and practical help in one model for working people. The search was broad but not systematic, so earlier work may have been missed.
 
 ## Measures that already exist
 

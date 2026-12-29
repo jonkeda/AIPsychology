@@ -1,10 +1,10 @@
 # Example Cases — Version 8
 
-These 53 invented cases test whether readers can tell the states in [Model8.md](../Model8.md) apart. All people in them are made up. The answers are in [Results8.md](Results8.md), so read that file afterwards.
+These 53 invented cases test whether readers can tell the states in [the model](../Overview8.md) apart. All people in them are made up. The answers are in [Results8.md](Results8.md), so read that file afterwards.
 
 ## How to use them
 
-1. Read "The eight states" and "Three ways out" in [Model8.md](../Model8.md#the-eight-states).
+1. Read "The eight states" and "Three ways out" in [the full overview](../Overview8.md#the-eight-states).
 2. For each case, write down the state or way out that fits best. "Going along" and "none fits" are also allowed.
 3. Add a second choice if it was a close call.
 4. Work alone, and compare with others only at the end.
