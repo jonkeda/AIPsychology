@@ -4,11 +4,28 @@
 
 A descriptive model of how knowledge workers and creatives psychologically adapt to AI — covering identity dynamics, emotional response, delegation depth, social context, and external disruption.
 
+## Version 8 (newest, draft)
+
+**[Start here → Model8.md](.my/Model/v8/Model8.md)**
+
+Version 8 has 8 states, 3 ways out and 4 factors, in plain language.
+
+| File | Purpose |
+|------|---------|
+| [Model8.md](.my/Model/v8/Model8.md) | Summary of the model |
+| [Overview8.md](.my/Model/v8/Overview8.md) | Full overview: every state, factor and limit |
+| [State pages](.my/Model/v8/states/) | One page per state: examples, look-alikes, advice and what is not known |
+| [WhatHelps8.md](.my/Model/v8/WhatHelps8.md) | What helps in each state, and what backfires |
+| [Uses8.md](.my/Model/v8/Uses8.md) | Other uses: planning a rollout, team agreements, what to measure |
+| [Example cases](.my/Model/v8/tests/Cases8.md) and [results](.my/Model/v8/tests/Results8.md) | A first test of whether the states can be told apart |
+| [Choices8.md](.my/Model/v8/Choices8.md) | Why the model is built this way, with alternatives and objections |
+| [Evidence8.md](.my/Model/v8/Evidence8.md) | What is supported by research, what is a guess, and the sources |
+
 ## The Model (V6)
 
 **[Start here → Model6.md](.my/Model/v6/Model/Model6.md)**
 
-V6 is the current version. It is a descriptive-first rewrite of V5, split into per-state files with mermaid diagrams. Read `Model6.md` first — it is self-contained in about five minutes and links to everything else.
+V6 is the last fully reviewed version. It is a descriptive-first rewrite of V5, split into per-state files with mermaid diagrams. Read `Model6.md` first — it is self-contained in about five minutes and links to everything else.
 
 ### States
 
@@ -66,6 +83,7 @@ A single-page app (no tracking, no data sent anywhere) that helps you — or you
 
 ## Earlier versions
 
+- [**V7 design drafts**](.my/Model/v7/Design/00-index.md) — design documents and plans, never finished as a model. V8 was built from them.
 - [**V5**](.my/Model/v5/Model5.md) — frozen; the source V6 was built from.
 - [**V5 → V6 implementation plan**](.my/Model/v5/V5V6/00-Plan-Overview.md) — all 10 planning slices documenting what changed and why.
 - [**V5 reviews**](.my/Model/v5/Reviews/) — 12 critical reviews of V5 that informed V6.
