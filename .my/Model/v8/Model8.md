@@ -43,7 +43,7 @@ The first three factors change how strongly a state is felt. The fourth limits w
 
 **D5 Objective.** *"Get this done and report back."* The person sets the goal and decides whether to accept the result. They are responsible for something they did not see being made.
 
-**Verification burden** is how much of the work has become checking what AI produced. When more arrives than anyone could check, people start approving work unread. That goes against their own standards and can wear them down. At work, the cause is usually how the work is organised, not the person.
+**Verification burden** is how much of the work has become checking what AI produced. Checking does not have to mean reading everything. Tests, samples or a second person can carry part of it. When more arrives than people and controls can handle, work gets approved without anyone knowing how it was checked. That can go against a person's own standards and wear them down. At work, the cause is usually how the work is organised, not the person.
 
 **Barriers** are things outside a person's attitude that limit their use: no access, no money or credits, rules, no time to learn, or disapproval from others. They matter in every state, because credits can run out halfway through the work. To see past a barrier, ask: "What would you do if this were gone tomorrow?"
 
@@ -119,7 +119,7 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 The person's trust in AI roughly matches what it can do. They use it where it helps and skip it where it does not, which can mean a lot of use or very little.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
 - **Leads to:** Overuse when volume outruns judgement, or Burnout when Overload goes on too long.
 
@@ -127,7 +127,7 @@ The person's trust in AI roughly matches what it can do. They use it where it he
 
 > *"I just run everything through it now."*
 
-The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that checking and thinking decline. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
+The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines and the person can no longer say how the work was checked. Leaving something unread is not a sign by itself. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
 
 - **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
 - **Fine when:** it is a short phase of trying things out.

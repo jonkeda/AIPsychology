@@ -12,7 +12,7 @@ The model shows what tends to go wrong when an organisation introduces AI, befor
 | --- | --- |
 | **1. Remove barriers** | Can everyone who should use it get access, credits and time? |
 | **2. Choose where to start** | Which work matters least to people's identity? |
-| **3. Arrange the checking** | Who checks the output, and how much can they handle? |
+| **3. Arrange the checking** | What does a person check, what do automatic checks cover, and how much can they handle? |
 | **4. Leave room for "no"** | What happens to someone who declines, for a task or altogether? |
 | **5. Look for gains** | What would people like to be able to do that they cannot do now? |
 | **6. Plan for change** | What happens when the tool changes, gets dearer or disappears? |
@@ -24,7 +24,7 @@ Step 3 is the easiest to forget. Producing more is quick, and checking more is n
 A team can use the factors as an agenda, without discussing anyone's feelings about AI. One meeting can settle these points:
 
 - **Hand over:** which tasks may go to AI, and up to which delegation level?
-- **Check:** what gets a full review, what gets a sample, and who does it?
+- **Check:** what does a person read in full, what gets a sample, what can pass on automatic checks, and who answers for it?
 - **Keep:** which work do we want to go on doing ourselves, and why?
 - **Say so:** when do we tell each other, or a client, that AI was used?
 - **Decline:** when can someone say no without explaining?

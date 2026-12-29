@@ -82,6 +82,14 @@ All three apply to every state. Someone in Values Refusal can find it worthwhile
 
 **The strongest objection.** If barriers explain nearly all the differences between people, the states are not needed. The model names this as one way it could be wrong.
 
+## Good checks can replace reading everything
+
+**The alternative** is a stricter rule: whoever uses AI must read and understand all of its output. Anything unread would then count as Overuse.
+
+**Why not.** AI can produce more than anyone can read, above all in software. Some software companies now let low-risk changes through on automatic checks, and have people read the risky ones [49], [52]. Organisations have long worked this way with other things. A director does not read every invoice, because there are controls and someone answers for them. So the model asks whether the person knows how the work was checked, and not whether they read it all.
+
+**The strongest objection.** Checks can miss things. When researchers ran 30 accepted improvements by AI agents again, 18 did what they promised [51]. People who stop reading may also lose the skill to judge the work or to design good checks [48]. And in a survey of 377 engineers and leaders, 82% said they still review most or all AI code by hand [50]. That is why the model keeps reading for risky work, and for work without good checks.
+
 ## Speed and tools are not factors
 
 **The alternatives** are a fifth factor for the speed of change, or separate states for each AI tool.
