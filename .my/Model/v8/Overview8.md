@@ -91,15 +91,17 @@ The step from D4 to D5 matters most. At D4 the person sees the work happen. At D
 
 Verification burden is how much of the work has become checking what AI produced.
 
+Checking is more than reading. For some work, controls can take over part of it: tests, samples, a comparison with the source or a second person. A director does not read every invoice either, because the invoices are matched with orders and someone answers for the process. Where no such controls exist, as with most letters and reports, reading is still the check.
+
 | Level | What it looks like |
 | --- | --- |
 | **Small** | Checking is a minor step |
 | **Large** | Checking takes up a real part of the day |
-| **Too much** | More arrives than anyone could check properly |
+| **Too much** | More arrives than people and controls can check properly |
 
-At "too much", a person can approve work unread, lower the standard, refuse the volume or redesign the process. Only the last one solves the problem. The burden often comes from how work is organised, so it says nothing about the person's attitude.
+At "too much", a person can approve work without knowing how it was checked, lower the standard, refuse the volume or redesign the process. Only the last one solves the problem. The burden often comes from how work is organised, so it says nothing about the person's attitude.
 
-Approving work unread has a cost of its own. A person who knows they did not check it, and signs anyway, goes against their own standards, and that can wear them down even when nothing goes wrong.
+Approving unchecked work has a cost of its own. A person who knows that neither they nor anything else checked it, and signs anyway, goes against their own standards, and that can wear them down even when nothing goes wrong.
 
 ### Barriers
 
@@ -230,7 +232,7 @@ The person's trust in AI roughly matches what AI can do. They use it where it he
 
 Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are, because it lets them do things they could not do before.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. They know what they read themselves and which checks they rely on for the rest. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
 - **Leads to:** Overuse when volume outruns judgement. Burnout when the checking becomes too much. Back to Guarded Evaluation or Identity Shock when tools or conditions change sharply.
 
@@ -240,7 +242,7 @@ Calibrated Use can mean using AI a lot or very little. Someone who tested it fai
 
 > *"I just run everything through it now."*
 
-The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that checking and thinking decline while volume grows.
+The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines while volume grows, and that the person can no longer say how the work was checked. Leaving something unread is not a sign by itself, as long as good checks cover it.
 
 There is always something that keeps it going, and usually more than one thing:
 

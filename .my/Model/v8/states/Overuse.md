@@ -2,13 +2,13 @@
 
 > *"I just run everything through it now."*
 
-A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use.
+A person in Overuse uses AI more than their own judgement supports. The volume goes up while the thinking goes down, and the person can no longer say how the work was checked. Heavy use alone is not Overuse. Leaving something unread is not Overuse either, if good checks cover it and the person knows what they miss.
 
 ## What it feels like from the inside
 
 Often it feels good, at least at first. Things get finished. There is always one more thing to try.
 
-Later the feeling can change. The day is full, yet it is hard to say what was accomplished. Starting without AI feels strange. Reading the output properly feels like a delay.
+Later the feeling can change. The day is full, yet it is hard to say what was accomplished. Starting without AI feels strange. Checking the output properly feels like a delay.
 
 ## Five reasons that keep it going
 
@@ -30,14 +30,14 @@ One sentence never proves a state. These are examples of how it can sound.
 
 - **Excitement:** "One more prompt and then I'm going to bed."
 - **Anxiety:** "I run every message past it now, even the ones to my sister."
-- **Pressure to produce:** "I haven't read all of it, but it looks good and it has to go out."
+- **Pressure to produce:** "No idea if anyone checked it, but it looks good and it has to go out."
 - **Fitting in:** "If you're not using it for everything, you're behind."
 - **Obligation:** "I let it write a summary nobody reads, because it counts."
 - **Any reason:** "I couldn't tell you why it says that. It usually knows."
 
 **Listen for:** much about speed and amount, little about what was wrong or thrown away.
 
-**Sounds like it, but isn't:** "I'm in it all day. I threw away half of what it made." That is heavy use with judgement, so Calibrated Use.
+**Sounds like it, but isn't:** "I'm in it all day. I threw away half of what it made." That is heavy use with judgement, so Calibrated Use. The same goes for: "I don't read all of it. I know what the tests catch, and I read the rest."
 
 ## Example cases
 
@@ -49,17 +49,17 @@ One sentence never proves a state. These are examples of how it can sound.
 
 **The family historian.** Els lets AI fill in her family tree and adds dozens of ancestors every evening. It is thrilling. She stopped looking at the parish records weeks ago, and one great-grandfather is now younger than his son. *Overuse, in a hobby, kept going by excitement.*
 
-## Approving what was not read
+## Approving without knowing how it was checked
 
-Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
+Overuse often ends in a signature under work when nobody knows how it was checked. Nobody read it, and no test, sample or second person looked at it either. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
 
-It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
+It can also happen without Overuse, when more arrives than people and controls can handle. Then the workload is the problem, not the person.
 
 ## Overuse is not Overload
 
 The words look alike, but they mean different things. **Overuse** is about judgement: the person uses more than they can stand behind. **Overload** is about capacity: there is more to follow than a head can hold, for example with many sessions running for weeks.
 
-Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout.
+Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions has less attention for checking and more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout.
 
 ## Promoting AI to others
 
@@ -67,7 +67,7 @@ Someone who is excited may start to convince everyone else. If they cannot say w
 
 ## States that look alike
 
-- **Calibrated Use:** the person can say what they checked and what they threw away. Ask: "What did it get wrong this week?"
+- **Calibrated Use:** the person can say how the work was checked and what they threw away. Ask: "What did it get wrong this week?"
 - **Open Evaluation:** the person is trying many things for a while, in order to form a view. Ask: "What have you decided not to use it for?"
 - **Going along:** the person would stop if nobody counted. Ask: "What would you do if nobody checked?"
 
@@ -85,13 +85,13 @@ What helps depends on the reason, as described above. [What helps](../WhatHelps8
 
 1. Find your reason. Ask how a week without AI would feel: a relief, a nuisance or a threat?
 2. Keep what you gain. Name the two or three uses that really help you.
-3. Pick one kind of output that you will always read in full.
+3. Decide what you will always read in full, and how the rest gets checked.
 4. Do one small task alone first, and compare it with the AI version afterwards.
 
 **If you manage someone here**
 
 - Look at your targets before you look at the person.
-- Ask: "What are we not checking any more?"
+- Ask: "How do we know this is right?" and "What are we not checking any more?"
 - Do not praise volume. Do not simply tell them to use less.
 
 ## What is not known

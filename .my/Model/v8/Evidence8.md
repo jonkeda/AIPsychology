@@ -32,7 +32,9 @@ The table gives the status of each main claim in the model.
 | Overload can happen in Calibrated Use as well as Overuse | **Guess** | Model | Not studied |
 | Short-term tiredness can build up into lasting exhaustion | **Reported** | [45] | About work in general. The studies over time are mixed |
 | Overload leads to Burnout, and rest tells them apart | **Guess** | Combines [10] and [45] | Nobody has followed people with Overload over time |
-| Approving work unread, and knowing it, wears people down | **Guess** | Experience | No supporting study is known to the author |
+| Approving work without knowing how it was checked wears people down | **Guess** | Experience | No supporting study is known to the author |
+| Some software companies let low-risk changes through without a person reading them | **Reported** | [49], [52] | Companies describing their own methods. In [50], 82% said they still review most or all AI code by hand |
+| Good checks can replace reading for low-risk work | **Guess** | Fits [48] and [49] | [48] is an argument, not a test. In [51], accepted changes often did not do what they promised |
 | Burnout follows from high demands and few resources | **Established** | [12], [13] | Not specific to AI |
 | Verification burden leads to burnout | **Guess** | Combines [10] and [12] | Mental fatigue is not the same as burnout |
 | People lean on different AI tools for different tasks | **Reported** | [32] | The author works for a company in this market |
@@ -63,6 +65,7 @@ The table gives the status of each main claim in the model.
 | Recognising strengths reduces defensive reactions | **Reported** | [25] | One profession, measured directly afterwards |
 | Support makes people hide their AI use less | **Reported** | [31] | Shows a link, not a cause |
 | People do not reliably notice that a system was updated | **Reported** | [34] | Face recognition |
+| Letting the risk decide how much a person reads helps | **Guess** | Fits [48] and [49] | Used in practice, but no independent comparison was found |
 | Changing tools less often and warning people helps | **Guess** | Follows from [33] and [34] | Not tested |
 | The uses in [Uses8.md](Uses8.md) work | **Guess** | Model | Nobody has tried them |
 | Clear credit limits and agreements help | **Guess** | Model | No study found |
@@ -132,6 +135,11 @@ Recent studies on AI and work:
 - **[39]** Reif, Larrick and Soll (2025). Evidence of a social evaluation penalty for using AI †. *Proceedings of the National Academy of Sciences*. Four studies with almost 4,500 people, read through a [university summary](https://www.fuqua.duke.edu/duke-fuqua-insights/Is-AI-Damaging-Your-Professional-Image).
 - **[44]** Long, Shi, Mozannar, Murad and Hosn (2026). [ParallelPilot](https://arxiv.org/html/2609.33113v1) †. Interviews with 14 developers and a study with 16. All 14 described the effort of coordinating and following parallel AI sessions. Preprint, from the company that makes such tools.
 - **[46]** Meng, Chen, Lu, Ma and Zang (2025). [Tracing Generative AI in Digital Art](https://arxiv.org/html/2511.03117) †. 17 Chinese digital painters, six of them hobbyists, followed for five years. 13 were left at the end. Preprint.
+- **[48]** Treude (2026). [Software Engineering After Human Comprehension?](https://arxiv.org/html/2612.01434v1) †. Argues that people should review the checks and the exceptions instead of every change, and names loss of skill as an open problem. Position paper, preprint.
+- **[49]** Osmani, Lunt and Wang (2026). [Solving Code Review at Anthropic](https://claude.dev/blog/solving-code-review-at-anthropic/) †. Low-risk changes need no human approval once automatic checks pass, ordinary changes need one person and the riskiest need two. Written by the company that makes Claude, about itself.
+- **[52]** Zalando's review rules (2026), read through a [summary by Port](https://software-factories.port.io/companies/zalando) †. About a third of its changes pass without a person, but only changes to documentation. How this was measured is not given.
+- **[50]** LeadDev (2026). AI Code Review Report †, read through an [article in VentureBeat](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it). 377 engineers and leaders. 82% said they review most or all AI code by hand, and 45% called review capacity the biggest bottleneck. Paid for by a company that sells AI code review.
+- **[51]** Qi and others (2026). [Merged, Not Measured](https://arxiv.org/pdf/2609.37985) †. Of 30 accepted performance fixes by AI agents that were run again, 18 did what they promised and 14 changed behaviour in untested cases. Not a random sample, with data up to October 2025. Preprint.
 
 Research behind the [choices](Choices8.md):
 

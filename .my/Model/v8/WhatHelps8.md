@@ -244,8 +244,10 @@ This can happen in any state where people use AI, and it is mainly an organisati
 
 - Measure how much time goes to checking compared with making.
 - Agree a limit, and lower the volume when it is reached.
-- Automate the checks that can be automated, such as tests.
-- Agree which work needs full review and which needs a sample.
+- Automate the checks that can be automated, such as tests. Do not let the AI that made the work be the only one to check it, or change the checks.
+- Let the risk decide how much a person reads. Agree which work is read in full, which gets a sample and which can pass on automatic checks. Some software companies already work this way. *Reported.*
+- Build the checks first, and read less afterwards. Without good checks, reading is still needed.
+- Make sure that someone can answer four questions about the work: what should it do, how was it checked, what happens if it is wrong, and how can it be undone?
 - Share the reviewing, so that it does not all land on the most careful people.
 - Make clear who is responsible for what. In one software company, people checked every line because they felt answerable for it. *Reported.*
 
@@ -314,6 +316,7 @@ When a role truly requires skills a person does not have, treat that as a questi
 - [ ] Do I know which barriers my team has, and can I explain the ones we keep?
 - [ ] Does everyone know what to do when their credits run out?
 - [ ] Do I know how much time my team spends checking AI output?
+- [ ] For work that nobody reads in full, can someone say how it was checked?
 - [ ] Can people say no to AI for a task without explaining themselves?
 - [ ] Do we measure results instead of AI use?
 - [ ] Did we start with work that matters least to people's identity?
