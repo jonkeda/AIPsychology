@@ -1,25 +1,25 @@
 # AI Adaptation Model — Version 8
 
-This model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors that shape the experience. It is written first for the person going through it, and second for managers who want to help.
+This model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors that shape the experience. It is written first for the person going through it, and second for managers who want to help.
 
-The model is a set of well-grounded guesses, not a tested theory. [The evidence file](Evidence8.md) says which parts rest on research. [What helps](WhatHelps8.md) gives advice for each state, [Other uses](Uses8.md) covers things like planning a rollout, and the [full overview](Overview8.md) has all the details. [Why the model is built this way](Choices8.md) defends the choices behind it.
+The model is a set of well-grounded guesses, not a tested theory. Read more in the [full overview](Overview8.md), [What helps](WhatHelps8.md), [Other uses](Uses8.md), [Why the model is built this way](Choices8.md) and [the evidence](Evidence8.md).
 
 ## Four ideas that carry the model
 
-1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI in the morning and happily let it plan a trip in the afternoon. The first question is always "which work are we talking about?"
-2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for can hurt, even when it works well.
-3. **People move in both directions.** Setbacks are normal, because the tools and the workplace keep changing.
+1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?"
+2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for, or loves doing, can hurt, even when it works well.
+3. **People move in both directions.** Setbacks are normal, because the tools and the world around them keep changing.
 4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
 
 ## What "better" means here
 
-A state is better when it is **sustainable**, **freely chosen** and **worthwhile**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked. Worthwhile means that this way of working gives them something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI, and only the person can say what counts.
+A state is better when it is **sustainable**, **freely chosen** and **worthwhile**. Sustainable means the person could go on like this for a year without harm to their health, skill or standards. Freely chosen means they could do it differently, without being punished and without being blocked. Worthwhile means that this way of doing things gives them something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI, and only the person can say what counts.
 
-It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement by the author, not a research finding. [Other definitions](Choices8.md#what-better-means) are possible.
+It is not better because it involves more AI. Someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one. This is a value judgement, and [other definitions](Choices8.md#what-better-means) are possible.
 
 ## Who the model is for
 
-The model fits people who built up a professional skill before AI could perform it, and who care about that skill. It fits only partly for people who learned their work with AI already present, and for physical and care work. It does not cover people who rely on AI because of a disability, people who are judged by AI, or AI as a companion.
+The model fits people who built up a skill before AI could perform it, and who care about that skill. It does not matter whether they are paid for it. Some parts, such as targets and managers, only apply at work. The model fits only partly for people who learned their skill with AI already present, and for physical and care work. It does not cover people who rely on AI because of a disability, people who are judged by AI, or AI as a companion.
 
 ## What people gain
 
@@ -29,13 +29,13 @@ AI is not only a threat. It can bring **relief** from dull work, **reach** to do
 
 The first three factors change how strongly a state is felt. The fourth limits which states a person can reach at all.
 
-**Identity stakes** are how much of a person's sense of who they are depends on this work. Did it take years to learn? Do others respect them for it? Would they miss doing it? High stakes make the change heavier, and they lower the most a person is willing to hand over.
+**Identity stakes** are how much of a person's sense of who they are depends on this activity. Did it take years to learn? Do others respect them for it? Would they miss doing it? High stakes make the change heavier, and they lower the most a person is willing to hand over.
 
 **Delegation level** is how much a person hands over in one task. It can change from one task to the next. There are five levels.
 
 **D1 Information.** *"Summarise this document."* AI looks things up or sums them up. The person still does all the thinking and all the making.
 
-**D2 Execution.** *"Write this email."* AI does the writing or the making. The person has already decided what it should say.
+**D2 Execution.** *"Write this email."* AI does the making. The person has already decided what it should be.
 
 **D3 Creation.** *"Draft the argument."* AI comes up with the content as well. The person judges whether it is good enough.
 
@@ -43,7 +43,7 @@ The first three factors change how strongly a state is felt. The fourth limits w
 
 **D5 Objective.** *"Get this done and report back."* The person sets the goal and decides whether to accept the result. They are responsible for something they did not see being made.
 
-**Verification burden** is how much of the work has become checking what AI produced. When more arrives than anyone could check, people start approving work unread. That goes against their own standards and can wear them down. The cause is usually how the work is organised, not the person.
+**Verification burden** is how much of the work has become checking what AI produced. When more arrives than anyone could check, people start approving work unread. That goes against their own standards and can wear them down. At work, the cause is usually how the work is organised, not the person.
 
 **Barriers** are things outside a person's attitude that limit their use: no access, no money or credits, rules, no time to learn, or disapproval from others. They matter in every state, because credits can run out halfway through the work. To see past a barrier, ask: "What would you do if this were gone tomorrow?"
 
@@ -55,7 +55,7 @@ The quotes are illustrations, not real interviews. Each name links to a page wit
 
 > *"I haven't really tried it."*
 
-The person has not used AI for this work in any serious way. Either they have not taken it up, or a barrier is in the way. This is not resistance, because nothing is being resisted.
+The person has not used AI for this activity in any serious way. Either they have not taken it up, or a barrier is in the way. This is not resistance, because nothing is being resisted.
 
 - **Recognise it by:** no real use, and no need to defend that. Ask about barriers before drawing conclusions.
 - **Fine when:** they could use AI and have other priorities.
@@ -95,7 +95,7 @@ The person declines AI on principle, for example because of consent, jobs or the
 
 > *"I spent fifteen years learning to do that."*
 
-AI does the thing the person's working life was built around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
+AI does the thing the person built their working life or their free time around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
 
 - **Recognise it by:** withdrawal, irritation, tiredness or compulsive testing. People rarely put it into words while it is happening.
 - **Fine when:** it passes. It is painful and not a weakness.
@@ -110,7 +110,7 @@ If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough.
 The person has drawn a line: AI here, not there. The line sits around what makes the work theirs, and it can rest on skill, enjoyment or principle.
 
 - **Recognise it by:** asking what they would do if a better version came out for the part they keep. They usually answer at once.
-- **Fine when:** the line works and they can live with it. It can last a whole career.
+- **Fine when:** the line works and they can live with it. It can last a lifetime.
 - **Leads to:** Calibrated Use, if they choose to test the line and move it.
 
 ### [Calibrated Use](states/CalibratedUse.md)
@@ -141,13 +141,13 @@ The person uses AI more than their own judgement supports. Heavy use alone is no
 
 People can also stop. None of these is a failure, and none has to be final.
 
-- **Burnout.** *"I don't want to look at any of it any more."* Exhaustion, distance from the job and reduced effectiveness after lasting work stress. Involve a doctor, not only a manager.
-- **Displacement.** *"There isn't a version of this job left for me."* The person concludes, with evidence, that their work no longer has a viable place. The way forward is usually a new field.
-- **Disengagement.** *"I stopped bothering with it."* The person used AI and stopped. The tool may have let them down, the pressure may have been too much, or it simply did not help.
+- **Burnout.** *"I don't want to look at any of it any more."* Exhaustion, distance from the job and reduced effectiveness after lasting work stress. A hobby can run dry too, although the word is meant for work. Involve a doctor, not only a manager.
+- **Displacement.** *"There isn't a version of this job left for me."* This one is about paid work. The person concludes, with evidence, that their work no longer has a viable place. The way forward is usually a new field.
+- **Disengagement.** *"I stopped bothering with it."* The person used AI and stopped. The tool let them down, the pressure was too much, or it simply did not help.
 
 ## How the states connect
 
-The diagram shows the moves the model expects to be most common. Nobody has measured them, and the [full overview](Overview8.md#how-the-states-connect) shows more.
+These are the moves the model expects most. Nobody has measured them, and the [full overview](Overview8.md#how-the-states-connect) shows more.
 
 ```mermaid
 flowchart TD
@@ -166,20 +166,20 @@ flowchart TD
     BO --> CU
 ```
 
-A setback usually follows an event: a new model suddenly does much more, a familiar tool changes or gets too expensive, AI becomes compulsory, a colleague overtakes someone with it, or it makes a serious mistake.
+A setback usually follows an event: a new model suddenly does much more, a familiar tool changes or gets too expensive, AI becomes compulsory, someone else overtakes them with it, or it makes a serious mistake.
 
-**Tools also change faster than opinions.** "I tried it and it was useless" may have been right two years ago. Trust in one tool says little about another. So ask three things before naming a state: which work, which tool, and when was it last tried?
+**Tools also change faster than opinions.** "I tried it and it was useless" may have been right two years ago. So ask three things before naming a state: which activity, which tool, and when was it last tried?
 
 ## How to use the model
 
-- **For yourself:** pick one kind of work and see which state sounds like you. If it is sustainable, freely chosen and worthwhile, nothing needs to change.
+- **For yourself:** start with who you are. What do you do, at work and in your free time, and what would you miss? Then look at where AI comes in, pick one activity and see which state sounds like you. If it is sustainable, freely chosen and worthwhile, nothing needs to change.
 - **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 - **For a team:** look at conditions, not people. Ask about barriers, checking, time to practise and whether people can say no.
 
-Sometimes the honest answer is "not known yet". One conversation is rarely enough.
+Sometimes the honest answer is "not known yet".
 
 Do not use the model for hiring, dismissal, pay or performance reviews, to label people behind their back, to push someone out of a choice that works for them, or to diagnose a health problem. When in doubt, ask: **"If the model is wrong about this person, what happens to them?"** If it touches their job or their reputation, do not use it.
 
 ## How the model could be wrong
 
-It would count against the model if readers cannot match example cases to the right state, if people turn out to have one attitude to AI across all their work, or if barriers explain nearly everything. A [first test](tests/Results8.md) used AI readers only, so the real test with people is still to come.
+It would count against the model if readers cannot match example cases to the right state, if people turn out to have one attitude to AI in everything they do, or if barriers explain nearly everything. A [first test](tests/Results8.md) used AI readers only, so the real test with people is still to come.

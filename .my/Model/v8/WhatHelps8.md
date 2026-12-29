@@ -4,6 +4,8 @@ This guide goes with [Model8.md](Model8.md). It covers what keeps people in a st
 
 It is meant for someone reading about themselves as much as for a manager. "Better" means sustainable, freely chosen and worthwhile, not more AI. If a situation is already all three, nothing has to change and nobody has to move. Often it is the conditions that need changing, not the person.
 
+Much of the advice is about work, because that is where other people set the conditions. For a hobby, read [the short part on hobbies](#when-it-is-a-hobby) as well.
+
 ## How sure is this advice?
 
 Every piece of advice carries one of three labels. [Evidence8.md](Evidence8.md) lists the sources.
@@ -45,6 +47,19 @@ Ask which tool the person tried and when. An opinion based on an old version is 
 - Accept "I'll wait" as an answer, and agree when to look again. *Guess.*
 
 **You could:** note the date and the tool next to each conclusion about AI, and look at the oldest one twice a year.
+
+## When it is a hobby
+
+In a hobby there is no manager, so the advice for managers does not apply. The "You could" lines do. These are guesses:
+
+- Ask first what the hobby is for. If the making is the fun, faster is not better.
+- Keep the part you enjoy, and hand over only what stands in its way.
+- "I just don't want to" is a complete reason. Nobody needs a better one for their free time.
+- Set your own limits on time and money, because nobody else will.
+- Agree in a club or group when AI is welcome and when people say that they used it. Competitions need a clear rule.
+- When someone else's hobby is touched by AI, ask what they love about it. "But it's only a hobby" makes it worse.
+
+**You could:** ask yourself whether you would still do this if AI did it perfectly. If the answer is yes, you know what to protect.
 
 ## Barriers come first
 

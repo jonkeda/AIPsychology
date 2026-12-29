@@ -28,6 +28,8 @@ Sometimes the person protects the quality of the work or the safety of a client.
 
 **The accountant.** Priya refuses to use AI for client files. Her firm has no approved tool, and the rules on client data are unclear. *Not Guarded Evaluation. This is a barrier, and her refusal is correct.*
 
+**The amateur photographer.** Kees shows his bird pictures at a club. When a member brings a picture made with AI, he finds the wrong feathers within seconds. The next one has no mistakes, and he says that a picture without the cold morning means nothing. *Probably Guarded Evaluation, in a hobby. If he would say the same about every AI picture, whatever its quality, it may be a Values Refusal or a Scope Boundary.*
+
 ## States that look alike
 
 - **Open Evaluation:** good results change the person's opinion. Ask: "When did it last surprise you in a good way?"

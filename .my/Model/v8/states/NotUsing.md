@@ -2,7 +2,7 @@
 
 > *"I haven't really tried it."*
 
-A person in Not Using makes no serious use of AI for this kind of work. They may have heard a lot about it and may even have opinions, but they have not put those to the test. The quotes and cases on this page are invented.
+A person in Not Using makes no serious use of AI for this activity, at work or in a hobby. They may have heard a lot about it and may even have opinions, but they have not put those to the test. The quotes and cases on this page are invented.
 
 Not Using is not resistance. Nothing is being resisted.
 
@@ -22,7 +22,7 @@ For some there is a small unease: everybody seems to be further along. For other
 - no money, or a plan with too few credits
 - rules that forbid it, or rules nobody can explain
 - no time to learn and nobody to ask
-- colleagues or clients who would think less of them
+- colleagues, clients or fellow hobbyists who would think less of them
 
 From outside, the two look the same. The question that separates them is: **"What would you do if this were gone tomorrow?"**
 
@@ -34,6 +34,8 @@ From outside, the two look the same. The question that separates them is: **"Wha
 
 **The estate agent.** Bas tried AI two years ago for house descriptions, found it useless and never looked again. *Disengagement, because he used it and stopped. His conclusion may also be out of date.*
 
+**The gardener.** Ria keeps a vegetable garden and a notebook with twenty years of sowing dates. Her neighbour asks an app what to plant. She is mildly curious and has never tried it. *Not Using, in a hobby, by choice.*
+
 ## States that look alike
 
 - **Values Refusal:** the person has thought about it and declines on principle. Ask: "Is there a reason you don't want to use it?"
@@ -43,7 +45,7 @@ From outside, the two look the same. The question that separates them is: **"Wha
 
 ## How people get here, and where it can lead
 
-Everyone starts here for every kind of work. Someone can use AI every day for one task and be in Not Using for another.
+Everyone starts here for every activity. Someone can use AI every day for one task and be in Not Using for another.
 
 What ends it is a first real encounter: the moment AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. If the work matters little to them, they may go straight to Calibrated Use.
 

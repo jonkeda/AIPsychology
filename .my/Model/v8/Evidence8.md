@@ -16,7 +16,10 @@ The table gives the status of each main claim in the model.
 
 | Claim | Status | Basis | Main doubt |
 | --- | --- | --- | --- |
-| Attitude to AI differs per kind of work | **Reported** | [1], [2] | The studies measured preferences for tasks, not states |
+| Attitude to AI differs per activity | **Reported** | [1], [2] | The studies measured preferences for tasks at work, not states and not hobbies |
+| People can build an identity around a hobby | **Reported** | [47] | Only an encyclopedia summary was read |
+| The states also occur in hobbies | **Guess** | Fits [46] and [47] | Nearly all evidence in this file comes from work |
+| Hobbyists are less positive about AI than professionals | **Reported** | [46] | Three hobbyists and five professionals compared, so a hint at most |
 | Identity stakes make people hand over less | **Reported** | [1] | In [2] the identity question had no effect, but loss of fulfilment did |
 | Identity stakes make the experience harder | **Guess** | Fits [3], [4], [5], [6] | Nobody has measured stakes first and followed people afterwards |
 | Status and enjoyment belong in identity stakes | **Reported** | [2], [3] | One study each |
@@ -78,7 +81,7 @@ It is often said that arguing makes a guarded person dig in. Large experiments o
 - Levels of automation have been described since at least 2000 [23]. A five-level scale for AI agents appeared in 2025 [24]. It runs from operator to observer. D1–D5 is similar, but starts from what the person hands over instead of the role they play.
 - Stages of identity crisis and recovery around AI, with setbacks, have been described for university teachers [5].
 
-**Possibly new:** combining states per kind of work, identity stakes, barriers, movement in both directions and practical help in one model for working people. The search was broad but not systematic, so earlier work may have been missed.
+**Possibly new:** combining states per activity, identity stakes, barriers, movement in both directions and practical help in one model for people at work and in their hobbies. The search was broad but not systematic, so earlier work may have been missed.
 
 ## Measures that already exist
 
@@ -94,7 +97,7 @@ Anyone who wants to test the model should start with these instead of inventing 
 
 1. **Can readers tell the states apart?** Write short example cases, remove the names and ask several people to match them. A failure means states should be merged. A success proves little, because the cases come from the model itself. *Done once with AI readers instead of people: see [the results](tests/Results8.md). The [cases](tests/Cases8.md) can be reused with people.*
 2. **Does it help?** Give the model to about five people. Ask a month later whether they used it again without being asked, and whether they decided anything differently.
-3. **Does attitude really differ per kind of work?** Ask 20 to 30 people about three kinds of work each, one that is central to them and two that are not.
+3. **Does attitude really differ per activity?** Ask 20 to 30 people about three activities each, one that is central to them and two that are not. Include at least one hobby.
 
 ## Sources
 
@@ -128,12 +131,14 @@ Recent studies on AI and work:
 - **[38]** Liu, Wu, Ruan, Chen and Xie (2025). [Gen AI Makes People More Productive and Less Motivated](https://hbr.org/2025/05/research-gen-ai-makes-people-more-productive-and-less-motivated) †. Four experiments with about 3,500 people.
 - **[39]** Reif, Larrick and Soll (2025). Evidence of a social evaluation penalty for using AI †. *Proceedings of the National Academy of Sciences*. Four studies with almost 4,500 people, read through a [university summary](https://www.fuqua.duke.edu/duke-fuqua-insights/Is-AI-Damaging-Your-Professional-Image).
 - **[44]** Long, Shi, Mozannar, Murad and Hosn (2026). [ParallelPilot](https://arxiv.org/html/2609.33113v1) †. Interviews with 14 developers and a study with 16. All 14 described the effort of coordinating and following parallel AI sessions. Preprint, from the company that makes such tools.
+- **[46]** Meng, Chen, Lu, Ma and Zang (2025). [Tracing Generative AI in Digital Art](https://arxiv.org/html/2511.03117) †. 17 Chinese digital painters, six of them hobbyists, followed for five years. 13 were left at the end. Preprint.
 
 Research behind the [choices](Choices8.md):
 
 - **[40]** Venkatesh and others (2003). The unified theory of acceptance and use of technology, read through a [summary by Newcastle University](https://open.ncl.ac.uk/theories/2/unified-theory-of-acceptance-and-use-of-technology) †. It explains the intention to use a technology and actual use.
 - **[41]** Van den Broeck, Ferris, Chang and Rosen (2016). [A review of self-determination theory's basic psychological needs at work](https://pure.psu.edu/en/publications/a-review-of-self-determination-theorys-basic-psychological-needs-/) †. *Journal of Management*. 99 studies of autonomy, competence and connection at work. Only the summary was read, and it does not give the results.
 - **[42]** Allan, Batz-Barbarich, Sterling and Tay (2019). [Outcomes of Meaningful Work](https://ideas.repec.org/a/bla/jomstd/v56y2019i3p500-528.html) †. *Journal of Management Studies*. 44 articles with 23,144 people. It shows links, not causes.
+- **[47]** Campbell (2016). [Serious leisure](https://www.ebsco.com/research-starters/sports-and-leisure/serious-leisure) †. A short encyclopedia article on the idea developed by the sociologist Robert Stebbins.
 - **[43]** Satchell and Dourish (2009). [Beyond the User: Use and Non-Use in HCI](https://ics.uci.edu/~djpatter/classes/2011_01_INF134/papers/nonuse-ozchi.pdf) †. It names six kinds of non-use, including deliberate refusal and lack of interest.
 
 Older research the model builds on:

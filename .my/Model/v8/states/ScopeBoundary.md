@@ -2,7 +2,7 @@
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-A person with a Scope Boundary has drawn a line: AI here, not there. The line runs around what makes the work theirs. It is one of the calmest places in the model, and it can last a whole career. The quotes and cases on this page are invented.
+A person with a Scope Boundary has drawn a line: AI here, not there. The line runs around what makes the work theirs. It is one of the calmest places in the model, and it can last a lifetime. The quotes and cases on this page are invented.
 
 ## What it feels like from the inside
 
@@ -30,6 +30,8 @@ The line works in two directions. It protects one part of the work and frees up 
 **The funeral speaker.** Willem uses AI for his calendar and his letters. He writes every speech himself, because he thinks a family should get words from someone who has met them. *Scope Boundary, based on principle.*
 
 **The surveyor.** Tess does not let AI judge cracks in walls. It missed two last year. She will try the new version on ten old photographs next week. *Calibrated Use. Her line follows from what the tool can do.*
+
+**The model builder.** Fatma lets AI find old drawings of ships and translate the notes. The planks she cuts herself. A machine could do it better, and she does not care. *Scope Boundary, in a hobby, based on enjoyment.*
 
 ## States that look alike
 

@@ -1,6 +1,6 @@
 # Other Uses of the Model — Version 8
 
-[Model8.md](Model8.md) helps people understand where they are, and [What helps](WhatHelps8.md) covers what may help in each state. This page covers what else the model is good for. None of these uses requires placing anyone in a state.
+[Model8.md](Model8.md) helps people understand where they are, and [What helps](WhatHelps8.md) covers what may help in each state. This page covers what else the model is good for. None of these uses requires placing anyone in a state. They are written for work, but a club or a group of hobbyists can use the team agreements too.
 
 All of them are guesses. They follow from the model, and nobody has tested them.
 

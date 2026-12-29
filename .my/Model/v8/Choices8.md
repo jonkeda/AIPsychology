@@ -32,13 +32,21 @@ All three apply to every state. Someone in Values Refusal can find it worthwhile
 
 **The strongest objection.** "Worthwhile" cannot be judged from outside, and people can fool themselves. Someone in Overuse may call it worthwhile while their skills fade. That is why it never stands alone: the state also has to be sustainable and freely chosen. The three can still pull in different directions, and the model does not say which one should win. That is up to the person.
 
-## A state belongs to one kind of work
+## A state belongs to one activity
 
 **The alternative** is one attitude to AI per person. That is simpler, and it fits how people talk: "she is against AI".
 
 **Why not.** People want to hand over some tasks and keep others, and that differs within one person's job [1], [2]. A single label would be wrong for part of their work, and it would stick.
 
-**The strongest objection.** Those studies measured preferences for tasks, not states. If people turn out to have one attitude across all their work, this choice falls, and most of the model with it.
+**The strongest objection.** Those studies measured preferences for tasks, not states. If people turn out to have one attitude in everything they do, this choice falls, and most of the model with it.
+
+## Hobbies count too
+
+**The alternative** is a model about work only. That is where most research was done, and it would keep the text simpler.
+
+**Why not.** Identity is central to this model, and people do not only get it from their job. Researchers use the term "serious leisure" for hobbies in which people build up skill over years and find an identity [47]. Leaving those out would miss people for whom AI touches something important, and it would miss the difference between work and home within one person.
+
+**The strongest objection.** Nearly all the evidence behind the model comes from work. Whether the same states appear in hobbies is a guess. If they turn out to feel and develop very differently there, the model should go back to work only.
 
 ## States, and not steps
 

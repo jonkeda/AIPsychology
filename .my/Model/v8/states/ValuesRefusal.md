@@ -28,10 +28,12 @@ These examples come mostly from Western and non-religious settings. A refusal ba
 
 **The youth worker.** Amal uses AI to plan activities, but never for messages to young people. "They should hear from me." *Scope Boundary, based on principle.*
 
+**The knitter.** Joke designs patterns for fun and shares them for free. She will not use AI for anything, because it learned from makers who were never asked. Her knitting group finds it a bit strict and leaves her be. *Values Refusal. In a hobby it may cost less, because nobody's job depends on it.*
+
 ## States that look alike
 
 - **Guarded Evaluation:** a threat to the person's own skill is part of it. Ask: "Suppose it were perfect. Would you use it then?"
-- **Scope Boundary:** the person uses AI elsewhere and keeps one part free of it. Ask: "Is there work where you would use it?"
+- **Scope Boundary:** the person uses AI elsewhere and keeps one part free of it. Ask: "Is there anything you would use it for?"
 - **Not Using:** the person has not thought about it yet.
 - **A barrier:** the person says it is a matter of principle, and the real reason is that it is forbidden or too expensive.
 
