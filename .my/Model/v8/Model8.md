@@ -121,7 +121,7 @@ The person's trust in AI roughly matches what it can do. They use it where it he
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
-- **Leads to:** Overuse when volume outruns judgement, or Burnout when the checking becomes too much.
+- **Leads to:** Overuse when volume outruns judgement, or Burnout when Overload goes on too long.
 
 ### [Overuse](states/Overuse.md)
 
@@ -132,6 +132,10 @@ The person uses AI more than their own judgement supports. Heavy use alone is no
 - **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
 - **Fine when:** it is a short phase of trying things out.
 - **Leads to:** Calibrated Use when the reason falls away, or Burnout when the cost becomes too high.
+
+## Overload: a warning sign
+
+**Overload** is a full head after following too much AI work for too long, such as many sessions side by side. It is not a state, because it can happen in Calibrated Use as well as in Overuse. Overuse is about judgement: more use than someone can stand behind. Overload is about capacity: more to follow than a head can hold. If it goes on, it may lead to Burnout.
 
 ## Three ways out
 

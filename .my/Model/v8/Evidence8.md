@@ -25,6 +25,10 @@ The table gives the status of each main claim in the model.
 | Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
+| Overload from following much AI work exists, and differs from burnout | **Reported** | [10], [44] | [10] is one survey. [44] is about programmers |
+| Overload can happen in Calibrated Use as well as Overuse | **Guess** | Model | Not studied |
+| Short-term tiredness can build up into lasting exhaustion | **Reported** | [45] | About work in general. The studies over time are mixed |
+| Overload leads to Burnout, and rest tells them apart | **Guess** | Combines [10] and [45] | Nobody has followed people with Overload over time |
 | Approving work unread, and knowing it, wears people down | **Guess** | Experience | No supporting study is known to the author |
 | Burnout follows from high demands and few resources | **Established** | [12], [13] | Not specific to AI |
 | Verification burden leads to burnout | **Guess** | Combines [10] and [12] | Mental fatigue is not the same as burnout |
@@ -103,7 +107,7 @@ Recent studies on AI and work:
 - **[5]** Shi (2026). ["What is left for teachers?"](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2049303/full). *Frontiers in Psychology*. 34 public posts by Chinese university teachers.
 - **[6]** Alami, Paja and Tiwari (2026). [The Psychological Costs of Artificial Intelligence Adoption in Software Engineering](https://arxiv.org/html/2609.03456v1). 21 interviews in one Danish company. Preprint.
 - **[7]** Shoghli, Banani Ardecani and Mohamadi Hezaveh (2026). [Persona Migration and Expectation Recalibration in Generative AI Adoption](https://arxiv.org/pdf/2607.13798). 124 staff over eight weeks. Of 19 initial champions, 13 became less positive. Of 35 sceptics, 14 became more positive. Preprint.
-- **[10]** Bedard and others (2026). [When Using AI Leads to "Brain Fry"](https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry) †. 1,488 US workers. Figures taken from [Fortune](https://fortune.com/article/what-is-ai-brain-fry-more-exhausted-less-productive-bcg-study/): high oversight went with 12% more mental fatigue.
+- **[10]** Bedard and others (2026). [When Using AI Leads to "Brain Fry"](https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry) †. 1,488 US workers. Figures taken from [Fortune](https://fortune.com/article/what-is-ai-brain-fry-more-exhausted-less-productive-bcg-study/): high oversight went with 12% more mental fatigue. A second [summary](https://www.thekb.eu/en/fiches/bedard-bcg-hbr-ai-brain-fry-cognitive-fatigue-2026-03-05/) reports that 14% of AI users had this fatigue, that it is distinct from burnout, and that self-rated productivity was highest with three tools at once.
 - **[11]** Simkute and others (2024). [Ironies of Generative AI](https://arxiv.org/abs/2402.11364v1) †.
 - **[14]** Heudel and others (2026). [Artificial intelligence in medicine: a scoping review of the risk of deskilling](https://pmc.ncbi.nlm.nih.gov/articles/PMC13015734/). It reports polyp detection without AI falling from 28.4% to 22.4% after routine AI use. The review contradicts itself on some details.
 - **[15]** Lee and others (2025). [Survey on generative AI and critical thinking](https://www.microsoft.com/en-us/research/?p=1135061) †. 319 knowledge workers. More trust in AI went with less critical thinking. It does not show loss of skill directly.
@@ -123,6 +127,7 @@ Recent studies on AI and work:
 - **[37]** [The Cybernetic Teammate](https://nber.org/papers/w33641) (2025) †. Field experiment with 776 professionals at Procter & Gamble.
 - **[38]** Liu, Wu, Ruan, Chen and Xie (2025). [Gen AI Makes People More Productive and Less Motivated](https://hbr.org/2025/05/research-gen-ai-makes-people-more-productive-and-less-motivated) †. Four experiments with about 3,500 people.
 - **[39]** Reif, Larrick and Soll (2025). Evidence of a social evaluation penalty for using AI †. *Proceedings of the National Academy of Sciences*. Four studies with almost 4,500 people, read through a [university summary](https://www.fuqua.duke.edu/duke-fuqua-insights/Is-AI-Damaging-Your-Professional-Image).
+- **[44]** Long, Shi, Mozannar, Murad and Hosn (2026). [ParallelPilot](https://arxiv.org/html/2609.33113v1) †. Interviews with 14 developers and a study with 16. All 14 described the effort of coordinating and following parallel AI sessions. Preprint, from the company that makes such tools.
 
 Research behind the [choices](Choices8.md):
 
@@ -134,6 +139,7 @@ Research behind the [choices](Choices8.md):
 Older research the model builds on:
 
 - **[8]** Lapointe and Rivard (2005). [A multilevel model of resistance to information technology implementation](https://aisel.aisnet.org/misq/vol29/iss3/6/) †. *MIS Quarterly*. Three hospital cases.
+- **[45]** Sonnentag (2018). [The recovery paradox](https://www.helsinki.fi/assets/drupal/2024-04/Sonnentag.pdf) †. *Research in Organizational Behavior*. A review: strain raises the need for rest, and makes people rest less.
 - **[9]** Lee and See (2004). [Trust in Automation: Designing for Appropriate Reliance](https://csel.eng.ohio-state.edu/productions/intel/research/trust/Lee%20%26%20See%20Trust%20Review.pdf). *Human Factors*.
 - **[12]** World Health Organization. [Burn-out an occupational phenomenon](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon). The definition used in the model.
 - **[13]** Demerouti, Nachreiner, Bakker and Schaufeli (2001). [The job demands-resources model of burnout](https://pure.uj.ac.za/en/publications/the-job-demands-resources-model-of-burnout/) †. *Journal of Applied Psychology*. 374 people in three kinds of work.

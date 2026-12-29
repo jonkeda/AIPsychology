@@ -235,6 +235,26 @@ This can happen in any state where people use AI, and it is mainly an organisati
 - Share the reviewing, so that it does not all land on the most careful people. *Guess.*
 - Make clear who is responsible for what. In one software company, people checked every line because they felt answerable for it. *Reported.*
 
+## Overload
+
+[Overload](Overview8.md#overload-a-warning-sign) is a full head after following too much AI work for too long. It can happen to people who use AI very well.
+
+**What backfires:** another tool to keep track of the tools, or pushing on because everything is going so fast. *Guess.*
+
+**What may help:**
+
+- Run fewer things at once. In one survey, people with three AI tools rated their productivity highest, and with four or more it was lower. *Reported, as a link and not as a cause.*
+- Finish or stop one session before starting the next, and write one line about where each one stands. *Guess.*
+- Set the limit in the morning, and not when tired. People under strain tend to rest less, although they need it more. *Reported, in research on work in general.*
+- Take breaks in which nothing is running that needs an answer. *Guess.*
+- Get away from work completely in the evening. Letting go of work goes together with less exhaustion. *Reported.*
+
+**You could:** count how many sessions are open right now, and close the ones you cannot describe in one sentence.
+
+**Managers:** ask how much people are following at once, not only how much they deliver. In the same survey, support from managers went together with less mental fatigue. *Reported.*
+
+If rest does not help, or it lasts for weeks, treat it as a possible Burnout and involve a doctor.
+
 ## The ways out
 
 ### Burnout

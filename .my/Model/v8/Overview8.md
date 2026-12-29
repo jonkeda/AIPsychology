@@ -240,6 +240,24 @@ There is always something that keeps it going, and usually more than one thing:
 
 Running out of credits often does not end Overuse. It pauses it. The pause is informative: relief, mild annoyance and real unease point to different reasons. Running out is not proof of Overuse either, because a small plan runs out under sensible use too.
 
+## Overload: a warning sign
+
+> *"I can't hold it all in my head any more."*
+
+Overload is mental tiredness from following and steering too much AI work over a sustained period. Many sessions side by side are a typical cause: each one needs a decision, and each has its own story to remember.
+
+It is not a ninth state. It says how full someone's head is, not how they relate to AI. It can happen in Calibrated Use, to someone who checks everything well, and in Overuse.
+
+- **Recognise it by:** a foggy or buzzing head, slow decisions, forgetting what a session was about, and missing that one of them has stopped or needs an answer.
+- **Different from Overuse:** Overuse is about judgement, and it can feel good. Overload is about capacity, and it feels full. Someone can have either one without the other.
+- **Different from a high verification burden:** the burden is the amount of checking in the work. Overload is what it can do to a person. Steering and switching add to it, even when there is little to check.
+- **Different from Burnout:** Overload usually eases with real rest. Burnout lasts, comes with growing distance from the work, and does not go away after a few days off. The line between them is a guess and not a medical test.
+- **Leads to:** recovery when the load goes down. Burnout if it goes on and rest no longer helps.
+
+Tired people often rest less when they need it most. So it is better to agree on limits beforehand than to wait for the feeling.
+
+If rest does not help, or the tiredness lasts for weeks, talk to a doctor.
+
 ## Three ways out
 
 People can also stop. These are not failures, and none has to be final.
@@ -248,7 +266,7 @@ People can also stop. These are not failures, and none has to be final.
 
 > *"I don't want to look at any of it any more."*
 
-The model does not define burnout itself. It follows the World Health Organization: exhaustion, growing distance from the job and reduced effectiveness, caused by lasting work stress. In this model it can follow Overuse, or a verification burden that stays too high. It can also have causes that have nothing to do with AI.
+The model does not define burnout itself. It follows the World Health Organization: exhaustion, growing distance from the job and reduced effectiveness, caused by lasting work stress. In this model it can follow Overuse, a verification burden that stays too high, or [Overload](#overload-a-warning-sign) that goes on too long. It can also have causes that have nothing to do with AI.
 
 Recovery usually leads back to Calibrated Use, often with a lower volume. Anyone who recognises this should involve a doctor, not only a manager.
 

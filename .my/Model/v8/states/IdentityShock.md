@@ -26,7 +26,7 @@ Not everyone feels this. AI that takes over a task someone never cared about is 
 
 - **Guarded Evaluation:** the person can still explain the results away. In Identity Shock that no longer works. Ask: "What do you make of the good results?"
 - **Displacement:** there is evidence that the work is disappearing. In Identity Shock the fear can be just as strong while there is still plenty of work. Ask: "What has actually changed in the orders or the job?"
-- **Burnout:** the exhaustion comes from long overload, and rest helps. Both can be present at once.
+- **Burnout:** the exhaustion comes from lasting work stress, and not from one discovery. Both can be present at once.
 
 A model cannot tell these apart from depression. A doctor can look into that.
 

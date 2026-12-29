@@ -38,6 +38,12 @@ Overuse often ends in a signature under work that nobody has read. The person us
 
 It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
 
+## Overuse is not Overload
+
+The words look alike, but they mean different things. **Overuse** is about judgement: the person uses more than they can stand behind. **Overload** is about capacity: there is more to follow than a head can hold, for example with many sessions running for weeks.
+
+Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout. *Guess.*
+
 ## Promoting AI to others
 
 Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it. *Guess.*

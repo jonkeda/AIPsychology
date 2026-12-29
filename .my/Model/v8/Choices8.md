@@ -54,6 +54,8 @@ All three apply to every state. Someone in Values Refusal can find it worthwhile
 
 **Why eight.** Each state needs something different from the people around it. Someone in Guarded Evaluation and someone in Values Refusal both say no, but the same answer will not help both. Where only the reason differs and the behaviour is the same, as in Overuse, the model describes reasons inside one state.
 
+**Why Overload is not the ninth.** It describes how full someone's head is, and not how they relate to AI. It can happen in more than one state, so it is a warning sign next to the states.
+
 **The strongest objection.** The number is a judgement, not a finding. In a [first test](tests/Results8.md) with AI readers, no two states had to be merged, but those readers were not people. Calibrated Use was chosen too easily.
 
 ## Refusing is a state, and not a problem

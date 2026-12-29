@@ -49,11 +49,17 @@ Calibrated Use is easily chosen too quickly. Someone who uses AI without visible
 
 People arrive from Open Evaluation when a view settles, from Scope Boundary when they decide to move the line, or from Overuse when the reason for it falls away. Many arrive without any drama, above all when the work is not central to who they are.
 
-It can tip into Overuse when volume outruns judgement, or into Burnout when the checking becomes too much. A sudden change in the tools can bring back Guarded Evaluation or Identity Shock.
+It can tip into Overuse when volume outruns judgement, or into Burnout when Overload goes on too long. A sudden change in the tools can bring back Guarded Evaluation or Identity Shock.
 
 ## Promoting AI to others
 
 Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person. *Guess.*
+
+## Overload
+
+Good judgement does not protect against a full head. Someone who runs many AI sessions side by side, and checks them all properly, can still end the day foggy and unable to decide anything. That is **Overload**. It is about capacity, not judgement, and it is a warning sign on the way to Burnout.
+
+It helps to run fewer sessions at once, to finish one before starting another, and to take breaks in which nothing is running. *Guess.*
 
 ## When the tool changes
 
