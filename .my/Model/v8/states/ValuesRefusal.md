@@ -2,13 +2,13 @@
 
 > *"I know what it can do. That isn't the point."*
 
-A person in Values Refusal declines AI on principle. The reason does not depend on how well AI works, so a better tool changes nothing. It can be a lasting and good outcome. The quotes and cases on this page are invented.
+A person in Values Refusal declines AI on principle. The reason does not depend on how well AI works, so a better tool changes nothing. It can be a lasting and good outcome.
 
 ## What it feels like from the inside
 
 Often it feels clear. The person knows why they say no.
 
-It can also be lonely or tiring. They may have to explain themselves again and again, or hear that they are behind. Some worry about their job. The strain usually comes from the surroundings, not from the decision itself. *Guess.*
+It can also be lonely or tiring. They may have to explain themselves again and again, or hear that they are behind. Some worry about their job. The strain usually comes from the surroundings, not from the decision itself.
 
 ## What the refusal rests on
 
@@ -19,6 +19,21 @@ It can also be lonely or tiring. They may have to explain themselves again and a
 - **Meaning or faith:** some things should be done by people.
 
 These examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- "I know it's good. That's not why I don't use it."
+- "I'm not going to help make my own colleagues redundant."
+- "I don't want to burn that much power for an email."
+- "I don't want a handful of companies deciding how everybody writes."
+- "If they paid the artists, we could talk."
+- "I'd rather get a clumsy birthday poem that somebody wrote."
+
+**Listen for:** a reason that would still hold if AI were perfect.
+
+**Sounds like it, but isn't:** "It's theft. For drawings, I mean. I do use it for my invoices." The objection stops at the person's own craft, so this may be a Scope Boundary or Guarded Evaluation.
 
 ## Example cases
 
@@ -47,7 +62,7 @@ Often it leads nowhere else, and that is acceptable. It can lead to Calibrated U
 
 ## What people gain, and give up
 
-Refusing can bring something: work that matches one's values, a clear profile, and clients who look for exactly that. It can also cost time, income or chances. Both deserve an honest look. *Guess.*
+Refusing can bring something: work that matches one's values, a clear profile, and clients who look for exactly that. It can also cost time, income or chances. Both deserve an honest look.
 
 A team gains too. Someone who refuses often asks the questions that others skip.
 
@@ -75,3 +90,5 @@ A team gains too. Someone who refuses often asks the questions that others skip.
 - In the [first test](../tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
 
 **What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
+
+What has no source or label follows from the model or from experience, and has not been tested.

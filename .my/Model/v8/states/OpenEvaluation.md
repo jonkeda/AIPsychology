@@ -2,7 +2,7 @@
 
 > *"Let me see what it can do."*
 
-A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it. It is a healthy way to start, and it does not have to end in using AI. The quotes and cases on this page are invented.
+A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it. It is a healthy way to start, and it does not have to end in using AI.
 
 ## What it feels like from the inside
 
@@ -15,6 +15,21 @@ What is missing is the feeling that something is at stake. A bad result is a bad
 The person can name a moment when AI changed their mind, in either direction. Their opinion this month differs from last month's, and they can say why.
 
 Doubt fits here perfectly well. Someone can be sceptical and open at the same time.
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- "Okay, that was better than I expected."
+- "I take that back. It's actually good at this."
+- "It made a mess of the schedule, but the letter was fine."
+- "I asked it the same thing in spring and it got it wrong. Now it gets it right."
+- "I'm not sure yet. Ask me again in a month."
+- "I let it plan the vegetable garden this year. We'll see which of us was right."
+
+**Listen for:** good and bad results in the same story, and an opinion that has moved.
+
+**Sounds like it, but isn't:** "Have you seen the new one? It can do everything!" There is no test in that sentence. It may be Overuse, kept going by excitement.
 
 ## Example cases
 
@@ -37,17 +52,17 @@ Doubt fits here perfectly well. Someone can be sceptical and open at the same ti
 
 People arrive after a first real encounter, most easily when the work is not central to who they are. Some return here after a break, or when a new tool makes an old conclusion doubtful.
 
-From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them. *Guess.*
+From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them.
 
 Others conclude that AI does not help in this work and stop. That is a good result of an honest test.
 
 ## What people gain
 
-This is where people discover what AI could mean for them, and that is often something they did not plan. It helps to test wishes as well as tasks: "I always wanted to be able to..." is a good beginning for a test. *Guess.*
+This is where people discover what AI could mean for them, and that is often something they did not plan. It helps to test wishes as well as tasks: "I always wanted to be able to..." is a good beginning for a test.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#open-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#open-evaluation) has more.
 
 **If this is you**
 
@@ -71,4 +86,4 @@ This is where people discover what AI could mean for them, and that is often som
 
 **What would prove this state wrong:** if nobody's opinion really follows the results, there is no open testing, only guarded and enthusiastic kinds.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

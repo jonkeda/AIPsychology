@@ -2,7 +2,7 @@
 
 > *"I spent fifteen years learning to do that."*
 
-A person in Identity Shock has seen AI do the thing they built their working life or their free time around. It did not have to be better. It came close enough to make the years of practice seem worth less. The quotes and cases on this page are invented.
+A person in Identity Shock has seen AI do the thing they built their working life or their free time around. It did not have to be better. It came close enough to make the years of practice seem worth less.
 
 If low mood, poor sleep or withdrawal lasts for weeks, this page is not enough. Talk to a doctor or psychologist. Anyone who thinks about harming themselves should call their local emergency number or a crisis line now.
 
@@ -13,6 +13,21 @@ It is rarely a clear thought. It shows up as something else: a short temper, tir
 Underneath may be a question that is hard to say out loud: "If this can be done in a minute, what was I?"
 
 Not everyone feels this. AI that takes over a task someone never cared about is simply handy.
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- "It did in a minute what takes me a week. And it was fine."
+- "People used to come to me with this. Now they ask it first."
+- "So what was all that practice for?"
+- "I used to say I was a translator. Now I say I do something with languages."
+- "I haven't really felt like playing lately."
+- "It's nothing. I'm just tired."
+
+**Listen for:** the past tense, and what someone no longer mentions. Few people say it directly while it is happening. If it goes on for weeks, a doctor or psychologist is the right person to talk to.
+
+**Sounds like it, but isn't:** "I'm worried they'll cut my hours." That is a worry about income, and it deserves a clear answer.
 
 ## Example cases
 
@@ -36,13 +51,13 @@ A model cannot tell these apart from depression. A doctor can look into that.
 
 It often follows Guarded Evaluation, when a result can no longer be explained away. It can also strike someone who was at ease with AI, after a sudden jump in what the tools can do.
 
-Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing. *Guess.*
+Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing.
 
 Some people later describe a gain as well, such as a clearer idea of what they are good at. That is not a reason to rush anyone, and not everyone finds one.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#identity-shock) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#identity-shock) has more.
 
 **If this is you**
 
@@ -66,4 +81,4 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 **What would prove this state wrong:** if people with a lot at stake are shaken no more often than people with little at stake, identity is not the cause.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

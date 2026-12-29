@@ -2,17 +2,19 @@
 
 > *"It's good for this and useless for that, and I know which is which."*
 
-A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and leave it where it does not. That can mean using it all day or twice a month. The quotes and cases on this page are invented.
+A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and leave it where it does not. That can mean using it all day or twice a month.
 
 ## What it feels like from the inside
 
-Mostly it feels ordinary. AI is a tool with known faults, like a colleague who is quick but careless with dates. There is little to defend and little to prove.
+It feels comfortable. AI is an ordinary tool and not a threat, so there is little to defend and little to prove.
 
-It still takes work. The person keeps checking, and now and then changes their mind.
+It is a bit like driving a car. An experienced driver is at ease behind the wheel and still watches the road. They know when to slow down, and they know which trips are better on foot.
+
+It still takes work. The person stays responsible for where they end up. They keep checking, most of all where a mistake would do harm, and now and then they change their mind. When the tool is new or has changed, they pay closer attention for a while, as they would in an unfamiliar car.
 
 ## Three kinds
 
-Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division is a *guess*, and nobody has to be sorted into it.
+Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division has not been tested, and nobody has to be sorted into it.
 
 **Settled.** *"I know what it's for."* AI has become an ordinary tool. The person knows where it helps and where it fails, and thinks about it no more than about a spreadsheet. The risk is that the knowledge gets old without anyone noticing.
 
@@ -22,9 +24,24 @@ Someone can be more than one of these at once. From outside they look the same, 
 
 ## What people gain
 
-This is the state where the gains last best. *Guess.* People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
+This is the state where the gains last best. People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
 
 In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- "I just use it. It's not a big thing any more."
+- "An email I skim. A contract I read word for word."
+- "It always gets our part numbers wrong, so I do those myself."
+- "There was an update, so I'm keeping a closer eye on it for a while."
+- "I make my own little games now. I'd never have managed that alone."
+- "I use it, and I tell my clients when I do."
+
+**Listen for:** ease together with a specific weak spot, like a driver who knows which bend is slippery.
+
+**Sounds like it, but isn't:** "It works fine. I never have any trouble with it." Without a reason or a check, the honest answer is "not known yet".
 
 ## Example cases
 
@@ -55,13 +72,13 @@ It can tip into Overuse when volume outruns judgement, or into Burnout when Over
 
 ## Promoting AI to others
 
-Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person. *Guess.*
+Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person.
 
 ## Overload
 
 Good judgement does not protect against a full head. Someone who runs many AI sessions side by side, and checks them all properly, can still end the day foggy and unable to decide anything. That is **Overload**. It is about capacity, not judgement, and it is a warning sign on the way to Burnout.
 
-It helps to run fewer sessions at once, to finish one before starting another, and to take breaks in which nothing is running. *Guess.*
+It helps to run fewer sessions at once, to finish one before starting another, and to take breaks in which nothing is running.
 
 ## When the tool changes
 
@@ -69,7 +86,7 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 
 ## What helps
 
-[What helps](../WhatHelps8.md#calibrated-use) has more. These are guesses.
+[What helps](../WhatHelps8.md#calibrated-use) has more.
 
 **If this is you**
 
@@ -91,4 +108,4 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 
 **What would prove this state wrong:** if people described here make as many mistakes with AI as people in Overuse, their trust is not calibrated at all.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

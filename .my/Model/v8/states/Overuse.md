@@ -2,7 +2,7 @@
 
 > *"I just run everything through it now."*
 
-A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use. The quotes and cases on this page are invented.
+A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use.
 
 ## What it feels like from the inside
 
@@ -12,7 +12,7 @@ Later the feeling can change. The day is full, yet it is hard to say what was ac
 
 ## Five reasons that keep it going
 
-Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice are *guesses*.
+Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice have not been tested.
 
 **Excitement.** *"Sometimes it's brilliant, so I keep going."* It feels like energy. Nobody knows when the next great result will come, and that keeps people trying. They talk about the hits and forget the misses. It helps to keep a simple log of both for two weeks. Ask: "When did it last disappoint you, and what did you do then?"
 
@@ -23,6 +23,21 @@ Most people have more than one. The reason matters more than the amount, because
 **Fitting in.** *"Everyone here uses it for everything."* It feels like not wanting to be left behind. People can describe what the team does with AI, but not what it does for them. It helps when respected colleagues say openly that they do some things without it. Ask: "What would you do with it if nobody could see?"
 
 **Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- **Excitement:** "One more prompt and then I'm going to bed."
+- **Anxiety:** "I run every message past it now, even the ones to my sister."
+- **Pressure to produce:** "I haven't read all of it, but it looks good and it has to go out."
+- **Fitting in:** "If you're not using it for everything, you're behind."
+- **Obligation:** "I let it write a summary nobody reads, because it counts."
+- **Any reason:** "I couldn't tell you why it says that. It usually knows."
+
+**Listen for:** much about speed and amount, little about what was wrong or thrown away.
+
+**Sounds like it, but isn't:** "I'm in it all day. I threw away half of what it made." That is heavy use with judgement, so Calibrated Use.
 
 ## Example cases
 
@@ -36,7 +51,7 @@ Most people have more than one. The reason matters more than the amount, because
 
 ## Approving what was not read
 
-Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down. *Guess.*
+Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
 
 It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
 
@@ -44,11 +59,11 @@ It can also happen without Overuse, when more arrives than anyone could check. T
 
 The words look alike, but they mean different things. **Overuse** is about judgement: the person uses more than they can stand behind. **Overload** is about capacity: there is more to follow than a head can hold, for example with many sessions running for weeks.
 
-Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout. *Guess.*
+Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout.
 
 ## Promoting AI to others
 
-Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it. *Guess.*
+Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it.
 
 ## States that look alike
 
@@ -64,7 +79,7 @@ It leads back to Calibrated Use when the reason falls away, or to Burnout when t
 
 ## What helps
 
-What helps depends on the reason, as described above. [What helps](../WhatHelps8.md#overuse) also says who can change it. These are guesses.
+What helps depends on the reason, as described above. [What helps](../WhatHelps8.md#overuse) also says who can change it.
 
 **If this is you**
 
@@ -83,8 +98,8 @@ What helps depends on the reason, as described above. [What helps](../WhatHelps8
 
 - In one survey of 319 knowledge workers, more trust in AI went together with less critical thinking [15]. It does not show which came first. *Reported.*
 - In four experiments, people were less motivated and more bored in later work without AI [38]. *Reported.*
-- The five reasons come from the model. No study has tested the list. *Guess.*
+- The five reasons come from the model. No study has tested the list.
 
 **What would prove this state wrong:** if removing the reason never changes how someone uses AI, the reasons explain nothing.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

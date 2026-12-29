@@ -2,7 +2,7 @@
 
 > *"I haven't really tried it."*
 
-A person in Not Using makes no serious use of AI for this activity, at work or in a hobby. They may have heard a lot about it and may even have opinions, but they have not put those to the test. The quotes and cases on this page are invented.
+A person in Not Using makes no serious use of AI for this activity, at work or in a hobby. They may have heard a lot about it and may even have opinions, but they have not put those to the test.
 
 Not Using is not resistance. Nothing is being resisted.
 
@@ -25,6 +25,26 @@ For some there is a small unease: everybody seems to be further along. For other
 - colleagues, clients or fellow hobbyists who would think less of them
 
 From outside, the two look the same. The question that separates them is: **"What would you do if this were gone tomorrow?"**
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+From people who don't want to:
+
+- "I keep hearing about it. It just hasn't come up in what I do."
+- "My daughter uses it for everything. I've never opened it for this."
+- "I'm sure it's handy. I've got enough on my plate."
+
+From people who aren't able to:
+
+- "I'd love to, but it's blocked at work and nobody can tell me why."
+- "The good ones cost money, and I can't justify that for a hobby."
+- "I wouldn't know where to start, and I don't like to ask."
+
+**Listen for:** no story about a result, good or bad.
+
+**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement, and the conclusion may be out of date.
 
 ## Example cases
 
@@ -53,11 +73,11 @@ Many people never leave, and that can be fine. A piano tuner may have nothing to
 
 ## What someone might gain
 
-Ask what the person would like to be able to do, not what AI can do. A dull chore that takes an hour a week is a better start than a tour of features. If nothing comes to mind, that is an answer too. *Guess.*
+Ask what the person would like to be able to do, not what AI can do. A dull chore that takes an hour a week is a better start than a tour of features. If nothing comes to mind, that is an answer too.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#not-using) has more, and it has [a section on barriers](../WhatHelps8.md#barriers-come-first). These are guesses.
+[What helps](../WhatHelps8.md#not-using) has more, and it has [a section on barriers](../WhatHelps8.md#barriers-come-first).
 
 **If this is you**
 
@@ -80,4 +100,4 @@ Ask what the person would like to be able to do, not what AI can do. A dull chor
 
 **What would prove this state wrong:** if people who have never tried AI already react just like those who tested it, a first encounter changes nothing and this is not a separate state.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

@@ -2,7 +2,7 @@
 
 > *"It looks impressive until you check the details."*
 
-A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof, and successes are explained away. This is ordinary human thinking under threat, not stubbornness. The quotes and cases on this page are invented.
+A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof, and successes are explained away. This is ordinary human thinking under threat, not stubbornness.
 
 ## What it feels like from the inside
 
@@ -19,6 +19,21 @@ The criticism is often right, because AI does make these mistakes. What makes th
 - **Enjoyment:** "Checking its work is no fun at all." Underneath: "I'm losing the part I like."
 
 Sometimes the person protects the quality of the work or the safety of a client. Then the caution may simply be good judgement.
+
+## What you might hear
+
+One sentence never proves a state. These are examples of how it can sound.
+
+- "Sure, it did well this time. That was an easy one."
+- "Yes, the new version fixed that. Wait until you give it a real case."
+- "Everyone is raving about it. Nobody is reading what it actually says."
+- "It's good, I'll give you that. But you can tell there's nobody behind it."
+- "I spent longer correcting it than I would have spent doing it myself."
+- "It plays all the right notes. It still isn't music."
+
+**Listen for:** the "but" that follows every good result. Any of these sentences can also be true, so look for the pattern over several weeks.
+
+**Sounds like it, but isn't:** "It still gets contract dates wrong, so I check those. The rest is fine." That is Calibrated Use.
 
 ## Example cases
 
@@ -50,7 +65,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 ## What helps
 
-[What helps](../WhatHelps8.md#guarded-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#guarded-evaluation) has more.
 
 **If this is you**
 
@@ -68,7 +83,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 ## What people gain
 
-Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience. *Guess.*
+Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience.
 
 ## What is not known
 
@@ -77,4 +92,4 @@ Careful critics often end up knowing the tool's limits better than anyone. That 
 
 **What would prove this state wrong:** if people described here change their view after good results as easily as others do, it should be merged with Open Evaluation.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
