@@ -38,13 +38,13 @@ A model cannot tell these apart from depression. A doctor can look into that.
 
 It often follows Guarded Evaluation, when a result can no longer be explained away. It can also strike someone who was at ease with AI, after a sudden jump in what the tools can do.
 
-Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing. *Guess.*
+Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing.
 
 Some people later describe a gain as well, such as a clearer idea of what they are good at. That is not a reason to rush anyone, and not everyone finds one.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#identity-shock) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#identity-shock) has more.
 
 **If this is you**
 
@@ -68,4 +68,4 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 **What would prove this state wrong:** if people with a lot at stake are shaken no more often than people with little at stake, identity is not the cause.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

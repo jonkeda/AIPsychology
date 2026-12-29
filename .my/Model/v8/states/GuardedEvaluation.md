@@ -52,7 +52,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 ## What helps
 
-[What helps](../WhatHelps8.md#guarded-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#guarded-evaluation) has more.
 
 **If this is you**
 
@@ -70,7 +70,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 ## What people gain
 
-Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience. *Guess.*
+Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience.
 
 ## What is not known
 
@@ -79,4 +79,4 @@ Careful critics often end up knowing the tool's limits better than anyone. That 
 
 **What would prove this state wrong:** if people described here change their view after good results as easily as others do, it should be merged with Open Evaluation.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

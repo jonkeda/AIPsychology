@@ -55,11 +55,11 @@ Many people never leave, and that can be fine. A piano tuner may have nothing to
 
 ## What someone might gain
 
-Ask what the person would like to be able to do, not what AI can do. A dull chore that takes an hour a week is a better start than a tour of features. If nothing comes to mind, that is an answer too. *Guess.*
+Ask what the person would like to be able to do, not what AI can do. A dull chore that takes an hour a week is a better start than a tour of features. If nothing comes to mind, that is an answer too.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#not-using) has more, and it has [a section on barriers](../WhatHelps8.md#barriers-come-first). These are guesses.
+[What helps](../WhatHelps8.md#not-using) has more, and it has [a section on barriers](../WhatHelps8.md#barriers-come-first).
 
 **If this is you**
 
@@ -82,4 +82,4 @@ Ask what the person would like to be able to do, not what AI can do. A dull chor
 
 **What would prove this state wrong:** if people who have never tried AI already react just like those who tested it, a first encounter changes nothing and this is not a separate state.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

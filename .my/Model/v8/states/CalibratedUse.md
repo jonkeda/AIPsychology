@@ -14,7 +14,7 @@ It still takes work. The person stays responsible for where they end up. They ke
 
 ## Three kinds
 
-Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division is a *guess*, and nobody has to be sorted into it.
+Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division has not been tested, and nobody has to be sorted into it.
 
 **Settled.** *"I know what it's for."* AI has become an ordinary tool. The person knows where it helps and where it fails, and thinks about it no more than about a spreadsheet. The risk is that the knowledge gets old without anyone noticing.
 
@@ -24,7 +24,7 @@ Someone can be more than one of these at once. From outside they look the same, 
 
 ## What people gain
 
-This is the state where the gains last best. *Guess.* People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
+This is the state where the gains last best. People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
 
 In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
 
@@ -59,13 +59,13 @@ It can tip into Overuse when volume outruns judgement, or into Burnout when Over
 
 ## Promoting AI to others
 
-Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person. *Guess.*
+Some people here start to teach or recommend AI. They are good at it when they can also say where it fails. It costs energy, so it should not all rest on one person.
 
 ## Overload
 
 Good judgement does not protect against a full head. Someone who runs many AI sessions side by side, and checks them all properly, can still end the day foggy and unable to decide anything. That is **Overload**. It is about capacity, not judgement, and it is a warning sign on the way to Burnout.
 
-It helps to run fewer sessions at once, to finish one before starting another, and to take breaks in which nothing is running. *Guess.*
+It helps to run fewer sessions at once, to finish one before starting another, and to take breaks in which nothing is running.
 
 ## When the tool changes
 
@@ -73,7 +73,7 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 
 ## What helps
 
-[What helps](../WhatHelps8.md#calibrated-use) has more. These are guesses.
+[What helps](../WhatHelps8.md#calibrated-use) has more.
 
 **If this is you**
 
@@ -95,4 +95,4 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 
 **What would prove this state wrong:** if people described here make as many mistakes with AI as people in Overuse, their trust is not calibrated at all.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

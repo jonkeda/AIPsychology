@@ -39,17 +39,17 @@ Doubt fits here perfectly well. Someone can be sceptical and open at the same ti
 
 People arrive after a first real encounter, most easily when the work is not central to who they are. Some return here after a break, or when a new tool makes an old conclusion doubtful.
 
-From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them. *Guess.*
+From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them.
 
 Others conclude that AI does not help in this work and stop. That is a good result of an honest test.
 
 ## What people gain
 
-This is where people discover what AI could mean for them, and that is often something they did not plan. It helps to test wishes as well as tasks: "I always wanted to be able to..." is a good beginning for a test. *Guess.*
+This is where people discover what AI could mean for them, and that is often something they did not plan. It helps to test wishes as well as tasks: "I always wanted to be able to..." is a good beginning for a test.
 
 ## What helps
 
-[What helps](../WhatHelps8.md#open-evaluation) has more. These are guesses unless marked.
+[What helps](../WhatHelps8.md#open-evaluation) has more.
 
 **If this is you**
 
@@ -73,4 +73,4 @@ This is where people discover what AI could mean for them, and that is often som
 
 **What would prove this state wrong:** if nobody's opinion really follows the results, there is no open testing, only guarded and enthusiastic kinds.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

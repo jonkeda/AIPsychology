@@ -8,7 +8,7 @@ A person in Values Refusal declines AI on principle. The reason does not depend 
 
 Often it feels clear. The person knows why they say no.
 
-It can also be lonely or tiring. They may have to explain themselves again and again, or hear that they are behind. Some worry about their job. The strain usually comes from the surroundings, not from the decision itself. *Guess.*
+It can also be lonely or tiring. They may have to explain themselves again and again, or hear that they are behind. Some worry about their job. The strain usually comes from the surroundings, not from the decision itself.
 
 ## What the refusal rests on
 
@@ -49,7 +49,7 @@ Often it leads nowhere else, and that is acceptable. It can lead to Calibrated U
 
 ## What people gain, and give up
 
-Refusing can bring something: work that matches one's values, a clear profile, and clients who look for exactly that. It can also cost time, income or chances. Both deserve an honest look. *Guess.*
+Refusing can bring something: work that matches one's values, a clear profile, and clients who look for exactly that. It can also cost time, income or chances. Both deserve an honest look.
 
 A team gains too. Someone who refuses often asks the questions that others skip.
 
@@ -77,3 +77,5 @@ A team gains too. Someone who refuses often asks the questions that others skip.
 - In the [first test](../tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
 
 **What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
+
+What has no source or label follows from the model or from experience, and has not been tested.

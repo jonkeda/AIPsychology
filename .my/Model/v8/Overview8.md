@@ -39,7 +39,7 @@ It fits less well, or not at all, for these groups:
 
 The model covers both. To keep the text readable, it often says "work" for anything a person makes or does with care, paid or not. A hobby can matter as much as a job: people put years of effort into it and see themselves as a singer, a gardener or a chess player.
 
-Some things tend to be different in a hobby. These are guesses unless marked:
+Some things tend to be different in a hobby. Most of this has not been studied:
 
 - **Enjoyment weighs more.** At work, a faster result is often the point. In a hobby the making is often the point, so a tool that does the making can take away the best part.
 - **It is easier to say no.** Usually nobody sets targets or counts AI use. A Scope Boundary or a refusal then costs little.

@@ -12,7 +12,7 @@ Later the feeling can change. The day is full, yet it is hard to say what was ac
 
 ## Five reasons that keep it going
 
-Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice are *guesses*.
+Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice have not been tested.
 
 **Excitement.** *"Sometimes it's brilliant, so I keep going."* It feels like energy. Nobody knows when the next great result will come, and that keeps people trying. They talk about the hits and forget the misses. It helps to keep a simple log of both for two weeks. Ask: "When did it last disappoint you, and what did you do then?"
 
@@ -38,7 +38,7 @@ Most people have more than one. The reason matters more than the amount, because
 
 ## Approving what was not read
 
-Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down. *Guess.*
+Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
 
 It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
 
@@ -46,11 +46,11 @@ It can also happen without Overuse, when more arrives than anyone could check. T
 
 The words look alike, but they mean different things. **Overuse** is about judgement: the person uses more than they can stand behind. **Overload** is about capacity: there is more to follow than a head can hold, for example with many sessions running for weeks.
 
-Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout. *Guess.*
+Overuse can feel great. Overload feels full, foggy and slow. They often come together, because someone who starts more and more sessions checks less and has more to follow. Overload is then the first sign that the pace is too high. Take it seriously, because it may lead to Burnout.
 
 ## Promoting AI to others
 
-Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it. *Guess.*
+Someone who is excited may start to convince everyone else. If they cannot say where AI fails, it can put colleagues off, above all those who have more to lose. Ask them to build something useful for the team instead of persuading it.
 
 ## States that look alike
 
@@ -66,7 +66,7 @@ It leads back to Calibrated Use when the reason falls away, or to Burnout when t
 
 ## What helps
 
-What helps depends on the reason, as described above. [What helps](../WhatHelps8.md#overuse) also says who can change it. These are guesses.
+What helps depends on the reason, as described above. [What helps](../WhatHelps8.md#overuse) also says who can change it.
 
 **If this is you**
 
@@ -85,8 +85,8 @@ What helps depends on the reason, as described above. [What helps](../WhatHelps8
 
 - In one survey of 319 knowledge workers, more trust in AI went together with less critical thinking [15]. It does not show which came first. *Reported.*
 - In four experiments, people were less motivated and more bored in later work without AI [38]. *Reported.*
-- The five reasons come from the model. No study has tested the list. *Guess.*
+- The five reasons come from the model. No study has tested the list.
 
 **What would prove this state wrong:** if removing the reason never changes how someone uses AI, the reasons explain nothing.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).

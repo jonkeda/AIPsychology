@@ -21,7 +21,7 @@ All four are legitimate. A line does not have to be about quality.
 
 ## What people gain
 
-The line works in two directions. It protects one part of the work and frees up time for it. Someone who hands over the invoices may get back an afternoon for the thing they love. That is often the best argument for the line. *Guess.*
+The line works in two directions. It protects one part of the work and frees up time for it. Someone who hands over the invoices may get back an afternoon for the thing they love. That is often the best argument for the line.
 
 ## Example cases
 
@@ -53,7 +53,7 @@ A new version can put the line under pressure. The person may have to decide aga
 
 ## What helps
 
-[What helps](../WhatHelps8.md#scope-boundary) has more. These are guesses.
+[What helps](../WhatHelps8.md#scope-boundary) has more.
 
 **If this is you**
 
@@ -76,4 +76,4 @@ A new version can put the line under pressure. The person may have to decide aga
 
 **What would prove this state wrong:** if people move these lines just as easily as any other work habit once a better tool appears, there is no separate state here.
 
-The numbers refer to the [source list](../Evidence8.md#sources).
+What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
