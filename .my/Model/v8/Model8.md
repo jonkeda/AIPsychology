@@ -20,21 +20,23 @@ A state is better when it is **sustainable** (the person could go on like this f
 
 ## The eight states
 
-**Not Using.** *"I haven't really tried it."* The person makes no serious use of AI for this work, by choice or because something is in the way.
+Each state has its own page with examples and advice.
 
-**Open Evaluation.** *"Let me see what it can do."* The person tests AI and accepts either answer.
+**[Not Using](states/NotUsing.md).** *"I haven't really tried it."* The person makes no serious use of AI for this work, by choice or because something is in the way.
 
-**Guarded Evaluation.** *"It looks impressive until you check the details."* The person tests AI while protecting something. Good results never change the picture.
+**[Open Evaluation](states/OpenEvaluation.md).** *"Let me see what it can do."* The person tests AI and accepts either answer.
 
-**Values Refusal.** *"I know what it can do. That isn't the point."* The person declines AI on principle, however well it works.
+**[Guarded Evaluation](states/GuardedEvaluation.md).** *"It looks impressive until you check the details."* The person tests AI while protecting something. Good results never change the picture.
 
-**Identity Shock.** *"I spent fifteen years learning to do that."* The person is shaken, because AI does what their working life was built around.
+**[Values Refusal](states/ValuesRefusal.md).** *"I know what it can do. That isn't the point."* The person declines AI on principle, however well it works.
 
-**Scope Boundary.** *"Fine for the first draft. Not for the parts that matter."* The person uses AI up to a line and keeps the rest.
+**[Identity Shock](states/IdentityShock.md).** *"I spent fifteen years learning to do that."* The person is shaken, because AI does what their working life was built around.
 
-**Calibrated Use.** *"It's good for this and useless for that."* The person's trust roughly matches what the tool can do. They may use it a lot or very little.
+**[Scope Boundary](states/ScopeBoundary.md).** *"Fine for the first draft. Not for the parts that matter."* The person uses AI up to a line and keeps the rest.
 
-**Overuse.** *"I just run everything through it now."* The person uses AI more than their own judgement supports, and checks less and less.
+**[Calibrated Use](states/CalibratedUse.md).** *"It's good for this and useless for that."* The person's trust roughly matches what the tool can do. They may use it a lot or very little.
+
+**[Overuse](states/Overuse.md).** *"I just run everything through it now."* The person uses AI more than their own judgement supports, and checks less and less.
 
 Someone who only does what is required, without having changed their mind, is **going along**. That looks like Calibrated Use, but another state lies underneath.
 

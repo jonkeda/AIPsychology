@@ -2,108 +2,77 @@
 
 > *"It looks impressive until you check the details."*
 
-A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof. Successes are explained away. This page adds detail to the description in [the full overview](../Overview8.md#guarded-evaluation). The quotes and cases are invented to make the state recognisable. They are not real people.
+A person in Guarded Evaluation tests AI while protecting something they value. Failures count as proof, and successes are explained away. This is ordinary human thinking under threat, not stubbornness. The quotes and cases on this page are invented.
 
 ## What it feels like from the inside
 
 It rarely feels like being defensive. It feels like being the only careful person in the room.
 
-- The mistakes stand out immediately, and they feel important.
-- Praise for AI sounds naive, or like a sales pitch.
-- A good result brings a small sting, followed by a reason why it does not count.
-- There may be a worry that stays unspoken: "If this is good enough, what was all my work for?"
+The mistakes stand out at once. Praise for AI sounds like a sales pitch. A good result brings a small sting, followed by a reason why it does not count.
 
-The criticism is often right. AI does make the mistakes this person points out. What makes the state guarded is not the criticism, but that good results never change the picture.
+The criticism is often right, because AI does make these mistakes. What makes the state guarded is that good results never change the picture.
 
 ## What is being protected
 
-The three parts of identity stakes each produce their own version.
+- **Skill:** "It doesn't really understand this." Underneath: "Do my years of practice still count?"
+- **Status:** "Clients will notice the difference." Underneath: "Will people still come to me?"
+- **Enjoyment:** "Checking its work is no fun at all." Underneath: "I'm losing the part I like."
 
-| Part at stake | What the person may say | What may be underneath |
-| --- | --- | --- |
-| **Skill** | "It doesn't really understand this." | "Do my years of practice still count?" |
-| **Status** | "Clients will notice the difference." | "Will people still come to me?" |
-| **Enjoyment** | "Checking its work is no fun at all." | "I'm losing the part I like." |
-
-Sometimes the person protects something else, such as the quality of the work or the safety of a client. Then the caution may simply be good judgement.
+Sometimes the person protects the quality of the work or the safety of a client. Then the caution may simply be good judgement.
 
 ## Example cases
 
-**The translator.** Mira has translated novels for twenty years. She tests AI on the hardest paragraph she can find, and it fails. A colleague shows her a good result, and she answers that the text was easy. She uses AI every week for invoices without giving it a thought. *Guarded Evaluation for translating, Calibrated Use for administration.*
+**The translator.** Mira has translated novels for twenty years. She tests AI on the hardest paragraph she can find, and it fails. A colleague shows her a good result, and she says that text was easy. She uses AI for her invoices without giving it a thought. *Guarded Evaluation for translating, Calibrated Use for administration.*
 
-**The engineer.** Tom reviews AI-written code more strictly than code from colleagues. He keeps a list of its errors, and the list is accurate. Asked what it did well, he says "nothing worth mentioning". A month later he says it writes decent tests. *Guarded Evaluation, with a first sign of movement.*
+**The engineer.** Tom keeps an accurate list of errors in AI-written code. Asked what it did well, he says "nothing worth mentioning". A month later he says it writes decent tests. *Guarded Evaluation, with a first sign of movement.*
 
-**The accountant.** Priya refuses to use AI for client files. Her firm has no approved tool, and the rules on client data are unclear. For her own planning she uses AI happily. *Not Guarded Evaluation. This is a barrier, and her refusal is correct.*
+**The accountant.** Priya refuses to use AI for client files. Her firm has no approved tool, and the rules on client data are unclear. *Not Guarded Evaluation. This is a barrier, and her refusal is correct.*
 
 ## States that look alike
 
-The same sentence, "I don't trust it", can come from very different places. This table shows how to tell them apart.
+- **Open Evaluation:** good results change the person's opinion. Ask: "When did it last surprise you in a good way?"
+- **Values Refusal:** the objection stays the same however well AI works. Ask: "Suppose it were perfect. Would you use it then?"
+- **Scope Boundary:** the person already uses AI and has settled on a line. Ask: "Which parts do you use it for?"
+- **Calibrated Use:** the person can say when it works as well as when it fails. Ask: "What is it actually good at?"
+- **An old conclusion:** the test was fair, but the tool has changed since. Ask: "Which tool was that, and when?"
 
-| It could also be | The difference | A question that helps |
-| --- | --- | --- |
-| **Open Evaluation** | Good results change the person's opinion | "When did it last surprise you in a good way?" |
-| **Values Refusal** | The objection stays the same however well AI works | "Suppose it were perfect. Would you use it then?" |
-| **Scope Boundary** | The person already uses AI and has settled on a line | "Which parts do you use it for?" |
-| **Calibrated Use** | The person can say when it works as well as when it fails | "What is it actually good at?" |
-| **An old conclusion** | The person tested fairly, but with a tool that has changed since | "Which tool was that, and when?" |
-| **A barrier** | The person would use it if they could | "What would you do if you had full access tomorrow?" |
+One conversation is not enough. A well-informed sceptic can sound exactly the same, so look for a pattern over several weeks.
 
-One conversation is not enough. Look for a pattern over several weeks, and remember that a well-informed sceptic can sound exactly the same.
+## How people get here, and where it can lead
 
-## How people arrive here
+People arrive after a first real encounter with work that matters a lot to them, or from Open Evaluation when a test touches something unexpected. They can also come back here from Calibrated Use, after a tool failed badly, changed or was taken away.
 
-- From a first real encounter, when the work matters a lot to them.
-- From Open Evaluation, when a test touches something unexpected.
-- From Values Refusal, when a worry about skill turns out to be part of the objection.
-- Back from Calibrated Use or Overuse, after a tool failed badly, changed or was taken away.
+It can lead to Scope Boundary when they keep part of the work for themselves, to Calibrated Use when their own tests change the picture, or to Identity Shock after a result they cannot explain away. Some stop testing.
 
-## Where it can lead
-
-| Next state | What usually comes before it |
-| --- | --- |
-| **Scope Boundary** | The person accepts AI for some parts and keeps others |
-| **Calibrated Use** | Their own tests, on their own terms, change the picture |
-| **Identity Shock** | A result they cannot explain away |
-| **Disengagement** | They stop testing |
-
-Staying here for a long time is not a problem in itself. It becomes one when it costs a lot of energy, or when the person feels cornered.
+Staying here is not a problem in itself. It becomes one when it costs a lot of energy.
 
 ## What helps
 
-The [helping guide](../Helping8.md#guarded-evaluation) has the short version. This is the reasoning behind it.
+The [helping guide](../Helping8.md#guarded-evaluation) has more. These are guesses unless marked.
 
-**Recognise the person's strengths, specifically.** In two experiments, experienced auditors read advice that relied heavily on AI. Those who had just written about their weakest skills marked it down. Those who had written about their strongest skills did not. So telling people that their skills are out of date may cause the reaction you want to avoid. *Reported.*
-
-**Give the doubt a job.** Ask the person to find out where the tool fails, and use what they find. They keep their role as expert, and they gather evidence of their own. *Guess.*
-
-**Start where little is at stake.** The person learns how the tool behaves without having to defend anything. *Guess.*
-
-**Be clear about the role.** Uncertainty about the job feeds the need to protect it. *Guess, in line with one interview study.*
-
-### If this is you
+**If this is you**
 
 1. Write down what you are protecting. One sentence is enough.
-2. Choose a test that would be fair, and decide beforehand what would count as a good result.
+2. Decide beforehand what would count as a good result.
 3. Record the good results as carefully as the bad ones.
-4. Decide what you want to keep doing yourself, whatever the test shows. You are allowed to keep it.
+4. Decide what you want to keep doing yourself, whatever the test shows.
 
-### If you manage someone here
+**If you manage someone here**
 
-- Say: "You see problems others miss. Where should we not use this?"
-- Do not say: "You need to get on board."
-- Do not use enthusiasm as a measure of performance. The person may be your best expert.
+- Say: "You see problems others miss. Where should we not use this?" Then use the answer.
+- Recognise their strengths, specifically. In two experiments, auditors who had just written about their weakest skills marked down AI-based advice. Those who had written about their strongest skills did not [25]. *Reported.*
+- Let them start where little is at stake.
+- Do not say: "You need to get on board." The person may be your best expert.
 
-## What this page rests on
+## What people gain
 
-| Claim | Status |
-| --- | --- |
-| A threat to professional identity makes people mark down AI-based advice | **Reported.** Two experiments with auditors [25] |
-| Recognising strengths reduces this | **Reported.** The same experiments [25] |
-| Resistance grows when people expect harmful consequences | **Reported.** Three hospital cases, not about AI [8] |
-| Experts are always more sceptical of AI | **Not supported.** In one experiment, programmers followed AI advice more than advice from a human expert [26] |
-| Good results are explained away over a longer time | **Guess.** No study has followed this |
-| The state differs from Open Evaluation | **Guess.** To be tested first |
+Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience. *Guess.*
 
-The numbers refer to the source list in [Evidence8.md](../Evidence8.md#sources).
+## What is not known
 
-**What would prove this state wrong:** if people described here change their view after good results as easily as others do, it is not a separate state. It should then be merged with Open Evaluation.
+- Experts are not always more sceptical. In one experiment, programmers followed AI advice more than advice from a human expert [26]. *Reported.*
+- No study has followed how people explain away good results over a longer time.
+
+**What would prove this state wrong:** if people described here change their view after good results as easily as others do, it should be merged with Open Evaluation.
+
+The numbers refer to the [source list](../Evidence8.md#sources).

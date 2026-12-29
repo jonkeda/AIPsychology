@@ -130,7 +130,7 @@ So three questions come before any state: **which work, which tool, and when was
 
 ## The eight states
 
-The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead. The quotes are illustrations, not real interviews.
+Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead. The quotes are illustrations, not real interviews.
 
 ### Not Using
 

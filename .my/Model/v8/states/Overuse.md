@@ -1,0 +1,76 @@
+# Overuse
+
+> *"I just run everything through it now."*
+
+A person in Overuse uses AI more than their own judgement supports. The volume goes up while the checking and thinking go down. Heavy use alone is not Overuse: someone who uses AI all day and still judges the result is in Calibrated Use. The quotes and cases on this page are invented.
+
+## What it feels like from the inside
+
+Often it feels good, at least at first. Things get finished. There is always one more thing to try.
+
+Later the feeling can change. The day is full, yet it is hard to say what was accomplished. Starting without AI feels strange. Reading the output properly feels like a delay.
+
+## Five reasons that keep it going
+
+Most people have more than one.
+
+- **Excitement.** Sometimes the result is brilliant, and nobody knows when the next one will come.
+- **Anxiety.** The person no longer trusts their own work until AI has looked at it.
+- **Pressure to produce.** The targets assume AI speed.
+- **Fitting in.** Everyone else seems to use it for everything.
+- **Obligation.** Somebody counts how often it is used.
+
+The reason matters more than the amount, because each one needs something different.
+
+## Example cases
+
+**The recruiter.** Lotte has AI write every rejection letter, job advert and interview report. She used to reread them. A candidate now points out that his letter names the wrong job. She fixes the letter and changes nothing else, because the week's target is forty. *Overuse, kept going by pressure.*
+
+**The student adviser.** Sam asks AI whether each of his emails is friendly enough. He was known for his warm emails. *Overuse, kept going by anxiety.*
+
+**The analyst.** Ravi uses AI for hours every day and enjoys it a great deal. He tests its figures against the source and drops whatever does not hold up. *Not Overuse. Enjoyment and long hours do not make it so.*
+
+## Approving what was not read
+
+Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down. *Guess.*
+
+It can also happen without Overuse, when more arrives than anyone could check. Then the workload is the problem, not the person.
+
+## States that look alike
+
+- **Calibrated Use:** the person can say what they checked and what they threw away. Ask: "What did it get wrong this week?"
+- **Open Evaluation:** the person is trying many things for a while, in order to form a view. Ask: "What have you decided not to use it for?"
+- **Going along:** the person would stop if nobody counted. Ask: "What would you do if nobody checked?"
+
+## How people get here, and where it can lead
+
+People come from Calibrated Use when volume outruns judgement, or straight from a first encounter when use is compulsory. A new version can also start it, because old habits of checking no longer fit the new tool.
+
+It leads back to Calibrated Use when the reason falls away, or to Burnout when the cost gets too high. Running out of credits only pauses it.
+
+## What helps
+
+The [helping guide](../Helping8.md#overuse) lists what to change for each reason. These are guesses.
+
+**If this is you**
+
+1. Find your reason. Ask how a week without AI would feel: a relief, a nuisance or a threat?
+2. Keep what you gain. Name the two or three uses that really help you.
+3. Pick one kind of output that you will always read in full.
+4. Do one small task alone first, and compare it with the AI version afterwards.
+
+**If you manage someone here**
+
+- Look at your targets before you look at the person.
+- Ask: "What are we not checking any more?"
+- Do not praise volume. Do not simply tell them to use less.
+
+## What is not known
+
+- In one survey of 319 knowledge workers, more trust in AI went together with less critical thinking [15]. It does not show which came first. *Reported.*
+- In four experiments, people were less motivated and more bored in later work without AI [38]. *Reported.*
+- The five reasons come from the model. No study has tested the list. *Guess.*
+
+**What would prove this state wrong:** if removing the reason never changes how someone uses AI, the reasons explain nothing.
+
+The numbers refer to the [source list](../Evidence8.md#sources).

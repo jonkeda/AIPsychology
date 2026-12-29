@@ -87,6 +87,8 @@ Ask what they need before asking who broke the rule. Fear of punishment pushes u
 
 ## State by state
 
+Each state also has [its own page](Model8.md#the-eight-states) with examples and questions to ask.
+
 ### Not Using
 
 **What keeps people here:** a barrier, or simply no need. If it is a barrier, start with [the section above](#barriers-come-first).
@@ -133,8 +135,6 @@ Ask what they need before asking who broke the rule. Fear of punishment pushes u
 - Say clearly what will happen to their role, if you know. If you do not know, say so. *Reported: uncertainty was a common source of distress in one software company.*
 
 **You could:** ask yourself which result would change your mind. If the answer is "none", something other than quality is at stake.
-
-[The page on Guarded Evaluation](states/GuardedEvaluation.md) has example cases and more detail.
 
 ### Values Refusal
 
