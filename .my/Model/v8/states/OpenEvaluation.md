@@ -24,6 +24,8 @@ Doubt fits here perfectly well. Someone can be sceptical and open at the same ti
 
 **The consultant.** Vera calls every result fantastic. She has a new tool each week and has not yet found anything it is bad at. *Probably Overuse, kept going by excitement. Testing means that a tool can fail the test.*
 
+**The home cook.** Emre asks AI for a dinner from whatever is left in the fridge. The first idea is awful and the second is now a family favourite. He keeps trying and tells his friends about both. *Open Evaluation, in a hobby.*
+
 ## States that look alike
 
 - **Guarded Evaluation:** failures count and successes are explained away. Ask: "When did it last surprise you in a good way?"

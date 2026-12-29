@@ -2,13 +2,13 @@
 
 This is the full description of the model: every state, factor and limit. [Model8.md](Model8.md) is the short summary and the best place to start.
 
-The model describes how people respond when AI enters their work, both when it threatens something they are good at and when it lets them do more. It is a set of well-grounded guesses, not a tested theory. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
+The model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. It is a set of well-grounded guesses, not a tested theory. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
 
 ## Four ideas that carry the model
 
-1. **A state belongs to one kind of work, not to a whole person.** Someone can defend their writing against AI in the morning and happily let it plan a trip in the afternoon. The first question is always "which work are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same work.
-2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for can hurt, even when it works well. The same tool can also give someone an ability they never had.
-3. **People move in both directions.** Setbacks are normal, because the tools and the workplace keep changing. A person who has been through a state can enter it again.
+1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same activity.
+2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for, or loves doing, can hurt, even when it works well. The same tool can also give someone an ability they never had.
+3. **People move in both directions.** Setbacks are normal, because the tools and the world around them keep changing. A person who has been through a state can enter it again.
 4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
 
 ## What "better" means here
@@ -17,23 +17,41 @@ A state is better when it is **sustainable**, **freely chosen** and **worthwhile
 
 - **Sustainable** means the person could go on like this for a year without harm to their health, skill or standards.
 - **Freely chosen** means the person could do it differently, without being punished and without being blocked.
-- **Worthwhile** means that this way of working gives the person something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI. Someone who refuses AI may value working in line with their principles.
+- **Worthwhile** means that this way of doing things gives the person something they value, such as growth, meaning, enjoyment or better work. It does not have to come from AI. Someone who refuses AI may value working in line with their principles.
 
-Only the person can say what is worthwhile. A manager can ask, but not decide it for them.
+Only the person can say what is worthwhile. Someone else, such as a manager, can ask, but not decide it for them.
 
 This is a value judgement by the author, not a research finding. It has a clear consequence: someone who uses little AI, or none, can be in a good place. Someone who uses a great deal can be in a bad one.
 
 ## Who the model is for
 
-The model fits people who built up a professional skill before AI could perform it, and who care about that skill. That covers many knowledge workers and creatives.
+The model fits people who built up a skill before AI could perform it, and who care about that skill. That covers many knowledge workers and creatives, and also people with a hobby they take seriously.
 
 It fits less well, or not at all, for these groups:
 
-- **People who learned their profession with AI already present.** Overuse, verification burden and barriers can apply to them as to anyone else. Identity Shock may not, because there was no earlier version of the work to lose. They may meet a different problem: finding out that they cannot do something without AI.
+- **People who learned their skill with AI already present.** Overuse, verification burden and barriers can apply to them as to anyone else. Identity Shock may not, because there was no earlier version of the work to lose. They may meet a different problem: finding out that they cannot do something without AI.
 - **People who rely on AI for access,** for example because of a disability. AI gives them an ability instead of competing with one.
 - **People AI is used on,** such as job applicants filtered by software. They never chose how much to hand over.
 - **Physical and care work,** where the threat is to the job more than to the skill.
 - **AI as a companion or therapist.** That is a different subject.
+
+## Work and hobbies
+
+The model covers both. To keep the text readable, it often says "work" for anything a person makes or does with care, paid or not. A hobby can matter as much as a job: people put years of effort into it and see themselves as a singer, a gardener or a chess player.
+
+Some things tend to be different in a hobby. These are guesses unless marked:
+
+- **Enjoyment weighs more.** At work, a faster result is often the point. In a hobby the making is often the point, so a tool that does the making can take away the best part.
+- **It is easier to say no.** Usually nobody sets targets or counts AI use. A Scope Boundary or a refusal then costs little.
+- **The pressure comes from elsewhere.** A club, a competition or an online group can approve or disapprove of AI, and can set its own rules.
+- **There is less protection.** Nobody plans the hours, pays for the credits or notices when it gets too much.
+- **AI can open the door.** Someone can make a song or a game that would otherwise have stayed an idea.
+
+One person can be in different states at work and at home, even for the same skill. A programmer may let AI write everything at work, and write every line by hand on a Sunday.
+
+In a small study that followed digital painters in China for five years, the hobbyists were less positive about AI in the end than the professionals [46]. *Reported. Only three hobbyists were compared, so this is a hint at most.*
+
+Two parts of the model belong to paid work: Displacement, and the advice for managers.
 
 ## Four factors
 
@@ -41,17 +59,17 @@ The first three factors do not decide which state a person is in. They change ho
 
 ### Identity stakes
 
-Identity stakes are how much of a person's sense of who they are depends on this work. Three parts make it up:
+Identity stakes are how much of a person's sense of who they are depends on this activity. Three parts make it up:
 
 | Part | Question to ask |
 | --- | --- |
 | **Skill** | Did this take years to learn? |
-| **Status** | Do others respect or pay the person for it? |
+| **Status** | Do others respect, admire or pay the person for it? |
 | **Enjoyment** | Would the person miss doing it? |
 
 Low stakes usually make the change uneventful. High stakes make Guarded Evaluation and Identity Shock more likely.
 
-Stakes also set a **ceiling**: the most a person is willing to hand over in this work. The ceiling can stay low long after the person has become comfortable with AI elsewhere.
+Stakes also set a **ceiling**: the most a person is willing to hand over in this activity. The ceiling can stay low long after the person has become comfortable with AI elsewhere.
 
 Judge the stakes before judging the state. Otherwise the reasoning runs in a circle: "the stakes must be high, because the person is upset."
 
@@ -91,9 +109,9 @@ A barrier is something outside the person's attitude that limits their use of AI
 | --- | --- |
 | **Access** | No tool, no licence, no suitable device, not available in the person's language |
 | **Money and credits** | No budget, a plan that is too expensive, credits that run out halfway through the work |
-| **Rules** | Company policy, privacy law, client contracts, professional rules |
+| **Rules** | Company policy, privacy law, client contracts, professional rules, the rules of a club or competition |
 | **Time and training** | No time to learn, nobody to ask |
-| **Disapproval** | Colleagues or clients who look down on people who use AI |
+| **Disapproval** | Colleagues, clients or fellow hobbyists who look down on people who use AI |
 
 Barriers matter in every state, not only at the start:
 
@@ -129,7 +147,7 @@ AI tools change faster than people form opinions about them. That affects every 
 - **People have to learn again.** Knowing where a tool fails is a skill, and an update can undo part of it. Even a better version can cause new mistakes at first.
 - **Waiting can make sense.** Some people hold off because next year's tools will be different. That is a choice, not resistance.
 
-So three questions come before any state: **which work, which tool, and when was it last tried?**
+So three questions come before any state: **which activity, which tool, and when was it last tried?**
 
 ## The eight states
 
@@ -139,7 +157,7 @@ Each state also has [its own page](Model8.md#the-eight-states) with examples and
 
 > *"I haven't really tried it."*
 
-The person has not used AI for this work in any serious way. They may have opinions, but those have not been tested. There are two kinds:
+The person has not used AI for this activity in any serious way. They may have opinions, but those have not been tested. There are two kinds:
 
 - **Not wanting to:** the person could use AI and has not taken it up.
 - **Not able to:** a barrier is in the way.
@@ -210,7 +228,7 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 The person's trust in AI roughly matches what AI can do. They use it where it helps, skip it where it does not, and adjust when the tools change. Trust is earned per tool, so a new tool has to be tested again.
 
-Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are at work, because it lets them do things they could not do before.
+Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are, because it lets them do things they could not do before.
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
@@ -268,11 +286,15 @@ People can also stop. These are not failures, and none has to be final.
 
 The model does not define burnout itself. It follows the World Health Organization: exhaustion, growing distance from the job and reduced effectiveness, caused by lasting work stress. In this model it can follow Overuse, a verification burden that stays too high, or [Overload](#overload-a-warning-sign) that goes on too long. It can also have causes that have nothing to do with AI.
 
+The World Health Organization uses the word only for work. A hobby can run dry in a similar way: what used to give energy now only costs it. Putting it aside for a while is then a sensible choice. If the tiredness reaches the rest of life, the advice below applies just the same.
+
 Recovery usually leads back to Calibrated Use, often with a lower volume. Anyone who recognises this should involve a doctor, not only a manager.
 
 ### Displacement
 
 > *"There isn't a version of this job left for me."*
+
+This way out is about paid work. Nobody can make a hobby redundant, although a hobby can lose its audience or its appeal.
 
 The person concludes, with evidence, that their work no longer has a viable place. The evidence matters, because fear of losing work is part of Identity Shock. This is a conclusion about the labour market, and it can be right. The way forward is usually a new field, where the person starts again with a new state.
 
@@ -330,12 +352,18 @@ A setback usually follows an event outside the person:
 - ⚡ A new model suddenly does much more in their field.
 - ⚡ A tool they relied on disappears, changes, becomes too expensive or gets a lower limit.
 - ⚡ AI use becomes compulsory or is tracked.
-- ⚡ A colleague overtakes them with AI.
+- ⚡ A colleague, or someone in the same hobby, overtakes them with AI.
 - ⚡ AI makes a serious mistake that they or others notice.
 
 ## How to use the model
 
-**For yourself:** pick one kind of work, read the states and see which one sounds like you. Then ask whether it is sustainable, freely chosen and worthwhile. If it is, nothing needs to change.
+**For yourself:** take three steps.
+
+1. **Who are you?** Think about what you do, at work and in your free time. What are you proud of, and what would you miss?
+2. **Where does AI come in?** Which of those activities do you use it for, and which do you keep for yourself?
+3. **Which one do you want to look at?** Pick one activity, read the states and see which one sounds like you.
+
+Then ask whether it is sustainable, freely chosen and worthwhile. If it is, nothing needs to change.
 
 **With someone else:** offer the descriptions and let them choose. They know things you cannot see.
 
@@ -363,8 +391,8 @@ No list covers every case. Before using the model on someone, ask: **"If the mod
 A model that explains everything explains nothing. These results would count against it:
 
 - Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use. A [first test](tests/Results8.md) used AI readers only.
-- People turn out to have one attitude to AI across all their work. The central idea would then fail.
-- People turn out to be in different states for the same work, depending only on the tool. The state would then belong to the tool and not to the work.
+- People turn out to have one attitude to AI in everything they do. The central idea would then fail.
+- People turn out to be in different states for the same activity, depending only on the tool. The state would then belong to the tool and not to the activity.
 - Identity stakes, measured beforehand, do not predict who has a hard time.
 - Barriers explain nearly all of the difference between people. The states would then be unnecessary.
 - Hours of AI use predict exhaustion as well as verification burden does. That factor would then add nothing.

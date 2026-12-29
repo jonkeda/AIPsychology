@@ -32,6 +32,8 @@ Most people have more than one. The reason matters more than the amount, because
 
 **The analyst.** Ravi uses AI for hours every day and enjoys it a great deal. He tests its figures against the source and drops whatever does not hold up. *Not Overuse. Enjoyment and long hours do not make it so.*
 
+**The family historian.** Els lets AI fill in her family tree and adds dozens of ancestors every evening. It is thrilling. She stopped looking at the parish records weeks ago, and one great-grandfather is now younger than his son. *Overuse, in a hobby, kept going by excitement.*
+
 ## Approving what was not read
 
 Overuse often ends in a signature under work that nobody has read. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down. *Guess.*

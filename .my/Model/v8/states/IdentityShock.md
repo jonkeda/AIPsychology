@@ -2,7 +2,7 @@
 
 > *"I spent fifteen years learning to do that."*
 
-A person in Identity Shock has seen AI do the thing their working life was built around. It did not have to be better. It came close enough to make the years of practice seem worth less. The quotes and cases on this page are invented.
+A person in Identity Shock has seen AI do the thing they built their working life or their free time around. It did not have to be better. It came close enough to make the years of practice seem worth less. The quotes and cases on this page are invented.
 
 If low mood, poor sleep or withdrawal lasts for weeks, this page is not enough. Talk to a doctor or psychologist. Anyone who thinks about harming themselves should call their local emergency number or a crisis line now.
 
@@ -21,6 +21,8 @@ Not everyone feels this. AI that takes over a task someone never cared about is 
 **The programmer.** Ingrid was the person colleagues came to with the hardest bugs. Now they ask AI first. Nobody has said anything unkind. She has started to turn down invitations to lunch. *Identity Shock. What hurts is mostly the loss of standing, not of skill.*
 
 **The bookkeeper.** Paul sees AI do his monthly reports and feels relieved. He is worried about one thing, which is his contract. *Not Identity Shock. This is a worry about work and income, and it deserves a clear answer.*
+
+**The songwriter.** Milan has a job in a warehouse and has written songs every evening since he was sixteen. A friend types one sentence and gets a song that makes the whole room sing along. Milan says it is funny. His guitar has been in its case ever since. *Identity Shock, in a hobby. No money is involved, and it can hurt just as much.*
 
 ## States that look alike
 
@@ -47,7 +49,7 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 1. Tell one person you trust. The silence makes it heavier.
 2. Postpone big career decisions for the first weeks.
 3. Do some of the work you love, without AI and without a purpose.
-4. When there is room for it, ask which part of your work people come to *you* for.
+4. When there is room for it, ask which part people come to *you* for, or which part you would do even if nobody ever saw it.
 
 **If you manage someone here**
 

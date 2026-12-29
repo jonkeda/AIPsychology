@@ -36,6 +36,8 @@ In a field experiment with 776 professionals, those who worked with AI reported 
 
 **The clerk.** Bea uses the AI tool her office requires. Everything looks fine. Asked what it is bad at, she shrugs: "I just press the button." *Not known yet. She may be going along.*
 
+**The game maker.** Sven builds small games at weekends. AI writes the code and he designs the puzzles. He plays every level himself, because AI makes puzzles that cannot be solved. *Calibrated Use, expanded, in a hobby.*
+
 ## States that look alike
 
 Calibrated Use is easily chosen too quickly. Someone who uses AI without visible trouble is not automatically here. Look for reasons and for checking. If those are unclear, the honest answer is "not known yet".
