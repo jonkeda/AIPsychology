@@ -6,7 +6,7 @@ A person in Calibrated Use trusts AI about as much as it deserves. They use it w
 
 ## What it feels like from the inside
 
-It feels comfortable. AI is part of the day and no threat, so there is little to defend and little to prove.
+It feels comfortable. AI is an ordinary tool and not a threat, so there is little to defend and little to prove.
 
 It is a bit like driving a car. An experienced driver is at ease behind the wheel and still watches the road. They know when to slow down, and they know which trips are better on foot.
 
