@@ -4,12 +4,7 @@ This model describes how people respond when AI enters their work, both when it 
 
 It is a set of well-grounded guesses, not a tested theory.
 
-| To read | File |
-| --- | --- |
-| Every state and factor in full | [Overview8.md](Overview8.md) |
-| What helps people move on | [Helping8.md](Helping8.md) |
-| Other uses, such as planning a rollout | [Uses8.md](Uses8.md) |
-| What is supported by research and what is a guess | [Evidence8.md](Evidence8.md) |
+The [full overview](Overview8.md) describes every state and factor. The [helping guide](Helping8.md) covers what helps people move on, and [other uses](Uses8.md) covers things like planning a rollout. The [evidence file](Evidence8.md) says what is supported by research and what is a guess.
 
 ## The main ideas
 
@@ -25,16 +20,21 @@ A state is better when it is **sustainable** (the person could go on like this f
 
 ## The eight states
 
-| State | How it sounds | What it is |
-| --- | --- | --- |
-| **Not Using** | *"I haven't really tried it."* | No serious use for this work, by choice or because something is in the way |
-| **Open Evaluation** | *"Let me see what it can do."* | Testing AI and accepting either answer |
-| **Guarded Evaluation** | *"It looks impressive until you check the details."* | Testing AI while protecting something. Good results never change the picture |
-| **Values Refusal** | *"I know what it can do. That isn't the point."* | Declining AI on principle, however well it works |
-| **Identity Shock** | *"I spent fifteen years learning to do that."* | Being shaken because AI does what a working life was built around |
-| **Scope Boundary** | *"Fine for the first draft. Not for the parts that matter."* | Using AI up to a line, and keeping the rest |
-| **Calibrated Use** | *"It's good for this and useless for that."* | Trust that roughly matches what the tool can do, with much use or little |
-| **Overuse** | *"I just run everything through it now."* | Using more than one's own judgement supports, while checking declines |
+**Not Using.** *"I haven't really tried it."* The person makes no serious use of AI for this work, by choice or because something is in the way.
+
+**Open Evaluation.** *"Let me see what it can do."* The person tests AI and accepts either answer.
+
+**Guarded Evaluation.** *"It looks impressive until you check the details."* The person tests AI while protecting something. Good results never change the picture.
+
+**Values Refusal.** *"I know what it can do. That isn't the point."* The person declines AI on principle, however well it works.
+
+**Identity Shock.** *"I spent fifteen years learning to do that."* The person is shaken, because AI does what their working life was built around.
+
+**Scope Boundary.** *"Fine for the first draft. Not for the parts that matter."* The person uses AI up to a line and keeps the rest.
+
+**Calibrated Use.** *"It's good for this and useless for that."* The person's trust roughly matches what the tool can do. They may use it a lot or very little.
+
+**Overuse.** *"I just run everything through it now."* The person uses AI more than their own judgement supports, and checks less and less.
 
 Someone who only does what is required, without having changed their mind, is **going along**. That looks like Calibrated Use, but another state lies underneath.
 
@@ -48,14 +48,14 @@ None of these is a failure, and none has to be final.
 
 ## The four factors
 
-| Factor | Question to ask |
-| --- | --- |
-| **Identity stakes** | How much of who I am depends on this work? Think of skill, status and enjoyment |
-| **Delegation level** | How much do I hand over, from a question (D1) to a whole task I did not see being done (D5)? |
-| **Verification burden** | How much of my work is now checking what AI made? |
-| **Barriers** | What is in the way: access, money and credits, rules, time and training, or disapproval? |
+Four things shape how heavy it feels and what a person can do:
 
-Barriers come first. Someone who is blocked cannot show what they would choose.
+- **Identity stakes:** how much of who someone is depends on this work. Skill, status and enjoyment all count.
+- **Delegation level:** how much they hand over, from a simple question (D1) to a whole task they did not see being done (D5).
+- **Verification burden:** how much of the work is now checking what AI made.
+- **Barriers:** what is in the way, such as access, money and credits, rules, lack of time and training, or disapproval.
+
+Look at barriers first. Someone who is blocked cannot show what they would choose.
 
 ## How people move
 
