@@ -68,7 +68,7 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 - Say: "This is a lot. Which part of the work do you want to keep hold of?"
 - Do not say: "You'll always be needed", unless you can back it up.
-- Keep giving credit for their judgement, in front of others. In one survey, loss of status predicted a sense of threat and loss of skill did not [3].
+- Keep giving credit for their judgement, in front of others.
 - Slow down changes in the work that matters most to them.
 
 Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).

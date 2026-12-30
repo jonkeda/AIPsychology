@@ -9,7 +9,7 @@ The model is a set of well-grounded guesses, not a tested theory. Read the [warn
 1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?"
 2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for, or loves doing, can hurt, even when it works well.
 3. **People move in both directions.** Setbacks are normal, because the tools and the world around them keep changing.
-4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
+4. **Conditions often matter as much as arguments.** Workload, freedom to choose and the chance to practise can count as much as being told to change.
 
 ## What "better" means here
 

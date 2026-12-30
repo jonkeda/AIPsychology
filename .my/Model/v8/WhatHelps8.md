@@ -10,7 +10,7 @@ Before you use this guide with someone else, read the [warnings](Warning8.md). T
 
 ## Five rules that apply everywhere
 
-1. **Change conditions before you try to change people.** Workload, freedom and time to practise are within a manager's reach. Someone's feelings about their craft are not. Research supports starting with conditions, but no study here compares that with persuasion [10], [16], [17].
+1. **Change conditions before you try to change people.** Workload, freedom and time to practise are within a manager's reach. Someone's feelings about their craft are not. No study here shows that conditions work better than persuasion. In interviews with 27 pairs of developers, both the conditions and the person's own attitude made a difference [54].
 2. **Give people some control.** In research on forecasting software, people accepted an imperfect tool more readily when they could adjust what it did, even slightly [18].
 3. **Let people build their own evidence.** Doing something successfully yourself builds confidence better than being told, according to general research in psychology [19].
 4. **Do not lean on stages.** In health research, advice matched to a person's stage was not clearly better than other advice [20]. Use the states to understand someone, not as a recipe.
@@ -53,7 +53,7 @@ In a hobby there is no manager, so the advice for managers does not apply. The "
 
 ## Barriers come first
 
-Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. In a Danish survey, workers named a need for training and employer restrictions most often as obstacles. Fear of being replaced was among the least mentioned [28].
+Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. Among Danish workers who thought ChatGPT could save them time but did not plan to use it, a need for training and employer restrictions were common obstacles. Fear of being replaced was among the least mentioned [28].
 
 **What backfires:**
 
@@ -170,7 +170,7 @@ This guide gives no advice on moving someone out of this state. That is their de
 - Name it. Knowing that others go through this, and that it can pass, may make it less frightening. One study of university teachers describes the crisis shrinking to a concern in the background [5].
 - Slow down changes in the work that matters most to the person.
 - Show, with real examples, where their judgement still makes the difference.
-- Protect recognition. In one survey, loss of status predicted threat and loss of skill did not [3].
+- Protect recognition. Keep giving credit for their judgement, in front of others.
 
 **You could:** tell one person you trust, and postpone big career decisions until the first weeks have passed.
 

@@ -9,7 +9,7 @@ The model describes how people respond when AI enters their work or their hobbie
 1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same activity.
 2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for, or loves doing, can hurt, even when it works well. The same tool can also give someone an ability they never had.
 3. **People move in both directions.** Setbacks are normal, because the tools and the world around them keep changing. A person who has been through a state can enter it again.
-4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
+4. **Conditions often matter as much as arguments.** Workload, freedom to choose and the chance to practise can count as much as being told to change.
 
 ## What "better" means here
 
@@ -138,6 +138,8 @@ AI is not only a threat. Three gains come up often:
 | **Company** | "I have something to think out loud with." |
 
 A gain and a loss can come from the same tool on the same day. Someone may enjoy the reach and miss the craft. Asking only about the loss gives half the picture.
+
+Relief can matter for health as well. In one survey of US workers, burnout was about 15% lower when AI took over repetitive tasks [10]. In another, software professionals who were more positive about AI also reported less burnout [61]. Both are links and not causes.
 
 Gains occur in any state, but they last best in Calibrated Use, where the person knows what the tool did and what they did themselves. Enjoying AI is not a sign of Overuse.
 

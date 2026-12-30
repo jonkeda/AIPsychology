@@ -2,7 +2,7 @@
 
 This file lists what supports [the model](Overview8.md) and [What helps](WhatHelps8.md), and what does not. **No study has tested the model as a whole.** The parts have support of very different strength.
 
-Sources were looked up on 29 December 2026. For several of them only the abstract or a summary was read. These are marked † and should be read in full before anything is published.
+Sources were looked up on 29 and 30 December 2026. For several of them only the abstract or a summary was read. These are marked † and should be read in full before anything is published.
 
 ## Labels
 
@@ -16,19 +16,21 @@ The table gives the status of each main claim in the model.
 
 | Claim | Status | Basis | Main doubt |
 | --- | --- | --- | --- |
-| Attitude to AI differs per activity | **Reported** | [1], [2] | The studies measured preferences for tasks at work, not states and not hobbies |
+| Attitude to AI differs per activity | **Reported** | [1], [2] | The studies measured preferences for tasks, not states. Only [1] is mainly about work. People also have a general attitude: it explained about 67% of the differences in [53], and in [1] the person mattered more than the measured features |
 | People can build an identity around a hobby | **Reported** | [47] | Only an encyclopedia summary was read |
 | The states also occur in hobbies | **Guess** | Fits [46] and [47] | Nearly all evidence in this file comes from work |
 | Hobbyists are less positive about AI than professionals | **Reported** | [46] | Three hobbyists and five professionals compared, so a hint at most |
 | Identity stakes make people hand over less | **Reported** | [1] | In [2] the identity question had no effect, but loss of fulfilment did |
 | Identity stakes make the experience harder | **Guess** | Fits [3], [4], [5], [6] | Nobody has measured stakes first and followed people afterwards |
-| Status and enjoyment belong in identity stakes | **Reported** | [2], [3] | One study each |
+| Enjoyment belongs in identity stakes | **Reported** | [2] | One study, about loss of fulfilment in imagined situations |
+| Status belongs in identity stakes | **Guess** | Fits [3] | One of the questions about status in [3] is about competence, so status and skill may not have been separated |
 | People move both forwards and back | **Reported** | [5], [7] | [7] is short and small, and [5] did not follow individuals |
 | These eight states are the right ones | **Guess** | Similar patterns in [5]. A [first test](tests/Results8.md) with five AI readers | The selection is the author's judgement. No people have been tested |
-| Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
+| Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25], [60] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
-| Overload from following much AI work exists, and differs from burnout | **Reported** | [10], [44] | [10] is one survey. [44] is about programmers |
+| Following much AI work is tiring (Overload) | **Reported** | [10], [44] | [10] is one survey. [44] is about programmers |
+| Overload differs from burnout | **Reported** | [10] | One survey, read through a summary by others |
 | Overload can happen in Calibrated Use as well as Overuse | **Guess** | Model | Not studied |
 | Short-term tiredness can build up into lasting exhaustion | **Reported** | [45] | About work in general. The studies over time are mixed |
 | Overload leads to Burnout, and rest tells them apart | **Guess** | Combines [10] and [45] | Nobody has followed people with Overload over time |
@@ -48,7 +50,10 @@ The table gives the status of each main claim in the model.
 | Calibrated Use comes in three kinds, and Overuse has five reasons | **Guess** | Model | No study has tested either list |
 | Forced use only looks like acceptance | **Guess** | Experience | No good study was found in this search |
 | Skill fades when AI does the work | **Reported** | [14], [15] | [14] is mostly medical and still limited |
-| Barriers keep many people from using AI | **Reported** | [27], [28] | [28] dates from the early days of ChatGPT |
+| Barriers keep many people from using AI | **Reported** | [27], [28], [57] | [28] dates from the early days of ChatGPT, and its figures are about people who saw a benefit but did not plan to use it |
+| Some people decline AI on principle | **Reported** | [56], [57] | University teachers and designers only. Their motives are mixed |
+| Some people keep a fixed line around part of their work | **Reported** | [58] | 21 older workers |
+| Relief from dull work goes with less burnout | **Reported** | [10], [61] | Links, not causes. [10] was read through a summary, and [61] measured a positive view of AI, not relief |
 | Barriers limit which states a person can reach | **Guess** | Fits the idea in [29] that behaviour needs opportunity as well as motivation | Not tested |
 | Running out of credits interrupts people who already use AI | **Reported** | [30] | Readers of one newsletter for software engineers |
 | Running out pauses Overuse but does not end it | **Guess** | Model | No study found |
@@ -59,7 +64,7 @@ The table gives the status of each main claim in the model.
 
 | Claim | Status | Basis | Main doubt |
 | --- | --- | --- | --- |
-| Conditions work better than persuasion | **Reported** | [10], [16], [17] | None of these compares the two directly |
+| Conditions matter as much as persuasion | **Guess** | Fits [10], [17] and [54] | No study compares the two directly. [16] is advice, not a test. In [55], support and facilities did not predict the plan to use AI |
 | A little control makes people accept AI more | **Established** | [18] | Forecasting tasks with low stakes |
 | Success of your own builds confidence | **Established** | [19] | General psychology |
 | Recognising strengths reduces defensive reactions | **Reported** | [25] | One profession, measured directly afterwards |
@@ -107,7 +112,7 @@ A model that explains everything explains nothing. These results would count aga
 
 ### [Values Refusal](states/ValuesRefusal.md)
 
-- How common this state is, and how long it lasts. The sources used here do not cover it.
+- How common this state is, and how long it lasts. In a study of 294 university teachers, about a third did not use generative AI, and their reasons mixed values, identity, lack of time and lack of use [56]. Designers who chose not to use it named ethical reasons next to company rules [57].
 - The examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
 - In the [first test](tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
 - **What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
@@ -144,6 +149,9 @@ A model that explains everything explains nothing. These results would count aga
 - The problem of checking machines is known as the "ironies of automation" [22], and was applied to generative AI in 2024 [11].
 - Levels of automation have been described since at least 2000 [23]. A five-level scale for AI agents appeared in 2025 [24]. It runs from operator to observer. D1–D5 is similar, but starts from what the person hands over instead of the role they play.
 - Stages of identity crisis and recovery around AI, with setbacks, have been described for university teachers [5].
+- Fixed and flexible boundaries with AI have been described for older workers [58]. They look like Scope Boundary and Calibrated Use.
+- Ways to protect a professional identity against AI have been described for software engineers [60]. They look like Guarded Evaluation.
+- Four profiles of writers, based on rivalry and collaboration with AI, appeared in 2026 [59].
 
 **Possibly new:** combining states per activity, identity stakes, barriers, movement in both directions and practical help in one model for people at work and in their hobbies. The search was broad but not systematic, so earlier work may have been missed.
 
@@ -168,8 +176,8 @@ Anyone who wants to test the model should start with these instead of inventing 
 Recent studies on AI and work:
 
 - **[1]** Choudhuri, Bird, Badea, Gerosa and Sarma (2026). [You Shall Not Pass! Where and Why Developers Draw The Line on AI Autonomy](https://arxiv.org/html/2607.00533v1). 448 Microsoft developers and 20 tasks. One company, low response rate.
-- **[2]** Wheeler and others (2026). [What to Delegate, What to Preserve](https://arxiv.org/pdf/2611.09730). 289 US adults, imagined situations.
-- **[3]** [AI identity threat survey](https://link.springer.com/article/10.1007/s12525-021-00496-x), *Electronic Markets* (2022). 303 people. Loss of status and changes to work predicted threat. Loss of skill, autonomy and job security did not.
+- **[2]** Wheeler and others (2026). [What to Delegate, What to Preserve](https://arxiv.org/pdf/2611.09730). 289 US adults, imagined situations. One of the nine fields was work.
+- **[3]** [AI identity threat survey](https://link.springer.com/article/10.1007/s12525-021-00496-x), *Electronic Markets* (2022). 303 people, mostly about what they expected. Loss of status and changes to work predicted threat. Loss of skill, autonomy and job security did not. One of the questions about status was whether AI "will reduce my competences", so status and skill may not have been separated.
 - **[4]** George, Strauss, Mell and Vough (2023). [When "Who I Am" Is Under Threat](https://pure.eur.nl/ws/files/149738270/2023-93532-001.pdf). *Journal of Applied Psychology*. It builds on Petriglieri (2011), [Under Threat](https://scispace.com/papers/under-threat-responses-to-and-the-consequences-of-threats-to-4i653ru116) †. Neither is about AI.
 - **[5]** Shi (2026). ["What is left for teachers?"](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2049303/full). *Frontiers in Psychology*. 34 public posts by Chinese university teachers.
 - **[6]** Alami, Paja and Tiwari (2026). [The Psychological Costs of Artificial Intelligence Adoption in Software Engineering](https://arxiv.org/html/2609.03456v1). 21 interviews in one Danish company. Preprint.
@@ -181,10 +189,10 @@ Recent studies on AI and work:
 - **[16]** Hermann, Puntoni and Morewedge (2026). [A solution to AI adoption](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/04/a-solution-to-ai-adoption/) †. Recommends supporting competence, autonomy and connection.
 - **[17]** Mao and Zhou (2026). [The double-edged mechanism of organizational AI adoption on employee creativity](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1921889/pdf). *Frontiers in Psychology*. 400 employees in China. Empowering leadership weakened the link between AI adoption and anxiety.
 - **[24]** Feng, McDonald and Zhang (2025). [Levels of Autonomy for AI Agents](https://arxiv.org/abs/2506.12469) †.
-- **[25]** Peecher, Pietsch, Stirnkorb and Yamoah. [Coping with changing skill requirements](https://experts.illinois.edu/en/publications/coping-with-changing-skill-requirements-does-self-affirmation-hel/) †. Two experiments with experienced auditors, read through the authors' [article](https://www.icpas.org/resources/publications/insight-magazine/article-search/detail/digital-exclusives-2026/what-s-really-behind-ai-aversion-in-auditing) and a [university summary](https://giesbusiness.illinois.edu/news/2026/02/26/study--how-self-affirmation-helps-auditors-use-ai-supported-advice). Neither gives the number of participants.
+- **[25]** Peecher, Pietsch, Stirnkorb and Yamoah. [Coping with changing skill requirements](https://experts.illinois.edu/en/publications/coping-with-changing-skill-requirements-does-self-affirmation-hel/) †. Two experiments with experienced auditors, read through the authors' [article](https://www.icpas.org/resources/publications/insight-magazine/article-search/detail/digital-exclusives-2026/what-s-really-behind-ai-aversion-in-auditing) and a [university summary](https://giesbusiness.illinois.edu/news/2026/02/26/study--how-self-affirmation-helps-auditors-use-ai-supported-advice). Neither gives the number of participants. They worked at audit firms in the Netherlands.
 - **[26]** Amrollahi and others (2026). [Knowledge workers' trust and reception of generative AI's advice in complex tasks](https://www.sciencedirect.com/science/article/pii/S0268401226000034). *International Journal of Information Management*. US programmers and a fictional task.
 - **[27]** Hashim, Kosar and van der Klaauw (2026). [Use of Gen AI in the Workplace and the Value of Access to Training](https://libertystreeteconomics.newyorkfed.org/2026/04/use-of-gen-ai-in-the-workplace-and-the-value-of-access-to-training/). New York Fed. In a representative US survey, 37% of workers said their workplace offers no AI tools and 11% said their employer prohibits them. About 16% were offered training.
-- **[28]** Humlum and Vestergaard. [The Adoption of ChatGPT](https://docs.iza.org/dp16992.pdf). Danish workers. As obstacles, 43% named a need for training and 35% employer restrictions. Fear of replacement and fear of dependence were each below 10%.
+- **[28]** Humlum and Vestergaard. [The Adoption of ChatGPT](https://docs.iza.org/dp16992.pdf). Danish workers. Among those who thought ChatGPT could save them time but did not plan to use it, 43% named a need for training and 35% employer restrictions. Fear of replacement and fear of dependence were each below 10%.
 - **[30]** The Pragmatic Engineer (2026). [The impact of AI on software engineers](https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026). More than 900 readers. About 30% had hit a usage limit.
 - **[31]** Lovett and Yang (2026). [Beyond Curiosity](https://arxiv.org/pdf/2611.16931v1). 510 workers who use AI. About 22% sometimes used unapproved tools, and about 21% reported ways of avoiding detection. Preprint.
 - **[32]** Zou (2026). [Platform Choice, Trust, and Privacy in the Consumer AI Assistant Market](https://arxiv.org/pdf/2607.15134) †. 1,999 US users of AI assistants. About 43% deliberately use different assistants for different tasks. Preprint.
@@ -201,6 +209,15 @@ Recent studies on AI and work:
 - **[52]** Zalando's review rules (2026), read through a [summary by Port](https://software-factories.port.io/companies/zalando) †. About a third of its changes pass without a person, but only changes to documentation. How this was measured is not given.
 - **[50]** LeadDev (2026). AI Code Review Report †, read through an [article in VentureBeat](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it). 377 engineers and leaders. 82% said they review most or all AI code by hand, and 45% called review capacity the biggest bottleneck. Paid for by a company that sells AI code review.
 - **[51]** Qi and others (2026). [Merged, Not Measured](https://arxiv.org/pdf/2609.37985) †. Of 30 accepted performance fixes by AI agents that were run again, 18 did what they promised and 14 changed behaviour in untested cases. Not a random sample, with data up to October 2025. Preprint.
+- **[53]** Gnambs, Stein, Appel, Griese and Zinn (2025). [An economical measure of attitudes towards artificial intelligence in work, healthcare, and education](https://mcm.uni-wuerzburg.de/fileadmin/06110300/2025/Pdfs/Gnambs_et_al_2025_ATTARI-WHE.pdf) †. *Computers in Human Behavior: Artificial Humans*. 1,083 people in Germany. The three fields went together with correlations from 0.55 to 0.79. The authors call attitudes general, yet dependent on context.
+- **[54]** Miller and others (2025). ["Maybe We Need Some More Examples"](https://arxiv.org/pdf/2507.21280) †. Interviews with 54 developers in 27 pairs from the same team, one who often used an AI tool and one who did not. Protected time to learn helped, and deadlines got in the way. Preprint.
+- **[55]** Kim, Blazquez and Oh (2024). [Determinants of Generative AI System Adoption and Usage Behavior in Korean Companies](https://pmc.ncbi.nlm.nih.gov/articles/PMC11591487/) †. *Behavioral Sciences*. 300 employees.
+- **[56]** Shata (2025). ["Opting Out of AI"](https://www.frontiersin.org/articles/10.3389/fcomm.2025.1614804/full) †. *Frontiers in Communication*. 294 teachers at two US universities. About a third did not use generative AI.
+- **[57]** Cha and Wong (2025). Understanding Socio-technical Factors Configuring AI Non-Use in UX Work Practices †, read through a [summary](https://ethicsinfrastructures.lmc.gatech.edu/2025/05/26/paper-summary-understanding-socio-technical-factors-configuring-ai-non-u). 15 designers.
+- **[58]** Nayak, Gautam and Varanasi (2026). [Concerns and Strategic Responses of Older Workers Navigating Generative AI](https://arxiv.org/html/2606.07543v1) †. 21 interviews. Preprint.
+- **[59]** Varanasi, Nov and Wiesenfeld (2026). [Investigating Writing Professionals' Relationships with Generative AI](https://arxiv.org/html/2602.08227v2) †. 403 people who write for a living. Preprint.
+- **[60]** Schmitt, Gajos and Mokryn (2024). [Generative AI in the Software Engineering Domain](https://arxiv.org/html/2410.03571v1) †. A survey of 35 engineers in one company and 11 interviews. Preprint.
+- **[61]** Feng, Afroz and Sarma (2025). [From Gains to Strains](https://arxiv.org/html/2510.07435v1) †. 442 software professionals. High demands went with more burnout, and support and a positive view of AI with less. Preprint.
 
 Research behind the [choices](Choices8.md):
 

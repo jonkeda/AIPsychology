@@ -36,9 +36,9 @@ All three apply to every state. Someone in Values Refusal can find it worthwhile
 
 **The alternative** is one attitude to AI per person. That is simpler, and it fits how people talk: "she is against AI".
 
-**Why not.** People want to hand over some tasks and keep others, and that differs within one person's job [1], [2]. A single label would be wrong for part of their work, and it would stick.
+**Why not.** What people want to hand over differs between tasks, both at work [1] and in daily life [2]. A single label would be wrong for part of their work, and it would stick.
 
-**The strongest objection.** Those studies measured preferences for tasks, not states. If people turn out to have one attitude in everything they do, this choice falls, and most of the model with it.
+**The strongest objection.** People also seem to have a general attitude to AI. In a German study of 1,083 people, attitudes to AI at work, in health care and in education went strongly together, and one general attitude explained about 67% of the differences in the answers [53]. In [1] as well, the person mattered more than the measured features of the task. So people probably have a general attitude *and* differ per activity. None of these studies measured states. If people turn out to have one attitude in everything they do, this choice falls, and most of the model with it.
 
 ## Hobbies count too
 
@@ -102,9 +102,9 @@ All three apply to every state. Someone in Values Refusal can find it worthwhile
 
 **The alternative** is to concentrate on convincing, training or coaching individuals.
 
-**Why not.** Workload, freedom and time are things an organisation can change. Someone's feelings about their craft are not. The research points the same way, but no study here compares the two directly [10], [16], [17].
+**Why not.** Workload, freedom and time are things an organisation can change. Someone's feelings about their craft are not. Some research points the same way [10], [17], and one article recommends it [16], but no study here compares the two directly.
 
-**The strongest objection.** It can become an excuse. People also have choices of their own, which is why every state page has a part called "If this is you".
+**The strongest objection.** Attitude matters too. Developers in the same team, with the same conditions, used AI very differently [54]. In a survey of 300 Korean employees, support and facilities did not predict the plan to use AI, and what others thought did [55]. Pointing at conditions can also become an excuse. People also have choices of their own, which is why every state page has a part called "If this is you".
 
 ## No test, and no scores
 

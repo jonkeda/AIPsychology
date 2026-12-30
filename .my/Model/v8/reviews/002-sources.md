@@ -25,7 +25,7 @@ The Not Using page says that 43% of Danish workers named a need for training as 
 
 **Fix:** write "Among Danish workers who thought ChatGPT could save them time but did not plan to use it, 43% ...". Change it in all three files.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 2. "Loss of status, not loss of skill" is too weak to give advice on
 
@@ -33,7 +33,7 @@ The Identity Shock page and the guide use this result from [a survey of 303 peop
 
 **Fix:** drop the sentence that compares status with skill. Keep the advice to give credit in front of others, without a label. In the evidence file, change the claim that status belongs in identity stakes to *Guess*.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 3. The model leaves out evidence that people have one general attitude to AI — testable
 
@@ -46,7 +46,7 @@ This does not sink the idea. These studies measured attitudes and preferences, n
 
 **Fix:** add both to the main doubt in the evidence file and to the objection in Choices8. Say that people probably have a general attitude *and* differ per activity.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 4. Two sources are described as studies of work, and one of them is not
 
@@ -54,7 +54,7 @@ Choices8 says that preferences differ "within one person's job [1], [2]". In [th
 
 **Fix:** write "differs between tasks, at work [1] and in daily life [2]". This helps the model, because it covers more than work.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 5. "Conditions work better than persuasion" is a guess — testable
 
@@ -64,7 +64,7 @@ There are also signs against it. In [interviews with 27 pairs of developers](htt
 
 **Fix:** change the label to *Guess* in the evidence file and in rule 1 of the guide. In the summary, write "Conditions often matter as much as arguments".
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 6. That Overload differs from Burnout rests on one summary by someone else
 
@@ -72,7 +72,7 @@ The claim is *Reported*, with [10] and [44]. The part of [44] that could be read
 
 **Fix:** split the claim. "Following much AI work is tiring" stays *Reported*. "This is something other than burnout" gets the doubt "one survey, read through a summary".
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 7. The model leaves out good news from its own source
 
@@ -80,7 +80,7 @@ The same summary of [10] says that when AI takes over repetitive work, burnout i
 
 **Fix:** add this to "What people gain", under relief, with its limits.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 8. The Values Refusal page says no source covers it, but there are studies
 
@@ -93,7 +93,7 @@ Both support the page: motives are mixed, and barriers can hide behind them.
 
 **Fix:** add both as sources, and change "The sources used here do not cover it" to what they do show.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 9. "Possibly new" needs more neighbours
 
@@ -107,7 +107,7 @@ This is good and bad news. The model is less new than it sounds, and three of it
 
 **Fix:** add them to "What is new here, and what is not", and as support for those states.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ## What held up
 
