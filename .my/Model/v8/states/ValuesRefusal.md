@@ -58,7 +58,7 @@ Motives are often mixed. Someone can be right about consent *and* afraid for the
 
 Some people decide this before they ever try AI. Others use it for a while, learn more about how it is made, and stop.
 
-Often it leads nowhere else, and that is acceptable. It can lead to Calibrated Use if the concern is resolved, for example by a tool with clear consent. It can lead to Guarded Evaluation if a threat to skill was underneath.
+Often it leads nowhere else, and that is acceptable. It can lead to Open Evaluation if the concern is resolved, for example by a tool with clear consent.
 
 ## What people gain, and give up
 

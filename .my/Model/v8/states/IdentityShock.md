@@ -51,7 +51,7 @@ A model cannot tell these apart from depression. A doctor can look into that.
 
 It often follows Guarded Evaluation, when a result can no longer be explained away. It can also strike someone who was at ease with AI, after a sudden jump in what the tools can do.
 
-Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing.
+Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes the person starts to look at AI afresh, which is Open Evaluation, and sometimes it leads to Displacement if the work really is disappearing.
 
 Some people later describe a gain as well, such as a clearer idea of what they are good at. That is not a reason to rush anyone, and not everyone finds one.
 

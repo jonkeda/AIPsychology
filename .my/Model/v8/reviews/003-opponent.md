@@ -34,7 +34,7 @@ So one person can be in several at once. Someone can be shaken by AI and use far
 
 ### 2. Calibrated Use is the winner, whatever the text says
 
-The opponent says: the model claims that it has no best step. But Calibrated Use is defined as trust that matches reality, so it is good by definition. Overuse is bad by definition. In the full diagram, every other state has an arrow to Calibrated Use. And in the first test it got 73 of the 120 answers for everyday accounts, so it also works as "nothing wrong here".
+The opponent says: the model claims that it has no best step. But Calibrated Use is defined as trust that matches reality, so it is good by definition. Overuse is bad by definition. In the full diagram, every other state had an arrow to Calibrated Use. (That has changed since this review: most routes now go through Open Evaluation.) And in the first test it got 73 of the 120 answers for everyday accounts, so it also works as "nothing wrong here".
 
 **Answer:** partly right. Values Refusal and Scope Boundary really are described as good places to stay, and Calibrated Use can mean very little use. But a reader who sees the diagram will draw the opponent's conclusion.
 

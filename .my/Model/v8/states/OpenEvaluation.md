@@ -50,9 +50,9 @@ One sentence never proves a state. These are examples of how it can sound.
 
 ## How people get here, and where it can lead
 
-People arrive after a first real encounter, most easily when the work is not central to who they are. Some return here after a break, or when a new tool makes an old conclusion doubtful.
+People arrive after a first real encounter, most easily when the work is not central to who they are. Many come back here: after a break, when a tool has changed, or when they decide to test a line they once drew. Most people pass through here on the way to Calibrated Use, and some hardly notice it.
 
-From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them.
+From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them. It can also slide into Overuse, when the testing stops and the use goes on. That can happen when use is compulsory.
 
 Others conclude that AI does not help in this work and stop. That is a good result of an honest test.
 

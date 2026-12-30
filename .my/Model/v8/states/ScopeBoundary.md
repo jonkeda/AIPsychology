@@ -60,7 +60,7 @@ One answer is not proof. People sometimes give a reason about quality because it
 
 People come from Guarded Evaluation when part of the defence turns out to be worth keeping, or from Identity Shock when they find what is still theirs.
 
-Many stay, and that is a good outcome if the line is sustainable, freely chosen and worthwhile. Some move on to Calibrated Use because they become curious. Displacement can follow if nobody pays for the protected part any more.
+Many stay, and that is a good outcome if the line is sustainable, freely chosen and worthwhile. Some become curious and test the line, which is Open Evaluation. Displacement can follow if nobody pays for the protected part any more.
 
 A new version can put the line under pressure. The person may have to decide again, and "no" is still a good answer.
 

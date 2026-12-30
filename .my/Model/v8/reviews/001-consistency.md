@@ -69,7 +69,7 @@ The summary and the overview name skill, enjoyment and principle. The state page
 
 **Fix:** add the first and the third. For the second, add "among others" instead of a long list.
 
-**Decision:** open
+**Decision:** changed by the author on 30 December 2026. Listing more routes made it look as if every state leads to every other. Direct moves are possible in many ways, and the model now names only the most common ones. Not Using no longer leads straight to Overuse. The overview, the summary and the state pages follow the same list.
 
 ### 8. The guide and the evidence file label the same rule differently
 

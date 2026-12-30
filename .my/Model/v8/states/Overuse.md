@@ -73,9 +73,9 @@ Someone who is excited may start to convince everyone else. If they cannot say w
 
 ## How people get here, and where it can lead
 
-People come from Calibrated Use when volume outruns judgement, or straight from a first encounter when use is compulsory. A new version can also start it, because old habits of checking no longer fit the new tool.
+People come from Calibrated Use when volume outruns judgement, or from Open Evaluation when the testing stops and the use goes on. When use is compulsory, that can happen within days. A new version can also start it, because old habits of checking no longer fit the new tool.
 
-It leads back to Calibrated Use when the reason falls away, or to Burnout when the cost gets too high. Running out of credits only pauses it.
+It leads back to Calibrated Use when the reason falls away and the person checks again, or to Burnout when the cost gets too high. Running out of credits only pauses it.
 
 ## What helps
 

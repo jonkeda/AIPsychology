@@ -59,7 +59,7 @@ One conversation is not enough. A well-informed sceptic can sound exactly the sa
 
 People arrive after a first real encounter with work that matters a lot to them, or from Open Evaluation when a test touches something unexpected. They can also come back here from Calibrated Use, after a tool failed badly, changed or was taken away.
 
-It can lead to Scope Boundary when they keep part of the work for themselves, to Calibrated Use when their own tests change the picture, or to Identity Shock after a result they cannot explain away. Some stop testing.
+It can lead to Scope Boundary when they keep part of the work for themselves, to Open Evaluation when good results start to count as well, or to Identity Shock after a result they cannot explain away. Some stop testing.
 
 Staying here is not a problem in itself. It becomes one when it costs a lot of energy.
 
