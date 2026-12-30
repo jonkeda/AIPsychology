@@ -2,7 +2,7 @@
 
 This model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. It names eight states a person can be in, three ways people leave, and four factors that shape the experience. It is written first for the person going through it, and second for managers who want to help.
 
-The model is a set of well-grounded guesses, not a tested theory. Read more in the [full overview](Overview8.md), [What helps](WhatHelps8.md), [Other uses](Uses8.md), [Why the model is built this way](Choices8.md) and [the evidence](Evidence8.md).
+The model is a set of well-grounded guesses, not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else. There is more in the [full overview](Overview8.md), [What helps](WhatHelps8.md), [Other uses](Uses8.md), [Why the model is built this way](Choices8.md) and [the evidence](Evidence8.md).
 
 ## Four ideas that carry the model
 
@@ -49,7 +49,7 @@ The first three factors change how strongly a state is felt. The fourth limits w
 
 ## The eight states
 
-The quotes are illustrations, not real interviews. Each name links to a page with examples and advice.
+Each name links to a page with examples and advice.
 
 ### [Not Using](states/NotUsing.md)
 
@@ -147,7 +147,7 @@ People can also stop. None of these is a failure, and none has to be final.
 
 ## How the states connect
 
-These are the moves the model expects most. Nobody has measured them, and the [full overview](Overview8.md#how-the-states-connect) shows more.
+These are the moves the model expects most. The [full overview](Overview8.md#how-the-states-connect) shows more.
 
 <img src="images/states.png" width="436" alt="Diagram of the most common moves. Not Using leads to Open Evaluation, Guarded Evaluation or Values Refusal. Open Evaluation leads to Calibrated Use or Guarded Evaluation. Guarded Evaluation leads to Scope Boundary or Identity Shock. Identity Shock leads to Scope Boundary, and Scope Boundary to Calibrated Use. Calibrated Use and Overuse lead to each other. Overuse can lead to Burnout, and Burnout back to Calibrated Use.">
 
@@ -163,8 +163,4 @@ A setback usually follows an event: a new model suddenly does much more, a famil
 
 Sometimes the honest answer is "not known yet".
 
-Do not use the model for hiring, dismissal, pay or performance reviews, to label people behind their back, to push someone out of a choice that works for them, or to diagnose a health problem. When in doubt, ask: **"If the model is wrong about this person, what happens to them?"** If it touches their job or their reputation, do not use it.
-
-## How the model could be wrong
-
-It would count against the model if readers cannot match example cases to the right state, if people turn out to have one attitude to AI in everything they do, or if barriers explain nearly everything. A [first test](tests/Results8.md) used AI readers only, so the real test with people is still to come.
+Do not use the model for decisions about someone's job, pay or reputation. The [warnings](Warning8.md#do-not-use-it-against-people) say what else it is not for.

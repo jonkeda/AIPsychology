@@ -2,7 +2,7 @@
 
 This is the full description of the model: every state, factor and limit. [Model8.md](Model8.md) is the short summary and the best place to start.
 
-The model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. It is a set of well-grounded guesses, not a tested theory. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
+The model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. Read the [warnings](Warning8.md) before you use it with someone else. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
 
 ## Four ideas that carry the model
 
@@ -39,7 +39,7 @@ It fits less well, or not at all, for these groups:
 
 The model covers both. To keep the text readable, it often says "work" for anything a person makes or does with care, paid or not. A hobby can matter as much as a job: people put years of effort into it and see themselves as a singer, a gardener or a chess player.
 
-Some things tend to be different in a hobby. Most of this has not been studied:
+Some things tend to be different in a hobby:
 
 - **Enjoyment weighs more.** At work, a faster result is often the point. In a hobby the making is often the point, so a tool that does the making can take away the best part.
 - **It is easier to say no.** Usually nobody sets targets or counts AI use. A Scope Boundary or a refusal then costs little.
@@ -49,7 +49,7 @@ Some things tend to be different in a hobby. Most of this has not been studied:
 
 One person can be in different states at work and at home, even for the same skill. A programmer may let AI write everything at work, and write every line by hand on a Sunday.
 
-In a small study that followed digital painters in China for five years, the hobbyists were less positive about AI in the end than the professionals [46]. *Reported. Only three hobbyists were compared, so this is a hint at most.*
+In a small study that followed digital painters in China for five years, the hobbyists were less positive about AI in the end than the professionals [46]. Only three hobbyists were compared, so this is a hint at most.
 
 Two parts of the model belong to paid work: Displacement, and the advice for managers.
 
@@ -153,7 +153,7 @@ So three questions come before any state: **which activity, which tool, and when
 
 ## The eight states
 
-Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead. The quotes are illustrations, not real interviews.
+Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead.
 
 ### Not Using
 
@@ -199,8 +199,6 @@ The person declines AI for reasons that do not depend on how well it works. Exam
 - **Recognise it by:** the objection also holds for work where the person has nothing to lose. If it only appears around their own craft, Guarded Evaluation or Scope Boundary may fit better. Two states can be true at once.
 - **Fine when:** it is the person's own choice and they can keep working without being punished. It can be a lasting, good outcome.
 - **Leads to:** often nowhere, and that is acceptable. It can lead to Calibrated Use if the concern is resolved, or to Guarded Evaluation if a threat to skill was underneath.
-
-These signs were drawn mostly from Western, non-religious examples. Refusal based on faith or on a community's shared history may look different.
 
 ### Identity Shock
 
@@ -345,7 +343,7 @@ flowchart TD
     SD -.-> NW((New field))
 ```
 
-Solid arrows are the moves the model expects to be common. Dotted arrows are expected to be less common. Slanted boxes are ways out. Nobody has measured how often any of these moves happens.
+Solid arrows are the moves the model expects to be common. Dotted arrows are expected to be less common. Slanted boxes are ways out.
 
 ### What sets off a setback ⚡
 
@@ -371,30 +369,4 @@ Then ask whether it is sustainable, freely chosen and worthwhile. If it is, noth
 
 **For a team:** look at conditions, not people. Ask which barriers there are, how much checking there is, whether people can say no and whether they get time to practise. [Uses8.md](Uses8.md) works this out for planning, team agreements and measuring.
 
-### What it must not be used for
-
-- Hiring, dismissal, pay or performance reviews. The state says nothing about how well someone works.
-- Labelling a person behind their back.
-- Giving a team one average state. Averages hide the people who struggle.
-- Pushing someone out of a Values Refusal or a Scope Boundary that works for them.
-- Diagnosing a health problem.
-
-No list covers every case. Before using the model on someone, ask: **"If the model is wrong about this person, what happens to them?"**
-
-| Answer | Then |
-| --- | --- |
-| A conversation is a bit awkward | Go ahead |
-| They are offered help they do not need | Fine, if they can say no |
-| A label follows them around | Do not do it |
-| Their pay, role or job is affected | Do not do it |
-
-## How the model could be wrong
-
-A model that explains everything explains nothing. These results would count against it:
-
-- Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use. A [first test](tests/Results8.md) used AI readers only.
-- People turn out to have one attitude to AI in everything they do. The central idea would then fail.
-- People turn out to be in different states for the same activity, depending only on the tool. The state would then belong to the tool and not to the activity.
-- Identity stakes, measured beforehand, do not predict who has a hard time.
-- Barriers explain nearly all of the difference between people. The states would then be unnecessary.
-- Hours of AI use predict exhaustion as well as verification burden does. That factor would then add nothing.
+The [warnings](Warning8.md#do-not-use-it-against-people) say what the model must not be used for. [Evidence8.md](Evidence8.md#how-the-model-could-be-wrong) lists the results that would count against it.

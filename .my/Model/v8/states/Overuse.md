@@ -12,7 +12,7 @@ Later the feeling can change. The day is full, yet it is hard to say what was ac
 
 ## Five reasons that keep it going
 
-Most people have more than one. The reason matters more than the amount, because each one needs something different. The list and the advice have not been tested.
+Most people have more than one. The reason matters more than the amount, because each one needs something different.
 
 **Excitement.** *"Sometimes it's brilliant, so I keep going."* It feels like energy. Nobody knows when the next great result will come, and that keeps people trying. They talk about the hits and forget the misses. It helps to keep a simple log of both for two weeks. Ask: "When did it last disappoint you, and what did you do then?"
 
@@ -25,8 +25,6 @@ Most people have more than one. The reason matters more than the amount, because
 **Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
 
 ## What you might hear
-
-One sentence never proves a state. These are examples of how it can sound.
 
 - **Excitement:** "One more prompt and then I'm going to bed."
 - **Anxiety:** "I run every message past it now, even the ones to my sister."
@@ -94,12 +92,4 @@ What helps depends on the reason, as described above. [What helps](../WhatHelps8
 - Ask: "How do we know this is right?" and "What are we not checking any more?"
 - Do not praise volume. Do not simply tell them to use less.
 
-## What is not known
-
-- In one survey of 319 knowledge workers, more trust in AI went together with less critical thinking [15]. It does not show which came first. *Reported.*
-- In four experiments, people were less motivated and more bored in later work without AI [38]. *Reported.*
-- The five reasons come from the model. No study has tested the list.
-
-**What would prove this state wrong:** if removing the reason never changes how someone uses AI, the reasons explain nothing.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md).

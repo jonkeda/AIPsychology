@@ -22,8 +22,6 @@ Sometimes the person protects the quality of the work or the safety of a client.
 
 ## What you might hear
 
-One sentence never proves a state. These are examples of how it can sound.
-
 - "Sure, it did well this time. That was an easy one."
 - "Yes, the new version fixed that. Wait until you give it a real case."
 - "Everyone is raving about it. Nobody is reading what it actually says."
@@ -77,7 +75,7 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 **If you manage someone here**
 
 - Say: "You see problems others miss. Where should we not use this?" Then use the answer.
-- Recognise their strengths, specifically. In two experiments, auditors who had just written about their weakest skills marked down AI-based advice. Those who had written about their strongest skills did not [25]. *Reported.*
+- Recognise their strengths, specifically. In two experiments, auditors who had just written about their weakest skills marked down AI-based advice. Those who had written about their strongest skills did not [25].
 - Let them start where little is at stake.
 - Do not say: "You need to get on board." The person may be your best expert.
 
@@ -85,11 +83,4 @@ Staying here is not a problem in itself. It becomes one when it costs a lot of e
 
 Careful critics often end up knowing the tool's limits better than anyone. That knowledge is worth a lot to a team, and it gives the person a role that builds on their experience.
 
-## What is not known
-
-- Experts are not always more sceptical. In one experiment, programmers followed AI advice more than advice from a human expert [26]. *Reported.*
-- No study has followed how people explain away good results over a longer time.
-
-**What would prove this state wrong:** if people described here change their view after good results as easily as others do, it should be merged with Open Evaluation.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).

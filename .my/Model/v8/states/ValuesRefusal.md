@@ -18,11 +18,7 @@ It can also be lonely or tiring. They may have to explain themselves again and a
 - **Power:** a few companies get too much influence.
 - **Meaning or faith:** some things should be done by people.
 
-These examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
-
 ## What you might hear
-
-One sentence never proves a state. These are examples of how it can sound.
 
 - "I know it's good. That's not why I don't use it."
 - "I'm not going to help make my own colleagues redundant."
@@ -84,11 +80,4 @@ A team gains too. Someone who refuses often asks the questions that others skip.
 - Do not answer a moral objection with a story about productivity.
 - If the job really cannot be done without AI, say so honestly and early. Do not present it as an attitude problem.
 
-## What is not known
-
-- How common this state is, and how long it lasts. The sources used here do not cover it.
-- In the [first test](../tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
-
-**What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
-
-What has no source or label follows from the model or from experience, and has not been tested.
+Before you use this page with someone else, read the [warnings](../Warning8.md).

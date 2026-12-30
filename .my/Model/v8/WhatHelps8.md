@@ -6,23 +6,14 @@ It is meant for someone reading about themselves as much as for a manager. "Bett
 
 Much of the advice is about work, because that is where other people set the conditions. For a hobby, read [the short part on hobbies](#when-it-is-a-hobby) as well.
 
-## How sure is this advice?
-
-Advice that rests on research carries one of two labels. [Evidence8.md](Evidence8.md) lists the sources.
-
-| Label | Meaning |
-| --- | --- |
-| **Established** | Supported by solid research, though usually in another setting |
-| **Reported** | Found in a few recent studies, or recommended by researchers |
-
-Most of the advice has no label. It follows from the model or from experience, and nobody has tested it. Treat it as something to try and watch, not as a method that is proven to work.
+Before you use this guide with someone else, read the [warnings](Warning8.md). The numbers refer to the [source list](Evidence8.md#sources).
 
 ## Five rules that apply everywhere
 
-1. **Change conditions before you try to change people.** Workload, freedom and time to practise are within a manager's reach. Someone's feelings about their craft are not. *Reported.*
-2. **Give people some control.** People accept imperfect software more readily when they can adjust what it does, even slightly. *Established, for forecasting software.*
-3. **Let people build their own evidence.** Doing something successfully yourself builds confidence better than being told. *Established, in general psychology.*
-4. **Do not lean on stages.** In health research, advice matched to a person's stage was not clearly better than other advice. Use the states to understand someone, not as a recipe. *Established, in health behaviour.*
+1. **Change conditions before you try to change people.** Workload, freedom and time to practise are within a manager's reach. Someone's feelings about their craft are not. Research supports starting with conditions, but no study here compares that with persuasion [10], [16], [17].
+2. **Give people some control.** In research on forecasting software, people accepted an imperfect tool more readily when they could adjust what it did, even slightly [18].
+3. **Let people build their own evidence.** Doing something successfully yourself builds confidence better than being told, according to general research in psychology [19].
+4. **Do not lean on stages.** In health research, advice matched to a person's stage was not clearly better than other advice [20]. Use the states to understand someone, not as a recipe.
 5. **Accept that some people will not move.** Decide this before you start. Otherwise the pressure lands on the last few.
 
 ### Who can act
@@ -40,8 +31,8 @@ Ask which tool the person tried and when. An opinion based on an old version is 
 **What may help when tools keep changing:**
 
 - Change tools less often, and say in advance when a change is coming.
-- Give paid time to test again after a major change. In an experiment, a more accurate update made people and AI perform worse together, because people had learned the old mistakes. *Reported, in a small task and not with chatbots.*
-- Do not expect people to notice changes themselves. In another experiment, people guessed about as well as chance whether a system had been updated. *Reported, for face recognition.*
+- Give paid time to test again after a major change. In an experiment with a small task, not with chatbots, a more accurate update made people and AI perform worse together, because people had learned the old mistakes [33].
+- Do not expect people to notice changes themselves. In an experiment with face recognition, people guessed about as well as chance whether the system had been updated [34].
 - Let one or two people follow the news and report what matters, so that not everyone has to.
 - Accept "I'll wait" as an answer, and agree when to look again.
 
@@ -49,7 +40,7 @@ Ask which tool the person tried and when. An opinion based on an old version is 
 
 ## When it is a hobby
 
-In a hobby there is no manager, so the advice for managers does not apply. The "You could" lines do. Nobody has tested this advice:
+In a hobby there is no manager, so the advice for managers does not apply. The "You could" lines do. What may help:
 
 - Ask first what the hobby is for. If the making is the fun, faster is not better.
 - Keep the part you enjoy, and hand over only what stands in its way.
@@ -62,12 +53,12 @@ In a hobby there is no manager, so the advice for managers does not apply. The "
 
 ## Barriers come first
 
-Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. In a Danish survey, workers named a need for training and employer restrictions most often as obstacles. Fear of being replaced was among the least mentioned. *Reported.*
+Check for barriers before you think about someone's state. A person who is blocked does not need encouragement. In a Danish survey, workers named a need for training and employer restrictions most often as obstacles. Fear of being replaced was among the least mentioned [28].
 
 **What backfires:**
 
 - Treating a blocked person as unwilling.
-- Banning AI without offering an alternative. People who pay for AI themselves also report more unapproved use. *Reported, as a link and not as a cause.*
+- Banning AI without offering an alternative. People who pay for AI themselves also report more unapproved use [31]. That is a link and not a cause.
 
 **What may help** depends on the barrier:
 
@@ -83,7 +74,7 @@ Keep a barrier that has a good reason, and say what the reason is.
 
 ### When credits run out
 
-Running out in the middle of a task is disruptive. In a survey of software engineers, about 30% had hit a limit. Some switched tools, some upgraded and some borrowed access from others. *Reported.*
+Running out in the middle of a task is disruptive. In a survey of software engineers, about 30% had hit a limit. Some switched tools, some upgraded and some borrowed access from others [30].
 
 **You could:**
 
@@ -97,7 +88,7 @@ If most of it was worth asking, the plan is too small, and that is a budget ques
 
 ### When people use AI in secret
 
-Ask what they need before asking who broke the rule. Fear of punishment pushes use further out of sight. In one study, people who felt supported in using AI hid it less. *Reported.* A real breach, such as sharing client data, still has to be dealt with.
+Ask what they need before asking who broke the rule. Fear of punishment pushes use further out of sight. In one study, people who felt supported in using AI hid it less [31]. A real breach, such as sharing client data, still has to be dealt with.
 
 ## State by state
 
@@ -113,7 +104,7 @@ Each state also has [its own page](Model8.md#the-eight-states) with examples and
 
 - Check first whether AI is useful for this work at all.
 - Offer access and an hour of paid time to try one small, real task.
-- Start with work that matters little to the person's identity. This is in line with studies showing that people hand over less of the work that is part of their identity. *Reported.*
+- Start with work that matters little to the person's identity. This is in line with a study showing that people hand over less of the work that is part of their identity [1].
 
 **You could:** pick one boring task and try it once.
 
@@ -121,12 +112,12 @@ Each state also has [its own page](Model8.md#the-eight-states) with examples and
 
 **What keeps people here:** they are still learning, which is the point.
 
-**What backfires:** rushing them, or overselling the tool. In one eight-week pilot, most of the initial enthusiasts became less positive. High expectations may be part of the reason. *Reported.*
+**What backfires:** rushing them, or overselling the tool. In one eight-week pilot, most of the initial enthusiasts became less positive [7]. High expectations may be part of the reason.
 
 **What may help:**
 
 - Be honest about what the tool does badly.
-- Give examples from the person's own job, not general training. Staff in the same pilot asked for this. *Reported.*
+- Give examples from the person's own job, not general training. Some staff in the same pilot asked for this [7].
 - Ask what the person would like to be able to do, and not only what they fear.
 
 **You could:** write down three things it did well and three it did badly.
@@ -138,15 +129,15 @@ Each state also has [its own page](Model8.md#the-eight-states) with examples and
 **What backfires:**
 
 - Calling it resistance.
-- Making people feel that their skills are out of date. Auditors who had just written about their weakest skills rated AI-based advice lower. *Reported.*
+- Making people feel that their skills are out of date. Auditors who had just written about their weakest skills rated AI-based advice lower [25].
 - Piling on arguments. Facts do reach people in general, so this rarely makes things worse. But the problem here is not a lack of facts.
 
 **What may help:**
 
-- Recognise what the person is good at, in specific terms. Auditors who first wrote about their strongest skills no longer marked the advice down. *Reported.*
+- Recognise what the person is good at, in specific terms. Auditors who first wrote about their strongest skills did not mark the advice down [25].
 - Ask the person to find the tool's limits, and use what they find. Their doubt is valuable.
 - Let them test on low-stakes work first.
-- Say clearly what will happen to their role, if you know. If you do not know, say so. *Reported: uncertainty was a common source of distress in one software company.*
+- Say clearly what will happen to their role, if you know. If you do not know, say so. Uncertainty was a common source of distress in one software company [6].
 
 **You could:** ask yourself which result would change your mind. If the answer is "none", something other than quality is at stake.
 
@@ -176,10 +167,10 @@ This guide gives no advice on moving someone out of this state. That is their de
 
 **What may help:**
 
-- Name it. Knowing that others go through this, and that it can pass, may make it less frightening. One study of university teachers describes the crisis shrinking to a concern in the background. *Reported.*
+- Name it. Knowing that others go through this, and that it can pass, may make it less frightening. One study of university teachers describes the crisis shrinking to a concern in the background [5].
 - Slow down changes in the work that matters most to the person.
 - Show, with real examples, where their judgement still makes the difference.
-- Protect recognition. In one survey, loss of status predicted threat and loss of skill did not. *Reported.*
+- Protect recognition. In one survey, loss of status predicted threat and loss of skill did not [3].
 
 **You could:** tell one person you trust, and postpone big career decisions until the first weeks have passed.
 
@@ -193,7 +184,7 @@ This guide gives no advice on moving someone out of this state. That is their de
 
 **What may help:**
 
-- Leave it alone if it is sustainable, freely chosen and worthwhile. *Follows from the definition of "better".*
+- Leave it alone if it is sustainable, freely chosen and worthwhile.
 - If the person wants to move the line, make it a small test they can reverse.
 
 **You could:** check once in a while whether your line still sits where you want it.
@@ -210,8 +201,8 @@ This guide gives no advice on moving someone out of this state. That is their de
 **What may help:**
 
 - Plan time for checking, as real work.
-- Keep some work without AI, so that skills stay alive. Early medical evidence suggests that skill can fade. *Reported.*
-- Make room for what the person gains, such as work they could not do before. In a field experiment with 776 professionals, those with AI reported more positive feelings and produced work that crossed the borders of their own field. *Reported, in one company.*
+- Keep some work without AI, so that skills stay alive. Early medical evidence suggests that skill can fade [14].
+- Make room for what the person gains, such as work they could not do before. In a field experiment with 776 professionals at one company, those with AI reported more positive feelings and produced work that crossed the borders of their own field [37].
 - Test again after a [change in the tools](#before-anything-else-is-the-conclusion-still-current).
 
 **You could:** do one task a week without AI and notice how it feels. Also name one thing AI lets you do that you would not want to lose.
@@ -236,7 +227,7 @@ This guide gives no advice on moving someone out of this state. That is their de
 
 ## When checking becomes too much
 
-This can happen in any state where people use AI, and it is mainly an organisational problem. One large survey linked close oversight of AI to more mental fatigue, and support from managers to less. *Reported.*
+This can happen in any state where people use AI, and it is mainly an organisational problem. One large survey linked close oversight of AI to more mental fatigue, and support from managers to less [10].
 
 **What backfires:** time-management tips, or adding more AI output before there is capacity to check it.
 
@@ -245,11 +236,11 @@ This can happen in any state where people use AI, and it is mainly an organisati
 - Measure how much time goes to checking compared with making.
 - Agree a limit, and lower the volume when it is reached.
 - Automate the checks that can be automated, such as tests. Do not let the AI that made the work be the only one to check it, or change the checks.
-- Let the risk decide how much a person reads. Agree which work is read in full, which gets a sample and which can pass on automatic checks. Some software companies already work this way. *Reported.*
+- Let the risk decide how much a person reads. Agree which work is read in full, which gets a sample and which can pass on automatic checks. Some software companies already work this way, by their own account [49], [52].
 - Build the checks first, and read less afterwards. Without good checks, reading is still needed.
 - Make sure that someone can answer four questions about the work: what should it do, how was it checked, what happens if it is wrong, and how can it be undone?
 - Share the reviewing, so that it does not all land on the most careful people.
-- Make clear who is responsible for what. In one software company, people checked every line because they felt answerable for it. *Reported.*
+- Make clear who is responsible for what. In interviews at one software company, someone said they checked every line because they were accountable for it [6].
 
 ## Overload
 
@@ -259,15 +250,15 @@ This can happen in any state where people use AI, and it is mainly an organisati
 
 **What may help:**
 
-- Run fewer things at once. In one survey, people with three AI tools rated their productivity highest, and with four or more it was lower. *Reported, as a link and not as a cause.*
+- Run fewer things at once. In one survey, people with three AI tools rated their productivity highest, and with four or more it was lower [10]. That is a link and not a cause.
 - Finish or stop one session before starting the next, and write one line about where each one stands.
-- Set the limit in the morning, and not when tired. People under strain tend to rest less, although they need it more. *Reported, in research on work in general.*
+- Set the limit in the morning, and not when tired. Research on work in general shows that people under strain tend to rest less, although they need it more [45].
 - Take breaks in which nothing is running that needs an answer.
-- Get away from work completely in the evening. Letting go of work goes together with less exhaustion. *Reported.*
+- Get away from work completely in the evening. Letting go of work goes together with less exhaustion [45].
 
 **You could:** count how many sessions are open right now, and close the ones you cannot describe in one sentence.
 
-**Managers:** ask how much people are following at once, not only how much they deliver. In the same survey, support from managers went together with less mental fatigue. *Reported.*
+**Managers:** ask how much people are following at once, not only how much they deliver. In the same survey, support from managers went together with less mental fatigue [10].
 
 If rest does not help, or it lasts for weeks, treat it as a possible Burnout and involve a doctor.
 
@@ -279,7 +270,7 @@ If rest does not help, or it lasts for weeks, treat it as a possible Burnout and
 
 **What may help:**
 
-- Lower the demands and raise the support. Research links high demands to exhaustion, and a lack of support and resources to growing distance from the job. *Established.*
+- Lower the demands and raise the support. Research links high demands to exhaustion, and a lack of support and resources to growing distance from the job [13].
 - Take real rest, and let the first step be less work instead of different work.
 - Change what caused it before the person returns.
 - Involve a doctor or occupational health service. This guide is not treatment.

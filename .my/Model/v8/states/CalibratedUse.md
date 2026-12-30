@@ -14,7 +14,7 @@ It still takes work. The person stays responsible for where they end up. They ke
 
 ## Three kinds
 
-Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask. The division has not been tested, and nobody has to be sorted into it.
+Someone can be more than one of these at once. From outside they look the same, so the only way to know is to ask.
 
 **Settled.** *"I know what it's for."* AI has become an ordinary tool. The person knows where it helps and where it fails, and thinks about it no more than about a spreadsheet. The risk is that the knowledge gets old without anyone noticing.
 
@@ -26,11 +26,9 @@ Someone can be more than one of these at once. From outside they look the same, 
 
 This is the state where the gains last best. People mention **relief** from dull work, **reach** to make new things, and **company** in thinking something through.
 
-In a field experiment with 776 professionals, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37]. *Reported, in one company.*
+In a field experiment with 776 professionals at one company, those who worked with AI reported more positive feelings and produced ideas beyond their own field [37].
 
 ## What you might hear
-
-One sentence never proves a state. These are examples of how it can sound.
 
 - "I just use it. It's not a big thing any more."
 - "An email I skim. A contract I read word for word."
@@ -85,7 +83,7 @@ It helps to run fewer sessions at once, to finish one before starting another, a
 
 ## When the tool changes
 
-Knowing where a tool fails is a skill, and it belongs to that tool. After an update the person has to learn part of it again. In one experiment, a more accurate version made people and AI do worse together, because people relied on what they knew of the old one [33]. *Reported, in a small task.*
+Knowing where a tool fails is a skill, and it belongs to that tool. After an update the person has to learn part of it again. In one experiment with a small task, a more accurate version made people and AI do worse together, because people relied on what they knew of the old one [33].
 
 ## What helps
 
@@ -104,13 +102,4 @@ Knowing where a tool fails is a skill, and it belongs to that tool. After an upd
 - Ask what the person can do now that they could not do before.
 - Do not raise the volume because it is going well.
 
-## What is not known
-
-- Trust that matches ability is well studied for machines such as aircraft systems [9]. *Established there, not for today's AI tools.*
-- Skill can fade when AI does the work. The early evidence is mostly medical [14]. *Reported.*
-- Some software companies let low-risk changes through on automatic checks [49], [52]. *Reported, by the companies themselves.* Whether people keep good judgement when they read less is not known.
-- Nobody knows how long people stay in this state.
-
-**What would prove this state wrong:** if people described here make as many mistakes with AI as people in Overuse, their trust is not calibrated at all.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).
