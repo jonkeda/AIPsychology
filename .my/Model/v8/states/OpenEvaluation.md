@@ -18,8 +18,6 @@ Doubt fits here perfectly well. Someone can be sceptical and open at the same ti
 
 ## What you might hear
 
-One sentence never proves a state. These are examples of how it can sound.
-
 - "Okay, that was better than I expected."
 - "I take that back. It's actually good at this."
 - "It made a mess of the schedule, but the letter was fine."
@@ -75,15 +73,7 @@ This is where people discover what AI could mean for them, and that is often som
 
 - Leave them alone, and give them time.
 - Ask: "What did you find out?", and be just as pleased with a "no".
-- Do not oversell. In an eight-week pilot, 13 of the 19 people who started as enthusiasts became less positive [7]. *Reported. High expectations may be part of the reason.*
+- Do not oversell. In an eight-week pilot, 13 of the 19 people who started as enthusiasts became less positive [7]. High expectations may be part of the reason.
 - Do not switch tools halfway through if you can avoid it.
 
-## What is not known
-
-- In the same pilot, 14 of 35 sceptics became more positive [7]. Opinions do move in both directions. *Reported, in one small study.*
-- Open and Guarded Evaluation are easy to tell apart in written cases that cover several weeks. In one conversation it is much harder.
-- Nobody knows how long a fair test takes.
-
-**What would prove this state wrong:** if nobody's opinion really follows the results, there is no open testing, only guarded and enthusiastic kinds.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).

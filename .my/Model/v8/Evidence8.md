@@ -75,6 +75,67 @@ The table gives the status of each main claim in the model.
 
 It is often said that arguing makes a guarded person dig in. Large experiments on political topics rarely find that effect, so the model does not claim it.
 
+## How the model could be wrong
+
+A model that explains everything explains nothing. These results would count against the model as a whole:
+
+- Independent readers cannot match short example cases to the right state. States they keep confusing should be merged. Open and Guarded Evaluation are the most likely pair, followed by Scope Boundary and Calibrated Use. A [first test](tests/Results8.md) used AI readers only.
+- People turn out to have one attitude to AI in everything they do. The central idea would then fail.
+- People turn out to be in different states for the same activity, depending only on the tool. The state would then belong to the tool and not to the activity.
+- Identity stakes, measured beforehand, do not predict who has a hard time.
+- Barriers explain nearly all of the difference between people. The states would then be unnecessary.
+- Hours of AI use predict exhaustion as well as verification burden does. That factor would then add nothing.
+
+## State by state: what is not known
+
+### [Not Using](states/NotUsing.md)
+
+- How many people who are free to use AI simply have no need for it is not covered by the sources used here.
+- **What would prove this state wrong:** if people who have never tried AI already react just like those who tested it, a first encounter changes nothing and this is not a separate state.
+
+### [Open Evaluation](states/OpenEvaluation.md)
+
+- Open and Guarded Evaluation are easy to tell apart in written cases that cover several weeks. In one conversation it is much harder.
+- Nobody knows how long a fair test takes.
+- **What would prove this state wrong:** if nobody's opinion really follows the results, there is no open testing, only guarded and enthusiastic kinds.
+
+### [Guarded Evaluation](states/GuardedEvaluation.md)
+
+- Experts are not always more sceptical. In one experiment, programmers followed AI advice more than advice from a human expert [26].
+- No study has followed how people explain away good results over a longer time.
+- **What would prove this state wrong:** if people described here change their view after good results as easily as others do, it should be merged with Open Evaluation.
+
+### [Values Refusal](states/ValuesRefusal.md)
+
+- How common this state is, and how long it lasts. The sources used here do not cover it.
+- The examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
+- In the [first test](tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
+- **What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
+
+### [Identity Shock](states/IdentityShock.md)
+
+- Nobody has measured how common it is or how long it lasts. The study of university teachers [5] did not follow individuals.
+- In the [first test](tests/Results8.md), no reader chose this state for any of the 24 everyday accounts. It may be rarer than its place in the model suggests.
+- **What would prove this state wrong:** if people with a lot at stake are shaken no more often than people with little at stake, identity is not the cause.
+
+### [Scope Boundary](states/ScopeBoundary.md)
+
+- Nobody has followed people over time to see how often such lines move. The study of 448 developers [1] measured preferences, not lasting lines.
+- Scope Boundary and Calibrated Use can look the same in a single conversation.
+- **What would prove this state wrong:** if people move these lines just as easily as any other work habit once a better tool appears, there is no separate state here.
+
+### [Calibrated Use](states/CalibratedUse.md)
+
+- Whether people keep good judgement when they read less is not known.
+- Nobody knows how long people stay in this state.
+- **What would prove this state wrong:** if people described here make as many mistakes with AI as people in Overuse, their trust is not calibrated at all.
+
+### [Overuse](states/Overuse.md)
+
+- More trust in AI went together with less critical thinking [15]. The survey does not show which came first.
+- The five reasons come from the model. No study has tested the list.
+- **What would prove this state wrong:** if removing the reason never changes how someone uses AI, the reasons explain nothing.
+
 ## What is new here, and what is not
 
 **Not new:**

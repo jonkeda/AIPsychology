@@ -2,8 +2,6 @@
 
 [Model8.md](Model8.md) helps people understand where they are, and [What helps](WhatHelps8.md) covers what may help in each state. This page covers what else the model is good for. None of these uses requires placing anyone in a state. They are written for work, but a club or a group of hobbyists can use the team agreements too.
 
-All of them are guesses. They follow from the model, and nobody has tested them.
-
 ## Plan a rollout
 
 The model shows what tends to go wrong when an organisation introduces AI, before it happens.
@@ -49,10 +47,4 @@ Measure before the rollout starts as well. Without a starting point, nobody can 
 
 For people who build tools, the factors point to a few features: show how many credits remain, announce changes in behaviour, let people adjust the result, and make clear what AI made and what the person made.
 
-## What this page does not support
-
-- Scoring people or teams on how well they have adapted.
-- Predicting who will struggle.
-- Selling the model as a test of "AI readiness".
-
-The model has no measurements behind it that could carry such a use. The full list of uses to avoid is in [the full overview](Overview8.md#what-it-must-not-be-used-for).
+Before you use the model for a team, read the [warnings](Warning8.md).
