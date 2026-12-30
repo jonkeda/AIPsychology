@@ -6,6 +6,8 @@ Two questions run through all of it: "Can I trust AI?" and "What does AI mean fo
 
 The model is a set of well-grounded guesses and not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else.
 
+There is more in the [full overview](Overview8.md), [What helps](WhatHelps8.md), [Other uses](Uses8.md), [Why the model is built this way](Choices8.md) and [the evidence](Evidence8.md). The overview also says [who the model fits](Overview8.md#who-the-model-is-for).
+
 ## Four factors
 
 Two people can use the same AI tool for the same job and have very different experiences. Four factors explain much of that difference.
@@ -50,65 +52,83 @@ Each state has its own page with examples and advice. The name above each descri
 
 > *"I haven't really tried it."*
 
-A person in Not Using has not used AI for this activity in any serious way. Some have not taken it up because they have other priorities or see no need. Others would like to, but a barrier is in the way. Neither group is resisting anything, and most feel no need to defend themselves.
+A person in Not Using has not used AI for this activity in any serious way. Either they have not taken it up, or a barrier is in the way. This is not resistance, because nothing is being resisted.
 
-This is a fine place to be for someone who could use AI and has better things to do. It usually ends when AI does something in their own field that they have to take seriously. From there people start to test it, openly or guardedly, or they refuse it on principle.
+- **Recognise it by:** no real use, and no need to defend that. Ask about barriers before drawing conclusions.
+- **Fine when:** they could use AI and have other priorities.
+- **Leads to:** a first real encounter, and from there to one of the next three states. When little is at stake, that state may last only an afternoon.
 
 ### [Open Evaluation](states/OpenEvaluation.md)
 
 > *"Let me see what it can do."*
 
-A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it. You can recognise them because they can name a time when AI surprised them and changed their mind.
+A person in Open Evaluation is testing AI and will accept either answer. Good results raise their opinion and bad results lower it.
 
-It is a healthy way to start, and almost always a good place to be. When their view settles, people move on to Calibrated Use. When a test touches something that matters to them, they may become guarded. Some find that AI does not help them and stop, which is just as good a result.
+- **Recognise it by:** they can name a time AI surprised them and changed their mind.
+- **Fine when:** almost always. It is a healthy way to start.
+- **Leads to:** Calibrated Use when a view settles or Guarded Evaluation when a test touches something that matters. Some people find that AI does not help them, and stop. That is just as good a result.
 
 ### [Guarded Evaluation](states/GuardedEvaluation.md)
 
 > *"It looks impressive until you check the details."*
 
-A person in Guarded Evaluation is testing AI while protecting something, such as their skill or their standing. Failures count as proof, and successes are explained away as luck or an easy example. This is ordinary human thinking under threat, and the criticism is often correct. In a single conversation it looks the same as well-founded doubt. Only the pattern over several conversations shows the difference.
+A person in Guarded Evaluation is testing AI while protecting something, such as their skill or their standing. Failures count as proof and successes are explained away. This is ordinary human thinking under threat, and the criticism is often correct.
 
-The caution can be useful, because it protects the quality of the work. It becomes a problem when it puts the person under strain. Many people end up drawing a line around the part they want to keep, which is a Scope Boundary. Others open up when good results start to count as well. And for some, the evidence becomes too strong to explain away, and that can lead to Identity Shock.
+- **Recognise it by:** the pattern over several conversations. In one conversation it looks the same as well-founded doubt.
+- **Fine when:** the caution protects quality and the person is not under strain.
+- **Leads to:** Scope Boundary, Open Evaluation when good results start to count as well, or Identity Shock when the evidence can no longer be explained away.
 
 ### [Values Refusal](states/ValuesRefusal.md)
 
 > *"I know what it can do. That isn't the point."*
 
-A person in Values Refusal declines AI on principle. They may object to the use of other people's work without consent, to the loss of jobs or to the cost to the environment. A better tool changes nothing, because their objection was never about quality. You can recognise it because the objection also holds for work where they have nothing to lose themselves.
+A person in Values Refusal declines AI on principle, for example because of consent, jobs or the environment. A better tool changes nothing.
 
-People often stay here, and that is acceptable. It is a good place when it is their own choice and they are not punished for it.
+- **Recognise it by:** the objection also holds for work where they have nothing to lose. Motives can be mixed, and that does not make the objection false.
+- **Fine when:** it is their own choice and they are not punished for it.
+- **Leads to:** often nowhere, and that is acceptable.
 
 ### [Identity Shock](states/IdentityShock.md)
 
 > *"I spent fifteen years learning to do that."*
 
-A person in Identity Shock has seen AI do the thing they built their working life or their free time around. AI does not have to be better than they are. It only has to come close enough that the years of practice seem to mean less. People rarely put this into words while it is happening. It shows as withdrawal, irritation, tiredness or testing the tool again and again.
+A person in Identity Shock has seen AI do the thing they built their working life or their free time around. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
 
-It is painful, but it is not a weakness, and it can pass. The most common way out is to decide which part of the work stays their own, which is a Scope Boundary. If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough, and it is time to talk to a doctor or psychologist.
+- **Recognise it by:** withdrawal, irritation, tiredness or compulsive testing. People rarely put it into words while it is happening.
+- **Fine when:** it passes. It is painful and not a weakness.
+- **Leads to:** Scope Boundary most often.
+
+If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough. Talk to a doctor or psychologist.
 
 ### [Scope Boundary](states/ScopeBoundary.md)
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-A person with a Scope Boundary has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, enjoyment, principle or standing. If you ask what they would do when a better version comes out for the part they keep, they usually answer at once that it makes no difference.
+A person with a Scope Boundary has drawn a line: AI here, not there. The line sits around what makes the work theirs, and it can rest on skill, enjoyment, principle or standing.
 
-This can last a lifetime. It is a good place as long as the line works and the person can live with it, so there is often no reason to move on.
+- **Recognise it by:** asking what they would do if a better version came out for the part they keep. They usually answer at once.
+- **Fine when:** the line works and they can live with it. It can last a lifetime.
+- **Leads to:** often nowhere, because the line works.
 
 ### [Calibrated Use](states/CalibratedUse.md)
 
 > *"It's good for this and useless for that, and I know which is which."*
 
-A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and skip it where it does not, which can mean a lot of use or very little. It feels comfortable, a bit like driving a car: they are at ease and still watch the road. You can recognise them by their reasons, because they can name specific ways the tool fails and what they do about it. AI can also [earn trust](states/CalibratedUse.md#how-trust-grows) step by step, until hardly any checking is needed.
+A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and skip it where it does not, which can mean a lot of use or very little. It feels comfortable, a bit like driving a car: they are at ease and still watch the road.
 
-This is a good place when the use is freely chosen. Someone who only does what is required is going along, and another state lies underneath. Calibrated Use can also change. A new or updated tool sends people back to testing. When the amount of work outruns their judgement, they can slide into Overuse. Too much checking for too long can lead to Burnout.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest. AI can also [earn trust](states/CalibratedUse.md#how-trust-grows) step by step, until hardly any checking is needed.
+- **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
+- **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when too much checking or Overload goes on too long.
 
 ### [Overuse](states/Overuse.md)
 
 > *"I just run everything through it now."*
 
-A person in Overuse uses AI more than their own judgement supports. Heavy use alone is not the problem. The sign is that they think less and less, and can no longer say why the work can be trusted. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation. The reason often shows when you ask how a week without AI would feel.
+A person in Overuse uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines and the person can no longer say why the work can be trusted. Leaving something unread is not a sign by itself. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
 
-A short phase of this is normal when someone is trying things out. When the reason falls away and the person starts to check again, they return to Calibrated Use. If the cost keeps growing, it can end in Burnout.
+- **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
+- **Fine when:** it is a short phase of trying things out.
+- **Leads to:** Calibrated Use when the reason falls away and the person checks again, or Burnout when the cost becomes too high.
 
 ## Overload: a warning sign
 
@@ -151,7 +171,3 @@ AI can add to that. It can bring relief from dull work, make things possible tha
 Opinions about AI go out of date, because the tools change quickly. "I tried it and it was useless" may have been right two years ago. So always ask which tool someone means and when they last tried it.
 
 Do not use the model for [decisions about someone's job, pay or reputation](Warning8.md#do-not-use-it-against-people).
-
-## Read more
-
-The [full overview](Overview8.md) describes every part in more detail, including [who the model fits and who it does not](Overview8.md#who-the-model-is-for). There is also a page on [why the model is built this way](Choices8.md) and one with [the evidence](Evidence8.md).
