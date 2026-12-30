@@ -8,11 +8,11 @@ The model is a set of well-grounded guesses, not a tested theory. Read the [warn
 
 Most of the model comes down to two questions.
 
-**Can I trust it?** This one is about AI, and the answer changes with experience. Open Evaluation is finding out how much trust fits. Calibrated Use is trust with a good reason, and Overuse is trust without one.
+**Can I trust AI?** The answer changes with experience. People find out how much trust fits, by trying. Trust can have a good reason, or it can grow without one.
 
-**What does it mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. In Identity Shock, someone may trust AI completely, and that is what hurts. In Values Refusal, someone can believe that AI works perfectly and still say no. A Scope Boundary is often about what a person wants to keep for themselves.
+**What does AI mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. Someone may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no. And many people simply want to keep a part of the work for themselves.
 
-In Guarded Evaluation the two get mixed up: the talk is about trust, and underneath it is often about the person. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second. Not Using can come before both, because some people have no access or no interest.
+The two questions are easily mixed up. Someone talks about trust, while underneath it is about who they are. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second.
 
 ## Four ideas that carry the model
 
