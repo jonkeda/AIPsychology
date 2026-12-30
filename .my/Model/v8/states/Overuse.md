@@ -73,7 +73,7 @@ Someone who is excited may start to convince everyone else. If they cannot say w
 
 People come from Calibrated Use when volume outruns judgement, or from Open Evaluation when the testing stops and the use goes on. When use is compulsory, that can happen within days. A new version can also start it, because old habits of checking no longer fit the new tool.
 
-It leads back to Calibrated Use when the reason falls away and the person checks again, or to Burnout when the cost gets too high. Less often, a serious mistake or a new tool brings on Guarded Evaluation or Identity Shock. Running out of credits only pauses it.
+It leads back to Calibrated Use when the reason falls away and the person checks again, or to Burnout when the cost gets too high. Running out of credits only pauses it.
 
 ## What helps
 
