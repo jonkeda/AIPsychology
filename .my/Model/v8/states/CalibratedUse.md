@@ -69,7 +69,7 @@ Calibrated Use is easily chosen too quickly. Someone who uses AI without visible
 
 Most people arrive from Open Evaluation when a view settles, or from Overuse when the reason for it falls away and they check again. Many arrive without any drama, above all when the work is not central to who they are.
 
-It can tip into Overuse when volume outruns judgement, or into Burnout when Overload goes on too long. When a tool changes, people often go back to Open Evaluation for a while. A sudden jump in what AI can do can bring on Identity Shock.
+It can tip into Overuse when volume outruns judgement, or into Burnout when too much checking or Overload goes on too long. When a tool changes, people often go back to Open Evaluation for a while. A sudden jump in what AI can do can bring on Identity Shock.
 
 ## Promoting AI to others
 

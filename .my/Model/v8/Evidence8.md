@@ -69,7 +69,7 @@ The table gives the status of each main claim in the model.
 | Changing tools less often and warning people helps | **Guess** | Follows from [33] and [34] | Not tested |
 | The uses in [Uses8.md](Uses8.md) work | **Guess** | Model | Nobody has tried them |
 | Clear credit limits and agreements help | **Guess** | Model | No study found |
-| Advice matched to a stage works better | **Not supported** | [20] | Health behaviour, not work |
+| Advice matched to a stage is not clearly better than other advice | **Established** | [20] | Health behaviour, not work. The trials differed in quality |
 | Arguing makes people more stubborn | **Not supported** | [21] | Political facts, not professional identity |
 | Too high expectations lead to disappointment | **Reported** | [7] | Part of the drop may be chance: people who start very high tend to score lower the second time |
 

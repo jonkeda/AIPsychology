@@ -204,7 +204,7 @@ The person declines AI for reasons that do not depend on how well it works. Exam
 
 > *"I spent fifteen years learning to do that."*
 
-AI does the thing the person's working life was built around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
+AI does the thing the person built their working life or their free time around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
 
 - **Recognise it by:** withdrawal, irritation, tiredness or compulsive testing. People rarely say "my identity is shaken" while it is happening.
 - **Fine when:** it passes. It is painful, common and not a weakness.
@@ -216,7 +216,7 @@ If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough.
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-The person has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, on enjoyment or on principle.
+The person has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, enjoyment, principle or standing.
 
 - **Recognise it by:** asking what they would do if a better model came out for the part they keep. Someone with a Scope Boundary usually answers at once. Someone in Calibrated Use says they would test it.
 - **Fine when:** the line works and the person can live with it. It can last a whole career.
@@ -232,9 +232,9 @@ Calibrated Use can mean using AI a lot or very little. Someone who tested it fai
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. They know what they read themselves and which checks they rely on for the rest. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
-- **Leads to:** Overuse when volume outruns judgement. Burnout when the checking becomes too much. Back to Open Evaluation when the tool changes.
+- **Leads to:** Overuse when volume outruns judgement. Burnout when too much checking or Overload goes on too long. Back to Open Evaluation when the tool changes.
 
-**Going along** looks like Calibrated Use but is not a state. The person does what is required, and their own view has not changed. To find the state underneath, ask: "What would you do if nobody checked?" The answer may point to Guarded Evaluation, Values Refusal or something else.
+**Going along** looks like Calibrated Use but is not a state. The person does what is required, and their own view has not changed. To find the state underneath, ask: "What would you do if nobody checked?" The answer may point to Guarded Evaluation, Values Refusal or something else. Someone who goes along still knows whether the work is right. When they stop checking as well, it becomes Overuse.
 
 ### Overuse
 
@@ -302,7 +302,7 @@ The person concludes, with evidence, that their work no longer has a viable plac
 
 > *"I stopped bothering with it."*
 
-The person used AI and stopped. That can be a sound conclusion: they tried it and it did not help. Two questions show what kind of stop it was. Each is answered as low, medium or high:
+The person used AI and stopped, for any reason except principle. Someone who stopped on principle belongs under Values Refusal. Stopping can be a sound conclusion: they tried it and it did not help. Two questions show what kind of stop it was. Each is answered as low, medium or high:
 
 - **Practical:** how badly did the tool let them down?
 - **Emotional:** how much did pressure, threat or exhaustion play a part?

@@ -42,7 +42,7 @@ From people who aren't able to:
 
 **Listen for:** no story about a result, good or bad.
 
-**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement, and the conclusion may be out of date.
+**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement. Someone who tried AI and drew a conclusion has left Not Using, however short the try was. The conclusion may be out of date.
 
 ## Example cases
 

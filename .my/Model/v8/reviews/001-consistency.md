@@ -19,7 +19,7 @@ The Overuse page gives this example of Obligation: "I let it write a summary nob
 
 **Fix:** let the checking decide. Someone who only uses AI because they must, and still knows whether the work is right, is going along. It becomes Overuse when they also stop checking. Replace the example sentence on the Overuse page with one in which the checking has gone.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 2. Someone who used AI and stopped on principle fits two places
 
@@ -27,7 +27,7 @@ The overview says that someone who stopped altogether belongs under Disengagemen
 
 **Fix:** add one sentence to both. If the reason is a principle, it is Values Refusal, whether or not the person used AI before. Disengagement is for the other reasons.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 3. "I tried it once" has no clear home
 
@@ -35,7 +35,7 @@ Not Using means no *serious* use, so one quick try would fit there. The Not Usin
 
 **Fix:** say on the Not Using page that someone who tried AI and drew a conclusion has left Not Using, however short the try was.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 4. The overview forgets hobbies in Identity Shock
 
@@ -43,7 +43,7 @@ The overview says AI does "the thing the person's working life was built around"
 
 **Fix:** use the wording of the summary in the overview.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 5. Calibrated Use leads to Burnout for two different reasons
 
@@ -51,7 +51,7 @@ In the overview it happens "when the checking becomes too much". In the summary 
 
 **Fix:** use one sentence everywhere: "Burnout when too much checking or Overload goes on too long."
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 6. A Scope Boundary rests on three things or on four
 
@@ -59,7 +59,7 @@ The summary and the overview name skill, enjoyment and principle. The state page
 
 **Fix:** add standing to the summary and the overview.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 7. The state pages leave out some routes that the overview has
 
@@ -77,7 +77,7 @@ The guide calls "Do not lean on stages" *Established*. The evidence file lists t
 
 **Fix:** word the claim in the evidence file the same way as the rule in the guide.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ## Recommendations
 

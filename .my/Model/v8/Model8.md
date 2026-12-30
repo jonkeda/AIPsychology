@@ -107,7 +107,7 @@ If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough.
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-The person has drawn a line: AI here, not there. The line sits around what makes the work theirs, and it can rest on skill, enjoyment or principle.
+The person has drawn a line: AI here, not there. The line sits around what makes the work theirs, and it can rest on skill, enjoyment, principle or standing.
 
 - **Recognise it by:** asking what they would do if a better version came out for the part they keep. They usually answer at once.
 - **Fine when:** the line works and they can live with it. It can last a lifetime.
@@ -121,7 +121,7 @@ The person's trust in AI roughly matches what it can do. They use it where it he
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
-- **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when Overload goes on too long.
+- **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when too much checking or Overload goes on too long.
 
 ### [Overuse](states/Overuse.md)
 
@@ -143,7 +143,7 @@ People can also stop. None of these is a failure, and none has to be final.
 
 - **Burnout.** *"I don't want to look at any of it any more."* Exhaustion, distance from the job and reduced effectiveness after lasting work stress. A hobby can run dry too, although the word is meant for work. Involve a doctor, not only a manager.
 - **Displacement.** *"There isn't a version of this job left for me."* This one is about paid work. The person concludes, with evidence, that their work no longer has a viable place. The way forward is usually a new field.
-- **Disengagement.** *"I stopped bothering with it."* The person used AI and stopped. The tool let them down, the pressure was too much, or it simply did not help.
+- **Disengagement.** *"I stopped bothering with it."* The person used AI and stopped. The tool let them down, the pressure was too much, or it simply did not help. Someone who stopped on principle belongs under Values Refusal.
 
 ## How the states connect
 
