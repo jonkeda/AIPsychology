@@ -2,7 +2,7 @@
 
 This is the full description of the model: every state, factor and limit. The model describes how people respond when AI enters their work or their hobbies. [The summary](Model8.md) is shorter and the best place to start.
 
-Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" People often talk about the first while they are stuck on the second, and [a later section](#two-questions-under-the-model) explains why that matters.
+Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" They are easily mixed up, as the part on [trust](#trust) explains.
 
 The model is a set of well-grounded guesses and not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else.
 
@@ -52,7 +52,7 @@ Approving unchecked work has a cost of its own. A person who knows that neither 
 
 ### Barriers
 
-Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. Five kinds are common:
+Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. These are common ones:
 
 - **Access.** There is no tool, no licence or no suitable device, or the tool is not available in the person's language.
 - **Money and credits.** There is no budget, the plan is too expensive, or the credits run out halfway through the work.
@@ -67,6 +67,23 @@ A barrier stops the use and not the reason behind it. To find the state, it help
 Some people go around a barrier and use AI in secret. That is not a separate state, because a person can hide Calibrated Use as well as Overuse. Hiding does add strain, and it means nobody can help or check the work.
 
 Not every barrier is bad. A sound privacy rule protects people, and a limit on credits can make someone think about what is worth asking. What matters is whether the barrier has a good reason, and whether the person knows that reason.
+
+## Trust
+
+Trust in AI changes with experience. Someone usually starts small and looks at everything AI makes. When that goes well, they set limits and let go step by step. After a bad mistake they take a step back. In the end they may hardly check at all, as most of us do with a plane or a bank.
+
+That is fine when the trust has a good reason. Four things can give one:
+
+- **A good record.** AI has done well in this kind of work before.
+- **Safeguards.** A mistake stays small and can be undone.
+- **Someone who answers for it.** A person is responsible for the result.
+- **A way to notice.** It shows when something goes wrong.
+
+Trust can also grow without a reason. The more is at stake, the stronger the reason must be.
+
+Trust answers the question "Can I trust AI?" It does not answer "What does AI mean for me?" That second question is about who someone is and what they value. Better AI does not answer it, and can even make it harder. A person may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no. And many people simply want to keep a part of the work for themselves.
+
+People often talk about trust while the second question is the one that bothers them. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second.
 
 ## The eight states
 
@@ -144,7 +161,7 @@ A person with a Scope Boundary has drawn a line: AI here, not there. The line si
 
 A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps, skip it where it does not, and adjust when the tools change. It feels comfortable, a bit like driving a car: they are at ease and still watch the road. Trust is earned per tool, so a new tool has to be tested again.
 
-Trust can grow. Someone starts small, looks at everything, sets limits and lets go step by step. In the end they may hardly check at all, as with a plane or a bank. That still fits here if the trust has a reason: a good record in this kind of work, safeguards that keep a mistake small, someone who answers for it, and a way to notice when it goes wrong. The more is at stake, the stronger the reason must be.
+Trust can grow until someone hardly checks at all. That still fits here if the trust [has a good reason](#trust).
 
 Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are, because it lets them do things they could not do before.
 
@@ -284,16 +301,6 @@ AI tools change faster than people form opinions about them. That affects every 
 - **Waiting can make sense.** Some people hold off because next year's tools will be different. That is a choice, not resistance.
 
 So before naming a state, always ask which activity it is about, which tool the person means and when they last tried it.
-
-## Two questions under the model
-
-Most of the model comes down to two questions.
-
-**Can I trust AI?** The answer changes with experience. People find out how much trust fits, by trying. Trust can have a good reason, or it can grow without one.
-
-**What does AI mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. Someone may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no. And many people simply want to keep a part of the work for themselves.
-
-The two questions are easily mixed up. Someone talks about trust, while underneath it is about who they are. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second.
 
 ## What makes a state a good place
 

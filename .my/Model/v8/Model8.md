@@ -2,7 +2,7 @@
 
 This model describes how people respond when AI enters their work or their hobbies. It names eight states a person can be in, three ways people leave, and four factors that shape the experience.
 
-Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" People often talk about the first while they are stuck on the second. Showing them that AI works then often does not help, because their doubt was about something else.
+Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" They are easily mixed up, as the part on [trust](#trust) explains.
 
 The model is a set of well-grounded guesses and not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else.
 
@@ -28,25 +28,41 @@ People hand over very different amounts of work to AI, and that amount is the de
 - **Partnership.** *"Work through this with me."* The person and AI go back and forth, and the person has a share in every step.
 - **Objective.** *"Get this done and report back."* The person sets the goal and decides whether to accept the result.
 
-The last step is the biggest one. At that level a person is responsible for something they did not see being made. The more someone hands over, the more a state affects their daily work, for better or for worse.
+The last step is the biggest one. At that level a person is responsible for something they did not see being made.
 
 ### Verification burden
 
-Work that AI produces has to be checked, and that checking takes time and energy. The verification burden is the share of the work that has turned into checking. A writer who used to write all day may now spend half the day reading what AI wrote.
+Work that AI produces has to be checked, and that checking takes time and energy. The verification burden is the share of the work that has turned into checking.
 
 Checking does not always mean reading everything, because tests, samples or a second person can carry part of it. The trouble starts when more arrives than people and controls can handle. Work then gets approved without anyone knowing how it was checked. That can go against a person's own standards, and it wears people down even in a state that otherwise suits them. At work, the cause is usually how the work is organised and not the person.
 
 ### Barriers
 
-Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. There may be no access, no money or credits, a rule against it, no time to learn, or colleagues who disapprove.
+Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. These are common ones:
 
-Barriers can keep a person out of a state altogether. Someone without access cannot test AI, however curious they are. Barriers can also interrupt someone who is already using it, for example when the credits run out halfway through the work. From the outside, a person who is blocked looks the same as a person who is not interested, so it helps to ask what they would do if the barrier were gone.
+- **Access.** There is no tool, no licence or no suitable device.
+- **Money and credits.** The plan is too expensive, or the credits run out halfway through the work.
+- **Rules.** Company policy, privacy law, a client contract or the rules of a club forbid it.
+- **Time and training.** There is no time to learn, and nobody to ask.
+- **Disapproval.** Colleagues, clients or fellow hobbyists look down on people who use AI.
+
+Barriers can keep a person out of a state altogether. They can also interrupt someone who is already using it. From the outside, a person who is blocked looks the same as a person who is not interested, so it helps to ask what they would do if the barrier were gone.
+
+## Trust
+
+Trust in AI [changes with experience](states/CalibratedUse.md#how-trust-grows). Someone usually starts small and looks at everything AI makes. When that goes well, they set limits and let go step by step. After a bad mistake they take a step back. In the end they may hardly check at all, as most of us do with a plane or a bank.
+
+That is fine when the trust has a good reason, such as a good record in this kind of work, safeguards that keep a mistake small, or a person who answers for the result. Trust can also grow without a reason. The more is at stake, the better the reason should be.
+
+Trust answers the question "Can I trust AI?" It does not answer "What does AI mean for me?" That second question is about who someone is and what they value. A person may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no.
+
+People often talk about trust while the second question is the one that bothers them. That may be why "just show them that it works" so often fails.
 
 ## The eight states
 
 A state belongs to one activity and not to a whole person. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The states are patterns and not boxes, so a person can also fit two at once. What matters then is which one weighs most right now.
 
-Each state has its own page with examples and advice. The name above each description links to it.
+Each name links to a page with examples and advice.
 
 ### [Not Using](states/NotUsing.md)
 
@@ -116,7 +132,7 @@ A person with a Scope Boundary has drawn a line: AI here, not there. The line si
 
 A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and skip it where it does not, which can mean a lot of use or very little. It feels comfortable, a bit like driving a car: they are at ease and still watch the road.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest. AI can also [earn trust](states/CalibratedUse.md#how-trust-grows) step by step, until hardly any checking is needed.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
 - **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when too much checking or Overload goes on too long.
 
