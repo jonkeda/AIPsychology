@@ -4,6 +4,16 @@ This is the full description of the model: every state, factor and limit. [Model
 
 The model describes how people respond when AI enters their work or their hobbies, both when it threatens something they are good at and when it lets them do more. Read the [warnings](Warning8.md) before you use it with someone else. [Evidence8.md](Evidence8.md) says which parts rest on research, and [Choices8.md](Choices8.md) explains why the model is built this way.
 
+## Two questions under the model
+
+Most of the model comes down to two questions.
+
+**Can I trust AI?** The answer changes with experience. People find out how much trust fits, by trying. Trust can have a good reason, or it can grow without one.
+
+**What does AI mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. Someone may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no. And many people simply want to keep a part of the work for themselves.
+
+The two questions are easily mixed up. Someone talks about trust, while underneath it is about who they are. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second.
+
 ## Four ideas that carry the model
 
 1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same activity.
