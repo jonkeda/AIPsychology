@@ -67,6 +67,7 @@ Check for barriers before you think about someone's state. A person who is block
 | Barrier | What to do | Who |
 | --- | --- | --- |
 | **Access** | Offer at least one approved tool to everyone whose work could use it | Organisation |
+| **Quality** | Try a better version on one real task. If none is good enough yet, agree when to look again | Organisation, manager, person |
 | **Money and credits** | Make the limit and the remaining amount visible. Agree in advance what happens when it runs out | Organisation, manager |
 | **Rules** | Explain the reason. Say what is allowed, not only what is forbidden. Remove rules nobody can explain | Organisation |
 | **Time and training** | Give paid time to practise on real work | Manager |

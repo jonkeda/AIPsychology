@@ -41,6 +41,7 @@ Checking does not always mean reading everything, because tests, samples or a se
 Sometimes a person would like to use AI and cannot. A [barrier](Overview8.md#barriers) is anything outside their own attitude that limits their use. These are common ones:
 
 - **Access.** There is no tool, no licence or no suitable device.
+- **Quality.** The AI someone can use is not good enough for the job.
 - **Money and credits.** The plan is too expensive, or the credits run out halfway through the work.
 - **Rules.** Company policy, privacy law, a client contract or the rules of a club forbid it.
 - **Time and training.** There is no time to learn, and nobody to ask.

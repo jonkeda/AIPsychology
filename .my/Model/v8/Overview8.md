@@ -55,6 +55,7 @@ Approving unchecked work has a cost of its own. A person who knows that neither 
 Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. These are common ones:
 
 - **Access.** There is no tool, no licence or no suitable device, or the tool is not available in the person's language.
+- **Quality.** The AI someone can use is not good enough for the job. They may only have a weaker or free version, or AI handles their field or language badly. This is about what the tool can really do, and not about an opinion that was never tested.
 - **Money and credits.** There is no budget, the plan is too expensive, or the credits run out halfway through the work.
 - **Rules.** Company policy, privacy law, client contracts, professional rules or the rules of a club or competition forbid it.
 - **Time and training.** There is no time to learn and nobody to ask.
