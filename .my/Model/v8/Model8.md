@@ -8,7 +8,7 @@ The model is a set of well-grounded guesses, not a tested theory. Read the [warn
 
 Most of the model comes down to two questions.
 
-**Can I trust AI?** The answer changes with experience. Open Evaluation is finding out how much trust fits. Calibrated Use is trust with a good reason, and Overuse is trust without one.
+**Can I trust AI?** The answer changes with experience. People find out how much trust fits, by trying. Trust can have a good reason, or it can grow without one.
 
 **What does AI mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. Someone may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no. And many people simply want to keep a part of the work for themselves.
 
