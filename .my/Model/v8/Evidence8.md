@@ -167,9 +167,11 @@ Anyone who wants to test the model should start with these instead of inventing 
 
 ## First tests to run
 
-1. **Can readers tell the states apart?** Write short example cases, remove the names and ask several people to match them. A failure means states should be merged. A success proves little, because the cases come from the model itself. *Done once with AI readers instead of people: see [the results](tests/Results8.md). The [cases](tests/Cases8.md) can be reused with people.*
-2. **Does it help?** Give the model to about five people. Ask a month later whether they used it again without being asked, and whether they decided anything differently.
-3. **Does attitude really differ per activity?** Ask 20 to 30 people about three activities each, one that is central to them and two that are not. Include at least one hobby.
+Write down beforehand what counts as a failure. Otherwise there is an explanation for every result: a barrier, an old conclusion, two states at once. The limits below are proposals. What matters is that they are fixed before the test starts.
+
+1. **Does attitude really differ per activity?** Ask 20 to 30 people about three activities each, one that is central to them and two that are not. Include at least one hobby, and add one question about AI in general. *Failure:* the general answer predicts all three activities for most people. This test comes first, because most of the model falls with it.
+2. **Can readers tell the states apart?** Write short example cases, remove the names and ask several people to match them. Let them give a second choice. *Failure:* fewer than 6 in 10 people pick the same state for a clear case, or more than 3 in 10 everyday accounts end in "not known yet" or "none fits". States that keep being mixed up should be merged. A success proves little, because the cases come from the model itself. This was done once with AI readers instead of people: see [the results](tests/Results8.md). People can try it with the [cases](tests/Cases8.md), but a fair test needs new ones.
+3. **Does it help?** Give half of the people only the five general rules and the part on barriers, and the other half the full model. Ask a month later whether they used it again without being asked, and whether they decided anything differently. *Failure:* the full model does no better than the rules. About 10 people give a first impression. A real answer needs around 100 or more.
 
 ## Sources
 

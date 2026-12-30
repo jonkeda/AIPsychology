@@ -49,7 +49,7 @@ The first three factors change how strongly a state is felt. The fourth limits w
 
 ## The eight states
 
-Each name links to a page with examples and advice.
+Each name links to a page with examples and advice. The states are patterns and not boxes, so someone can fit two at once, even for the same activity. The useful question is which one matters most right now.
 
 ### [Not Using](states/NotUsing.md)
 
@@ -150,6 +150,8 @@ People can also stop. None of these is a failure, and none has to be final.
 These are the moves the model expects most. The [full overview](Overview8.md#how-the-states-connect) shows more.
 
 <img src="images/states.png" width="544" alt="Diagram of the most common moves. Not Using leads to Open Evaluation, Guarded Evaluation or Values Refusal. Open Evaluation leads to Calibrated Use or Guarded Evaluation. Guarded Evaluation leads to Scope Boundary or Identity Shock, and Identity Shock leads to Scope Boundary. Calibrated Use leads to Open Evaluation or Overuse, and Overuse to Calibrated Use or Burnout. Burnout leads back to Open Evaluation.">
+
+**Calibrated Use is not the finish.** Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile.
 
 Other direct moves are possible, but expected to be less common. Values Refusal and Scope Boundary have no arrow to another state, because people often stay there. Most people reach Calibrated Use through Open Evaluation, because trust can only match what AI can do after a fair test. And nobody goes straight from Not Using to Overuse. They pass through another state first, even if only briefly.
 

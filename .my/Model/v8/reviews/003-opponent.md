@@ -30,7 +30,7 @@ So one person can be in several at once. Someone can be shaken by AI and use far
 
 **Fix:** say in the summary that states can overlap, and that the useful question is "which one matters most right now?" In tests, let people choose two.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 2. Calibrated Use is the winner, whatever the text says
 
@@ -40,7 +40,7 @@ The opponent says: the model claims that it has no best step. But Calibrated Use
 
 **Fix:** put one sentence under both diagrams: "Calibrated Use is not the finish. Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile." Also say in Choices8 that good judgement is built into this state. That is a value, and the page should admit it.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 3. The guide does what its own rule 4 warns against — testable
 
@@ -50,7 +50,7 @@ The opponent says: rule 4 says that advice matched to a stage was not clearly be
 
 **Fix:** state this openly in Choices8. Then build it into the review of usefulness. Here's how: give half of the people only the five rules and the part on barriers, and the other half the full model. Ask both a month later what they did with it. About 10 people give a first impression. A real answer needs around 100 or more.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 4. The model can explain away every failure — testable
 
@@ -69,7 +69,7 @@ Each of these is reasonable. Together they mean that no person can ever prove th
 
 **Fix:** choose the limits before testing with people, and write them down. For example: if fewer than 6 in 10 people pick the same state for a clear case, the description fails. If more than 3 in 10 everyday accounts end in "not known yet" or "none fits", the list of states fails. These numbers are a proposal. What counts is that they are fixed beforehand.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 5. Maybe people are just for or against AI — testable
 
@@ -79,7 +79,7 @@ The opponent says: ask people about AI at work, in health care and in education,
 
 **Fix:** make this the first real test with people. The evidence file already describes it: 20 to 30 people, three activities each, one that is central to them and two that are not. Add one question about AI in general. If that one answer predicts all three activities, the opponent wins.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ## Recommendations
 

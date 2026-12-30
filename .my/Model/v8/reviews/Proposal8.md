@@ -66,8 +66,8 @@ The [first test](../tests/Results8.md) used AI readers only. The descriptions of
 
 This is the most important question, and it takes the longest.
 
-- **Who:** about five people who use the model for themselves, and later one or two managers.
-- **How:** they use it once. A month later, ask whether they went back to it, whether they decided something differently, and whether it did any harm.
+- **Who:** about ten people who use the model for themselves, and later one or two managers.
+- **How:** half of them get the full model, and the other half only the five general rules and the part on barriers. They use it once. A month later, ask whether they went back to it, whether they decided something differently, and whether it did any harm.
 - **Result:** what was used and what was ignored. If nobody did anything with it, better wording will not solve that.
 
 ## Suggested order

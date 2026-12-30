@@ -155,7 +155,9 @@ So three questions come before any state: **which activity, which tool, and when
 
 ## The eight states
 
-Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead.
+Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are patterns and not boxes. Some describe what a person does, some what they feel or want, and some how well they use AI. So someone can fit two at once, even for the same activity. The useful question is which one matters most right now.
+
+The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead.
 
 ### Not Using
 
@@ -355,6 +357,8 @@ flowchart TD
 ```
 
 Solid arrows are the moves the model expects to be common. Dotted arrows are expected to be less common. Slanted boxes are ways out.
+
+**Calibrated Use is not the finish.** Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile.
 
 ### What sets off a setback ⚡
 
