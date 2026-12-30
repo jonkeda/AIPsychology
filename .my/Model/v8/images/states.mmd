@@ -2,14 +2,11 @@ flowchart TD
     NU[Not Using] --> OE[Open Evaluation]
     NU --> GE[Guarded Evaluation]
     NU --> VR[Values Refusal]
-    OE --> CU[Calibrated Use]
-    OE --> GE
-    GE --> OE
+    OE <--> CU[Calibrated Use]
+    OE <--> GE
     GE --> SB[Scope Boundary]
     GE --> IS[Identity Shock]
     IS --> SB
-    CU --> OE
-    CU --> OU[Overuse]
-    OU --> CU
+    CU <--> OU[Overuse]
     OU --> BO[/Burnout/]
     BO --> OE

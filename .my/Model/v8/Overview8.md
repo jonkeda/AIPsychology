@@ -343,24 +343,21 @@ flowchart TD
     FE --> OE[Open Evaluation]
     FE --> GE[Guarded Evaluation]
     FE --> VR[Values Refusal]
-    OE --> CU[Calibrated Use]
-    OE --> GE
-    GE --> OE
+    OE <--> CU[Calibrated Use]
+    OE <--> GE
     GE --> SB[Scope Boundary]
     GE --> IS[Identity Shock]
     IS --> SB
     IS -.-> SD[/Displacement/]
     SB -.-> SD
-    CU --> OE
-    CU --> OU[Overuse]
-    OU --> CU
+    CU <--> OU[Overuse]
     CU -.-> BO[/Burnout/]
     OU --> BO
     BO --> OE
     SD -.-> NW((New field))
 ```
 
-Solid arrows are the moves the model expects to be common. Dotted arrows are expected to be less common. Slanted boxes are ways out.
+Solid arrows are the moves the model expects to be common. An arrow with two heads means that people move both ways. Dotted arrows are expected to be less common. Slanted boxes are ways out.
 
 **Calibrated Use is not the finish.** Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile.
 
