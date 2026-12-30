@@ -24,6 +24,8 @@ Everything else depends on this. Without a definition, "a better state" quietly 
 
 **Good for others.** Colleagues, customers and society benefit too. This can clash with what is good for the person, and the model would then have to choose between them.
 
+**Good for others is left out on purpose.** "Better" is about the person only. The model is meant to help someone understand their own situation, and it has no way to weigh their interest against that of others. So a state can be good for the person and bad for a customer, a colleague or an artist whose work was used. The model does not judge that.
+
 **Why these three.** The first two protect the person, whatever they decide about AI. "Sustainable" fits the research on burnout, in which lasting high demands lead to exhaustion [13]. Freedom at work is a central idea in research on motivation [41].
 
 On their own, those two mostly describe the absence of harm. Someone can choose a way of working, keep it up for years and still find it empty. "Worthwhile" fills that gap. It brings growth, meaning, enjoyment and better work into the definition without forcing any of them on anyone, because the person decides what counts.
@@ -96,9 +98,17 @@ The states are also not eight of the same thing. Not Using is about what someone
 
 **The alternative** is a stricter rule: whoever uses AI must read and understand all of its output. Anything unread would then count as Overuse.
 
-**Why not.** AI can produce more than anyone can read, above all in software. Some software companies now let low-risk changes through on automatic checks, and have people read the risky ones [49], [52]. Organisations have long worked this way with other things. A director does not read every invoice, because there are controls and someone answers for them. So the model asks whether the person knows how the work was checked, and not whether they read it all.
+**Why not.** AI can produce more than anyone can read, above all in software. Some software companies now let low-risk changes through on automatic checks, and have people read the risky ones [49], [52]. Organisations have long worked this way with other things. A director does not read every invoice, because there are controls and someone answers for them. So the model asks whether the person knows why the work can be trusted, and not whether they read it all.
 
 **The strongest objection.** Checks can miss things. When researchers ran 30 accepted improvements by AI agents again, 18 did what they promised [51]. People who stop reading may also lose the skill to judge the work or to design good checks [48]. And in a survey of 377 engineers and leaders, 82% said they still review most or all AI code by hand [50]. That is why the model keeps reading for risky work, and for work without good checks.
+
+## Trust can be earned
+
+**The alternative** is that people must keep checking for ever, however well AI does.
+
+**Why not.** People do not treat other things that way. They trust a plane or a bank because of its record, its safeguards and the people who answer for it. Research on automation says that trust grows by relying on something and seeing how it does, and drops after mistakes [9]. Something like it can be seen with AI. Among users of one AI programming tool, people with more experience more often let it work without approving each step. They also interrupted it more often [62]. So letting go does not have to mean looking away. The model counts this as Calibrated Use, as long as the trust has a reason.
+
+**The strongest objection.** A good record makes people pay less attention, just when a rare mistake can do the most harm. An update can also make the record worthless overnight. And an AI helped to write this page, so it is not neutral about whether AI deserves trust. That is why the model asks for more than a record: limits, someone who answers for it, and a way to notice when it goes wrong.
 
 ## Speed and tools are not factors
 
@@ -107,6 +117,12 @@ The states are also not eight of the same thing. Not Using is about what someone
 **Why not.** The speed of change works through things the model already has: old conclusions, lack of time to learn, and setbacks. Separate states per tool would multiply the states, and tool names go out of date quickly. The model asks which tool someone tried, and when.
 
 **The strongest objection.** Constant change is a known source of stress at work [36], and it differs between jobs. That is an argument for making it a factor after all. This was the closest call.
+
+## AI is here to stay
+
+This is an assumption, and not something the model shows. The text speaks of new versions and better tools. A single tool can disappear or get too expensive, but the model expects AI as a whole to stay and to improve.
+
+**The strongest objection.** AI could disappoint, or a whole profession could decide to do without it. Many of the states would then describe a passing phase.
 
 ## Conditions before people
 
@@ -123,3 +139,13 @@ The states are also not eight of the same thing. Not Using is about what someone
 **Why not.** Nobody has shown that such a test would measure anything real. A score also looks more certain than it is, and it can end up in someone's file. Descriptions that people can choose for themselves carry less risk.
 
 **The strongest objection.** Without measuring, the model cannot be proved right or wrong. That is true, and it is why the [evidence file](Evidence8.md#first-tests-to-run) lists what to test first.
+
+## Where the choices pull against each other
+
+Three pairs of choices do not fit together well. Better wording would not solve that, so they are named here.
+
+**The person decides, but trust needs a reason.** Someone can be happy with a way of working that the model calls Overuse. The model says that people can fool themselves. In that case the model decides, and not the person.
+
+**Saying no is a full answer, but conclusions go out of date.** The first leaves people alone. The second gives others a reason to come back and ask again.
+
+**Conditions come first, but the states are about people.** If conditions matter that much, it is odd that the largest part of the model describes what goes on inside someone.

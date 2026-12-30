@@ -24,9 +24,11 @@ Before you use this guide with someone else, read the [warnings](Warning8.md). T
 | **Your manager** | Workload, targets, time to practise, whether "no" is safe |
 | **The organisation** | Tools, tracking, how much output must be checked, job security |
 
+This guide focuses on the person and their manager. Others can be involved too, such as colleagues, works councils, unions and professional bodies. What they could do is outside this guide.
+
 ## Before anything else: is the conclusion still current?
 
-Ask which tool the person tried and when. An opinion based on an old version is not a state to work on. It is a test to repeat.
+Ask which tool the person tried and when. An opinion based on an old version is not a state to work on. It is a test to repeat. That goes for good opinions as well as bad ones.
 
 **What may help when tools keep changing:**
 
@@ -200,12 +202,13 @@ This guide gives no advice on moving someone out of this state. That is their de
 
 **What may help:**
 
+- Let trust grow in steps. Start where a mistake does little harm, set limits, and hand over more when it goes well. Agree beforehand what would make you take a step back.
 - Plan time for checking, as real work.
 - Keep some work without AI, so that skills stay alive. Early medical evidence suggests that skill can fade [14].
 - Make room for what the person gains, such as work they could not do before. In a field experiment with 776 professionals at one company, those with AI reported more positive feelings and produced work that crossed the borders of their own field [37].
 - Test again after a [change in the tools](#before-anything-else-is-the-conclusion-still-current).
 
-**You could:** do one task a week without AI and notice how it feels. Also name one thing AI lets you do that you would not want to lose.
+**You could:** ask what would make you stop using AI for this. Do one task a week without AI and notice how it feels. Also name one thing AI lets you do that you would not want to lose.
 
 ### Overuse
 
@@ -307,7 +310,7 @@ When a role truly requires skills a person does not have, treat that as a questi
 - [ ] Do I know which barriers my team has, and can I explain the ones we keep?
 - [ ] Does everyone know what to do when their credits run out?
 - [ ] Do I know how much time my team spends checking AI output?
-- [ ] For work that nobody reads in full, can someone say how it was checked?
+- [ ] For work that nobody reads in full, can someone say how it was checked or why we trust it?
 - [ ] Can people say no to AI for a task without explaining themselves?
 - [ ] Do we measure results instead of AI use?
 - [ ] Did we start with work that matters least to people's identity?

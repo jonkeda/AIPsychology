@@ -26,8 +26,12 @@ The table gives the status of each main claim in the model.
 | Status belongs in identity stakes | **Guess** | Fits [3] | One of the questions about status in [3] is about competence, so status and skill may not have been separated |
 | People move both forwards and back | **Reported** | [5], [7] | [7] is short and small, and [5] did not follow individuals |
 | These eight states are the right ones | **Guess** | Similar patterns in [5]. A [first test](tests/Results8.md) with five AI readers | The selection is the author's judgement. No people have been tested |
+| Two questions lie under the states: can I trust it, and what does it mean for me | **Guess** | Model | A way to read the states, not a finding. Nobody has tested whether the two can be separated |
 | Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25], [60] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
+| Trust grows by relying on something and seeing how it does, and drops after mistakes | **Established** | [9] | Based on automation such as aviation |
+| With experience, people let AI do more by itself, and also interrupt it more often | **Reported** | [62] | One programming tool, studied by the company that makes it. Users may simply have changed a setting |
+| Earned trust can replace most checking when the stakes are low | **Guess** | Fits [9] and [49] | No study compares people who let go in steps with people who keep checking |
 | Checking AI output is tiring | **Reported** | [6], [10], [11] | Surveys and interviews, not experiments |
 | Following much AI work is tiring (Overload) | **Reported** | [10], [44] | [10] is one survey. [44] is about programmers |
 | Overload differs from burnout | **Reported** | [10] | One survey, read through a summary by others |
@@ -113,7 +117,6 @@ A model that explains everything explains nothing. These results would count aga
 ### [Values Refusal](states/ValuesRefusal.md)
 
 - How common this state is, and how long it lasts. In a study of 294 university teachers, about a third did not use generative AI, and their reasons mixed values, identity, lack of time and lack of use [56]. Designers who chose not to use it named ethical reasons next to company rules [57].
-- The examples come mostly from Western and non-religious settings. A refusal based on faith or on a community's history may look different.
 - In the [first test](tests/Results8.md), readers were split over a case in which someone objected to AI only in their own craft.
 - **What would prove this state wrong:** if people drop the objection as soon as AI works well enough for them, it was not a matter of principle.
 
@@ -132,6 +135,7 @@ A model that explains everything explains nothing. These results would count aga
 ### [Calibrated Use](states/CalibratedUse.md)
 
 - Whether people keep good judgement when they read less is not known.
+- Nobody knows whether people notice in time when a tool no longer deserves their trust.
 - Nobody knows how long people stay in this state.
 - **What would prove this state wrong:** if people described here make as many mistakes with AI as people in Overuse, their trust is not calibrated at all.
 
@@ -220,6 +224,7 @@ Recent studies on AI and work:
 - **[59]** Varanasi, Nov and Wiesenfeld (2026). [Investigating Writing Professionals' Relationships with Generative AI](https://arxiv.org/html/2602.08227v2) †. 403 people who write for a living. Preprint.
 - **[60]** Schmitt, Gajos and Mokryn (2024). [Generative AI in the Software Engineering Domain](https://arxiv.org/html/2410.03571v1) †. A survey of 35 engineers in one company and 11 interviews. Preprint.
 - **[61]** Feng, Afroz and Sarma (2025). [From Gains to Strains](https://arxiv.org/html/2510.07435v1) †. 442 software professionals. High demands went with more burnout, and support and a positive view of AI with less. Preprint.
+- **[62]** McCain, Millar, Huang and others (2026). [Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) †. New users of Claude Code let it work without approving each step in about 20% of sessions, and experienced users in more than 40%. Interruptions rose from about 5% to 9% of turns. Written by the company that makes Claude, about its own product.
 
 Research behind the [choices](Choices8.md):
 

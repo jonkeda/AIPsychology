@@ -35,6 +35,8 @@ It fits less well, or not at all, for these groups:
 - **Physical and care work,** where the threat is to the job more than to the skill.
 - **AI as a companion or therapist.** That is a different subject.
 
+The model describes where people are, and partly what they can do about it. It focuses on the person and their manager. Others can play a part too, such as colleagues, works councils, unions, professional bodies and lawmakers. Some problems, such as job security, are partly theirs to solve. The model does not cover what they could do.
+
 ## Work and hobbies
 
 The model covers both. To keep the text readable, it often says "work" for anything a person makes or does with care, paid or not. A hobby can matter as much as a job: people put years of effort into it and see themselves as a singer, a gardener or a chess player.
@@ -147,7 +149,7 @@ Gains occur in any state, but they last best in Calibrated Use, where the person
 
 AI tools change faster than people form opinions about them. That affects every state in three ways:
 
-- **Conclusions go out of date.** "I tried it and it was useless" may have been right two years ago. The person did not become stubborn. The test became old.
+- **Conclusions go out of date.** "I tried it and it was useless" may have been right two years ago. The person did not become stubborn. The test became old. It works the other way too: "it always gets this right" may stop being true after an update.
 - **People have to learn again.** Knowing where a tool fails is a skill, and an update can undo part of it. Even a better version can cause new mistakes at first.
 - **Waiting can make sense.** Some people hold off because next year's tools will be different. That is a choice, not resistance.
 
@@ -182,7 +184,7 @@ The person is testing AI and will accept either answer. Good results raise their
 
 - **Recognise it by:** they can name a time AI surprised them and changed their mind.
 - **Fine when:** almost always. It is a healthy way to start.
-- **Leads to:** Calibrated Use when a view settles. Guarded Evaluation when the tests touch something that matters more than expected.
+- **Leads to:** Calibrated Use when a view settles. Guarded Evaluation when the tests touch something that matters more than expected. [Disengagement](#disengagement) when AI turns out not to help. Stopping after a fair test is as good a result as going on.
 
 ### Guarded Evaluation
 
@@ -232,9 +234,11 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 The person's trust in AI roughly matches what AI can do. They use it where it helps, skip it where it does not, and adjust when the tools change. Trust is earned per tool, so a new tool has to be tested again.
 
+Trust can grow. Someone starts small, looks at everything, sets limits and lets go step by step. In the end they may hardly check at all, as with a plane or a bank. That still fits here if the trust has a reason: a good record in this kind of work, safeguards that keep a mistake small, someone who answers for it, and a way to notice when it goes wrong. The more is at stake, the stronger the reason must be.
+
 Calibrated Use can mean using AI a lot or very little. Someone who tested it fairly and kept it for the one thing it does well is here too. Someone who stopped altogether belongs under [Disengagement](#disengagement), even when stopping was sensible. For others AI becomes part of who they are, because it lets them do things they could not do before.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. They know what they read themselves and which checks they rely on for the rest. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. They know what they read themselves, and why they trust the rest. Smooth, ordinary use is not enough. If it is unclear why someone trusts the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
 - **Leads to:** Overuse when volume outruns judgement. Burnout when too much checking or Overload goes on too long. Back to Open Evaluation when the tool changes.
 
@@ -244,7 +248,7 @@ Calibrated Use can mean using AI a lot or very little. Someone who tested it fai
 
 > *"I just run everything through it now."*
 
-The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines while volume grows, and that the person can no longer say how the work was checked. Leaving something unread is not a sign by itself, as long as good checks cover it.
+The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines while volume grows, and that the person can no longer say why the work can be trusted. Leaving something unread is not a sign by itself, as long as good checks cover it or the tool has earned that trust.
 
 There is always something that keeps it going, and usually more than one thing:
 

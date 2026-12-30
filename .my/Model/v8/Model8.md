@@ -4,6 +4,16 @@ This model describes how people respond when AI enters their work or their hobbi
 
 The model is a set of well-grounded guesses, not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else. There is more in the [full overview](Overview8.md), [What helps](WhatHelps8.md), [Other uses](Uses8.md), [Why the model is built this way](Choices8.md) and [the evidence](Evidence8.md).
 
+## Two questions under the model
+
+Most of the model comes down to two questions.
+
+**Can I trust it?** This one is about AI, and the answer changes with experience. Open Evaluation is finding out how much trust fits. Calibrated Use is trust with a good reason, and Overuse is trust without one.
+
+**What does it mean for me?** This one is about who someone is and what they value. Better AI does not answer it, and can even make it harder. In Identity Shock, someone may trust AI completely, and that is what hurts. In Values Refusal, someone can believe that AI works perfectly and still say no. A Scope Boundary is often about what a person wants to keep for themselves.
+
+In Guarded Evaluation the two get mixed up: the talk is about trust, and underneath it is often about the person. That may be why "just show them that it works" so often fails. It answers the first question for someone who is stuck on the second. Not Using can come before both, because some people have no access or no interest.
+
 ## Four ideas that carry the model
 
 1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?"
@@ -20,6 +30,8 @@ It is not better because it involves more AI. Someone who uses little AI, or non
 ## Who the model is for
 
 The model fits people who built up a skill before AI could perform it, and who care about that skill. It does not matter whether they are paid for it. Some parts, such as targets and managers, only apply at work. The model fits only partly for people who learned their skill with AI already present, and for physical and care work. It does not cover people who rely on AI because of a disability, people who are judged by AI, or AI as a companion.
+
+The model describes where people are, and partly what they can do about it. It focuses on the person and their manager. Other organisations, such as unions and professional bodies, can be involved too.
 
 ## What people gain
 
@@ -69,7 +81,7 @@ The person is testing AI and will accept either answer. Good results raise their
 
 - **Recognise it by:** they can name a time AI surprised them and changed their mind.
 - **Fine when:** almost always. It is a healthy way to start.
-- **Leads to:** Calibrated Use when a view settles or Guarded Evaluation when a test touches something that matters.
+- **Leads to:** Calibrated Use when a view settles or Guarded Evaluation when a test touches something that matters. Some people find that AI does not help them, and stop. That is just as good a result.
 
 ### [Guarded Evaluation](states/GuardedEvaluation.md)
 
@@ -119,7 +131,7 @@ The person has drawn a line: AI here, not there. The line sits around what makes
 
 The person's trust in AI roughly matches what it can do. They use it where it helps and skip it where it does not, which can mean a lot of use or very little.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest. AI can also [earn trust](states/CalibratedUse.md#how-trust-grows) step by step, until hardly any checking is needed.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
 - **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when too much checking or Overload goes on too long.
 
@@ -127,7 +139,7 @@ The person's trust in AI roughly matches what it can do. They use it where it he
 
 > *"I just run everything through it now."*
 
-The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines and the person can no longer say how the work was checked. Leaving something unread is not a sign by itself. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
+The person uses AI more than their own judgement supports. Heavy use alone is not Overuse. The sign is that thinking declines and the person can no longer say why the work can be trusted. Leaving something unread is not a sign by itself. Something keeps it going, such as excitement, anxiety, pressure to produce, fitting in or obligation.
 
 - **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
 - **Fine when:** it is a short phase of trying things out.
@@ -157,7 +169,7 @@ Other direct moves are possible, but expected to be less common. Values Refusal 
 
 A setback usually follows an event: a new model suddenly does much more, a familiar tool changes or gets too expensive, AI becomes compulsory, someone else overtakes them with it, or it makes a serious mistake.
 
-**Tools also change faster than opinions.** "I tried it and it was useless" may have been right two years ago. So ask three things before naming a state: which activity, which tool, and when was it last tried?
+**Tools also change faster than opinions.** "I tried it and it was useless" may have been right two years ago. "It always gets this right" may have stopped being true last month. So ask three things before naming a state: which activity, which tool, and when was it last tried?
 
 ## How to use the model
 
