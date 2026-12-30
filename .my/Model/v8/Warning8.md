@@ -35,4 +35,6 @@ When in doubt, ask: **"If the model is wrong about this person, what happens to 
 
 ## It does not fit everyone
 
-It was made for people who built up a skill before AI could do it. Most of the research comes from work and not from hobbies, and the examples of refusing AI are mostly Western and non-religious. [The summary](Model8.md#who-the-model-is-for) says who else it does not cover.
+It was made for people who built up a skill before AI could do it. Most of the research comes from work and not from hobbies. [The summary](Model8.md#who-the-model-is-for) says who else it does not cover.
+
+This model is written from a Western point of view. It may fit less well where people make such choices together.

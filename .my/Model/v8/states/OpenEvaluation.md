@@ -37,6 +37,8 @@ Doubt fits here perfectly well. Someone can be sceptical and open at the same ti
 
 **The consultant.** Vera calls every result fantastic. She has a new tool each week and has not yet found anything it is bad at. *Probably Overuse, kept going by excitement. Testing means that a tool can fail the test.*
 
+**The piano teacher.** Ines tried AI for a month to plan her lessons. The plans were fine, but talking with a pupil for two minutes told her more. She stopped, and she is content with that. *Open Evaluation, followed by stopping. The test was fair and the answer was no.*
+
 **The home cook.** Emre asks AI for a dinner from whatever is left in the fridge. The first idea is awful and the second is now a family favourite. He keeps trying and tells his friends about both. *Open Evaluation, in a hobby.*
 
 ## States that look alike
@@ -52,7 +54,7 @@ People arrive after a first real encounter, most easily when the work is not cen
 
 From here most are expected to go to Calibrated Use, as a view settles. Some go to Guarded Evaluation, when a test touches something that matters more than they thought. That is not a step back. They found out what is important to them. It can also slide into Overuse, when the testing stops and the use goes on. That can happen when use is compulsory.
 
-Others conclude that AI does not help in this work and stop. That is a good result of an honest test.
+Others conclude that AI does not help in this work and stop. That is as good a result as going on.
 
 ## What people gain
 

@@ -2,7 +2,7 @@
 
 > *"I just run everything through it now."*
 
-A person in Overuse uses AI more than their own judgement supports. The volume goes up while the thinking goes down, and the person can no longer say how the work was checked. Heavy use alone is not Overuse. Leaving something unread is not Overuse either, if good checks cover it and the person knows what they miss.
+A person in Overuse uses AI more than their own judgement supports. The volume goes up while the thinking goes down, and the person can no longer say why the work can be trusted. Heavy use alone is not Overuse. Leaving something unread is not Overuse either, if good checks cover it or the tool has [earned that trust](CalibratedUse.md#how-trust-grows).
 
 ## What it feels like from the inside
 
@@ -49,7 +49,7 @@ Most people have more than one. The reason matters more than the amount, because
 
 ## Approving without knowing how it was checked
 
-Overuse often ends in a signature under work when nobody knows how it was checked. Nobody read it, and no test, sample or second person looked at it either. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
+Overuse often ends in a signature under work when nobody knows how it was checked. Nobody read it, no test, sample or second person looked at it, and nobody can say why it should be right. The person usually knows. Each time is small, and nothing may go wrong, but it goes against their own standards. That can wear someone down.
 
 It can also happen without Overuse, when more arrives than people and controls can handle. Then the workload is the problem, not the person.
 
@@ -65,7 +65,7 @@ Someone who is excited may start to convince everyone else. If they cannot say w
 
 ## States that look alike
 
-- **Calibrated Use:** the person can say how the work was checked and what they threw away. Ask: "What did it get wrong this week?"
+- **Calibrated Use:** the person can say why they trust the work, and what would change that. Ask: "How would you find out if it went wrong?"
 - **Open Evaluation:** the person is trying many things for a while, in order to form a view. Ask: "What have you decided not to use it for?"
 - **Going along:** the person would stop if nobody counted, and still knows whether the work is right. Once they stop checking, it is Overuse. Ask: "What would you do if nobody checked?"
 

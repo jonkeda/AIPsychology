@@ -38,7 +38,7 @@ The model does cover too much enthusiasm, but under Overuse, as one of five reas
 
 **Fix:** ask the same question in Calibrated Use: "What would make you stop using it for this?" Add an example of a positive opinion that is out of date.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model. The names of the states stay.
 
 ### 2. A fair test will show that AI is useful somewhere
 
@@ -48,7 +48,7 @@ It may well be true that most people find some use. But it is a belief about the
 
 **Fix:** say in the overview that stopping after a fair test is as good a result as going on. Add one case of someone who does that and is content.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 3. Careful checking is a virtue
 
@@ -56,7 +56,7 @@ The best-sounding state belongs to people who can name mistakes, keep test quest
 
 **Fix:** add to Calibrated Use that checking should fit what is at stake. If a mistake does no harm, "I like it and it's only for fun" is reason enough.
 
-**Decision:** open
+**Decision:** changed on 30 December 2026. The author pointed out that people may come to trust AI without checking it themselves, and that the model hardly said how trust grows. Calibrated Use now describes how trust is earned: a record, limits, someone who answers for it and a way to notice mistakes. How strong the reason must be depends on what is at stake.
 
 ### 4. Other people hardly count in "better"
 
@@ -64,7 +64,7 @@ The best-sounding state belongs to people who can name mistakes, keep test quest
 
 **Fix:** keep the definition, and say openly in Choices8 that it is about the person only. Add: "A state can be good for the person and bad for others. The model does not judge that."
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026 and changed in the model.
 
 ### 5. Problems are solved by one person and a manager
 
@@ -74,7 +74,7 @@ So a question about power can look like a question about feelings. Someone who f
 
 **Fix:** add a fourth row to "Who can act": colleagues, works councils and unions, who can negotiate about tracking, workload and job security.
 
-**Decision:** open
+**Decision:** changed on 30 December 2026. There is no fourth row. The model now says that it focuses on the person and their manager, and that others can be involved too.
 
 ### 6. AI is here to stay, and it keeps getting better
 
@@ -82,7 +82,7 @@ The model talks about new versions, updates and tools that suddenly do more. It 
 
 **Fix:** none needed in the text. Name it in Choices8 as an assumption.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026. Choices8 names it as an assumption.
 
 ### 7. Thinking and talking help
 
@@ -90,7 +90,7 @@ Nearly all advice for "you" is to ask yourself something, write something down o
 
 **Fix:** none needed now. Watch in the [review with readers](Proposal8.md#5-do-readers-understand-it) whether this puts people off.
 
-**Decision:** open
+**Decision:** accepted on 30 December 2026. Nothing changes for now.
 
 ### 8. A person stands on their own
 
@@ -98,7 +98,7 @@ The person decides, the person draws the line, and a state belongs to one person
 
 **Fix:** widen that warning from the examples to the model as a whole.
 
-**Decision:** open
+**Decision:** changed on 30 December 2026. Warning8 now says that the whole model is written from a Western point of view. The separate remark in Evidence8 is gone.
 
 ## Where the opinions pull against each other
 
@@ -109,6 +109,8 @@ The person decides, the person draws the line, and a state belongs to one person
 These tensions cannot be solved with better wording. It is enough to name them.
 
 ## Recommendations
+
+These are the recommendations as first written. The decisions are under each finding. Recommendation 3 is done. Recommendation 4, asking people who dislike and who love AI, is still open.
 
 1. Fix findings 1, 2, 4 and 5. They steer readers without telling them.
 2. Make the small additions in findings 3, 6 and 8.
