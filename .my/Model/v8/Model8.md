@@ -79,7 +79,7 @@ The person is testing AI while protecting something. Failures count as proof and
 
 - **Recognise it by:** the pattern over several conversations. In one conversation it looks the same as well-founded doubt.
 - **Fine when:** the caution protects quality and the person is not under strain.
-- **Leads to:** Scope Boundary, or Identity Shock when the evidence can no longer be explained away.
+- **Leads to:** Scope Boundary, Open Evaluation when good results start to count as well, or Identity Shock when the evidence can no longer be explained away.
 
 ### [Values Refusal](states/ValuesRefusal.md)
 
@@ -149,7 +149,7 @@ People can also stop. None of these is a failure, and none has to be final.
 
 These are the moves the model expects most. The [full overview](Overview8.md#how-the-states-connect) shows more.
 
-<img src="images/states.png" width="544" alt="Diagram of the most common moves. Not Using leads to Open Evaluation, Guarded Evaluation or Values Refusal. Open Evaluation leads to Calibrated Use or Guarded Evaluation. Guarded Evaluation leads to Scope Boundary or Identity Shock, and Identity Shock leads to Scope Boundary. Calibrated Use leads to Open Evaluation or Overuse, and Overuse to Calibrated Use or Burnout. Burnout leads back to Open Evaluation.">
+<img src="images/states.png" width="528" alt="Diagram of the most common moves. Not Using leads to Open Evaluation, Guarded Evaluation or Values Refusal. Open Evaluation leads to Calibrated Use or Guarded Evaluation. Guarded Evaluation leads to Open Evaluation, Scope Boundary or Identity Shock, and Identity Shock leads to Scope Boundary. Calibrated Use leads to Open Evaluation or Overuse, and Overuse to Calibrated Use or Burnout. Burnout leads back to Open Evaluation.">
 
 **Calibrated Use is not the finish.** Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile.
 

@@ -192,7 +192,7 @@ The person is testing AI while protecting something. Failures count as proof. Su
 
 - **Recognise it by:** the pattern over several conversations. In one conversation it looks the same as well-founded doubt.
 - **Fine when:** the caution protects quality and the person is not under strain.
-- **Leads to:** Scope Boundary when part of the defence holds. Identity Shock when the evidence can no longer be explained away.
+- **Leads to:** Scope Boundary when part of the defence holds. Open Evaluation when good results start to count as well. Identity Shock when the evidence can no longer be explained away.
 
 ### Values Refusal
 
@@ -325,7 +325,6 @@ People can move directly from one state to another in many ways. The diagram sho
 
 Other moves are possible but expected to be less common, so they are not in the diagram:
 
-- From Guarded Evaluation to Open Evaluation, when good results start to count as well.
 - From Values Refusal to Open Evaluation, when the concern is resolved.
 - From Scope Boundary to Open Evaluation, when the person decides to test the line.
 - From Identity Shock to Open Evaluation, when the person starts to look at AI afresh.
@@ -342,6 +341,7 @@ flowchart TD
     FE --> VR[Values Refusal]
     OE --> CU[Calibrated Use]
     OE --> GE
+    GE --> OE
     GE --> SB[Scope Boundary]
     GE --> IS[Identity Shock]
     IS --> SB
