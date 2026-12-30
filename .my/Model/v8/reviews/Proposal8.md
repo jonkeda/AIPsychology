@@ -1,6 +1,6 @@
 # Proposed Reviews — Version 8
 
-This page proposes eight reviews of [the model](../Model8.md). Each one asks a different question, because one reviewer looking for everything tends to find the easy things. Reviews 1, 2 and 3 have been done: [consistency](001-consistency.md), [sources](002-sources.md) and [opponent](003-opponent.md). The others have not been started.
+This page proposes eight reviews of [the model](../Model8.md). Each one asks a different question, because one reviewer looking for everything tends to find the easy things. Reviews 1, 2 and 3 have been done: [consistency](001-consistency.md), [sources](002-sources.md) and [opponent](003-opponent.md). The others have not been started. A separate page describes [the opinions that shape the model](004-opinions.md).
 
 Reviews 1, 2 and 3 come first. AI can prepare them, and they catch mistakes that would waste the time of the people needed for the others.
 
