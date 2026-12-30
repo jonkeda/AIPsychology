@@ -26,6 +26,7 @@ The table gives the status of each main claim in the model.
 | Status belongs in identity stakes | **Guess** | Fits [3] | One of the questions about status in [3] is about competence, so status and skill may not have been separated |
 | People move both forwards and back | **Reported** | [5], [7] | [7] is short and small, and [5] did not follow individuals |
 | These eight states are the right ones | **Guess** | Similar patterns in [5]. A [first test](tests/Results8.md) with five AI readers | The selection is the author's judgement. No people have been tested |
+| Two questions lie under the states: can I trust it, and what does it mean for me | **Guess** | Model | A way to read the states, not a finding. Nobody has tested whether the two can be separated |
 | Guarded Evaluation follows from a sense of threat | **Reported** | [8], [25], [60] | [8] is about hospital systems and [25] is about auditors only. In [26] programmers followed AI more than a human expert |
 | Calibrated Use matches trust to ability | **Established** | [9] | Based on automation such as aviation |
 | Trust grows by relying on something and seeing how it does, and drops after mistakes | **Established** | [9] | Based on automation such as aviation |
