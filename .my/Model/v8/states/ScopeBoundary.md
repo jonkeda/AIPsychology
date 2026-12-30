@@ -25,8 +25,6 @@ The line works in two directions. It protects one part of the work and frees up 
 
 ## What you might hear
 
-One sentence never proves a state. These are examples of how it can sound.
-
 - "It can do the paperwork. The conversation with the family is mine."
 - "I'm sure it could. I just don't want it to."
 - "Why would I give away the only part I enjoy?"
@@ -81,12 +79,4 @@ A new version can put the line under pressure. The person may have to decide aga
 - Do not argue about the line, and do not move it by decree.
 - If the job really requires another way of working, say so openly and explain why. Do not present it as a problem with the person's attitude.
 
-## What is not known
-
-- In a study of 448 developers at one company, people wanted to hand over less of the work that was part of their identity [1]. *Reported. It measured preferences, not lasting lines.*
-- Nobody has followed people over time to see how often such lines move.
-- Scope Boundary and Calibrated Use can look the same in a single conversation.
-
-**What would prove this state wrong:** if people move these lines just as easily as any other work habit once a better tool appears, there is no separate state here.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md).

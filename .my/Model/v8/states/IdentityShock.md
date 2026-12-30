@@ -16,8 +16,6 @@ Not everyone feels this. AI that takes over a task someone never cared about is 
 
 ## What you might hear
 
-One sentence never proves a state. These are examples of how it can sound.
-
 - "It did in a minute what takes me a week. And it was fine."
 - "People used to come to me with this. Now they ask it first."
 - "So what was all that practice for?"
@@ -25,7 +23,7 @@ One sentence never proves a state. These are examples of how it can sound.
 - "I haven't really felt like playing lately."
 - "It's nothing. I'm just tired."
 
-**Listen for:** the past tense, and what someone no longer mentions. Few people say it directly while it is happening. If it goes on for weeks, a doctor or psychologist is the right person to talk to.
+**Listen for:** the past tense, and what someone no longer mentions. Few people say it directly while it is happening.
 
 **Sounds like it, but isn't:** "I'm worried they'll cut my hours." That is a worry about income, and it deserves a clear answer.
 
@@ -70,15 +68,7 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 - Say: "This is a lot. Which part of the work do you want to keep hold of?"
 - Do not say: "You'll always be needed", unless you can back it up.
-- Keep giving credit for their judgement, in front of others. In one survey, loss of status predicted a sense of threat and loss of skill did not [3]. *Reported.*
+- Keep giving credit for their judgement, in front of others. In one survey, loss of status predicted a sense of threat and loss of skill did not [3].
 - Slow down changes in the work that matters most to them.
 
-## What is not known
-
-- A study of 34 public posts by university teachers describes a similar crisis, with setbacks, which can shrink to a concern in the background [5]. *Reported. It did not follow individuals.*
-- Nobody has measured how common it is or how long it lasts.
-- In the [first test](../tests/Results8.md), no reader chose this state for any of the 24 everyday accounts. It may be rarer than its place in the model suggests.
-
-**What would prove this state wrong:** if people with a lot at stake are shaken no more often than people with little at stake, identity is not the cause.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).

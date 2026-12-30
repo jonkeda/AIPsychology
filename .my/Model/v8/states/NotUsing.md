@@ -28,8 +28,6 @@ From outside, the two look the same. The question that separates them is: **"Wha
 
 ## What you might hear
 
-One sentence never proves a state. These are examples of how it can sound.
-
 From people who don't want to:
 
 - "I keep hearing about it. It just hasn't come up in what I do."
@@ -94,12 +92,4 @@ Ask what the person would like to be able to do, not what AI can do. A dull chor
 - Do not call it resistance. That creates a conflict where there was none.
 - Do not make the first encounter a public one.
 
-## What is not known
-
-- In a representative US survey, 37% of workers said their workplace offers no AI tools, and 11% said their employer prohibits them [27]. *Reported.*
-- In a survey of Danish workers, 43% named a need for training as an obstacle and 35% named employer restrictions. Fear of being replaced was below 10% [28]. *Reported, from the early days of ChatGPT.*
-- How many people who are free to use AI simply have no need for it is not covered by the sources used here.
-
-**What would prove this state wrong:** if people who have never tried AI already react just like those who tested it, a first encounter changes nothing and this is not a separate state.
-
-What has no source or label follows from the model or from experience, and has not been tested. The numbers refer to the [source list](../Evidence8.md#sources).
+Before you use this page with someone else, read the [warnings](../Warning8.md).
