@@ -151,7 +151,7 @@ A model that explains everything explains nothing. These results would count aga
 
 - Trust that matches ability is known as calibrated trust [9].
 - The problem of checking machines is known as the "ironies of automation" [22], and was applied to generative AI in 2024 [11].
-- Levels of automation have been described since at least 2000 [23]. A five-level scale for AI agents appeared in 2025 [24]. It runs from operator to observer. D1–D5 is similar, but starts from what the person hands over instead of the role they play.
+- Levels of automation have been described since at least 2000 [23]. A five-level scale for AI agents appeared in 2025 [24]. It runs from operator to observer. The five delegation levels are similar, but start from what the person hands over instead of the role they play.
 - Stages of identity crisis and recovery around AI, with setbacks, have been described for university teachers [5].
 - Fixed and flexible boundaries with AI have been described for older workers [58]. They look like Scope Boundary and Calibrated Use.
 - Ways to protect a professional identity against AI have been described for software engineers [60]. They look like Guarded Evaluation.

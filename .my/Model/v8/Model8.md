@@ -2,7 +2,7 @@
 
 This model describes how people respond when AI enters their work or their hobbies. It names eight states a person can be in, three ways people leave, and four factors that shape the experience.
 
-Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" People often talk about the first while they are stuck on the second. Showing them that AI works then often does not help, because their doubt was about something else.
+Two questions run through all of it: "Can I trust AI?" and "What does AI mean for me?" They are easily mixed up, as the part on [trust](#trust) explains.
 
 The model is a set of well-grounded guesses and not a tested theory. Read the [warnings](Warning8.md) before you use it with someone else.
 
@@ -14,13 +14,13 @@ Two people can use the same AI tool for the same job and have very different exp
 
 ### Identity stakes
 
-Some activities are part of who a person is, and others are just things that need doing. The model calls this the identity stakes of an activity. They are high when a skill took years to learn, when other people respect the person for it, or when the person simply loves doing it. A novelist has high stakes in writing a chapter and low stakes in writing an invoice. When AI takes over the invoice, that is convenient. When it writes a good chapter, that can hurt.
+Some activities are part of who a person is, and others are just things that need doing. The model calls this the [identity stakes](Overview8.md#identity-stakes) of an activity. They are high when a skill took years to learn, when other people respect the person for it, or when the person simply loves doing it. A novelist has high stakes in writing a chapter and low stakes in writing an invoice. When AI takes over the invoice, that is convenient. When it writes a good chapter, that can hurt.
 
 High stakes make every state feel heavier. They also limit how much a person is willing to hand over to AI, even when it works well.
 
 ### Delegation level
 
-People hand over very different amounts of work to AI, and that amount is the delegation level. It can change from one task to the next. There are five levels, from little to a lot:
+People hand over very different amounts of work to AI, and that amount is the [delegation level](Overview8.md#delegation-level). It can change from one task to the next. There are five levels, from little to a lot:
 
 - **Information.** *"Summarise this document."* AI looks things up or sums them up. The person still does all the thinking and all the making.
 - **Execution.** *"Write this email."* AI does the making, but the person has already decided what it should say.
@@ -28,25 +28,42 @@ People hand over very different amounts of work to AI, and that amount is the de
 - **Partnership.** *"Work through this with me."* The person and AI go back and forth, and the person has a share in every step.
 - **Objective.** *"Get this done and report back."* The person sets the goal and decides whether to accept the result.
 
-The last step is the biggest one. At that level a person is responsible for something they did not see being made. The more someone hands over, the more a state affects their daily work, for better or for worse.
+The last step is the biggest one. At that level a person is responsible for something they did not see being made.
 
 ### Verification burden
 
-Work that AI produces has to be checked, and that checking takes time and energy. The verification burden is the share of the work that has turned into checking. A writer who used to write all day may now spend half the day reading what AI wrote.
+Work that AI produces has to be checked, and that checking takes time and energy. The [verification burden](Overview8.md#verification-burden) is the share of the work that has turned into checking.
 
 Checking does not always mean reading everything, because tests, samples or a second person can carry part of it. The trouble starts when more arrives than people and controls can handle. Work then gets approved without anyone knowing how it was checked. That can go against a person's own standards, and it wears people down even in a state that otherwise suits them. At work, the cause is usually how the work is organised and not the person.
 
 ### Barriers
 
-Sometimes a person would like to use AI and cannot. A barrier is anything outside their own attitude that limits their use. There may be no access, no money or credits, a rule against it, no time to learn, or colleagues who disapprove.
+Sometimes a person would like to use AI and cannot. A [barrier](Overview8.md#barriers) is anything outside their own attitude that limits their use. These are common ones:
 
-Barriers can keep a person out of a state altogether. Someone without access cannot test AI, however curious they are. Barriers can also interrupt someone who is already using it, for example when the credits run out halfway through the work. From the outside, a person who is blocked looks the same as a person who is not interested, so it helps to ask what they would do if the barrier were gone.
+- **Access.** There is no tool, no licence or no suitable device.
+- **Quality.** The AI someone can use is not good enough for the job.
+- **Money and credits.** The plan is too expensive, or the credits run out halfway through the work.
+- **Rules.** Company policy, privacy law, a client contract or the rules of a club forbid it.
+- **Time and training.** There is no time to learn, and nobody to ask.
+- **Disapproval.** Colleagues, clients or fellow hobbyists look down on people who use AI.
+
+Barriers can keep a person out of a state altogether. They can also interrupt someone who is already using it. From the outside, a person who is blocked looks the same as a person who is not interested, so it helps to ask what they would do if the barrier were gone.
+
+## Trust
+
+Trust in AI [changes with experience](states/CalibratedUse.md#how-trust-grows). Someone usually starts small and looks at everything AI makes. When that goes well, they set limits and let go step by step. After a bad mistake they take a step back. In the end they may hardly check at all, as most of us do with a plane or a bank.
+
+That is fine when the trust has [a good reason](Overview8.md#trust), such as a good record in this kind of work, safeguards that keep a mistake small, or a person who answers for the result. Trust can also grow without a reason. The more is at stake, the better the reason should be.
+
+Trust answers the question "Can I trust AI?" It does not answer "What does AI mean for me?" That second question is about who someone is and what they value. A person may trust AI completely, and that can be exactly what hurts, because it can now do what made them special. Someone else can believe that AI works perfectly and still say no.
+
+People often talk about trust while the second question is the one that bothers them. That may be why "just show them that it works" so often fails.
 
 ## The eight states
 
-A state belongs to one activity and not to a whole person. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The states are patterns and not boxes, so a person can also fit two at once. What matters then is which one weighs most right now.
+A state belongs to one activity and not to a whole person. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The states are [patterns and not boxes](Overview8.md#the-eight-states), so a person can also fit two at once. What matters then is which one weighs most right now.
 
-Each state has its own page with examples and advice. The name above each description links to it.
+Each name links to a page with examples and advice.
 
 ### [Not Using](states/NotUsing.md)
 
@@ -116,7 +133,7 @@ A person with a Scope Boundary has drawn a line: AI here, not there. The line si
 
 A person in Calibrated Use trusts AI about as much as it deserves. They use it where it helps and skip it where it does not, which can mean a lot of use or very little. It feels comfortable, a bit like driving a car: they are at ease and still watch the road.
 
-- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest. AI can also [earn trust](states/CalibratedUse.md#how-trust-grows) step by step, until hardly any checking is needed.
+- **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. That can mean reading the risky parts and relying on good checks for the rest.
 - **Fine when:** it is freely chosen. Someone who only does what is required is **going along**, and another state lies underneath.
 - **Leads to:** Open Evaluation when the tool changes, Overuse when volume outruns judgement, or Burnout when too much checking or Overload goes on too long.
 
@@ -132,17 +149,17 @@ A person in Overuse uses AI more than their own judgement supports. Heavy use al
 
 ## Overload: a warning sign
 
-Overload is a full head after following too much AI work for too long, for example by keeping many sessions going side by side. It is not a state of its own, because it can happen in Calibrated Use as well as in Overuse. Someone can check everything well and still have more to follow than a head can hold. Rest and a smaller load usually help. If it goes on, it may lead to Burnout.
+[Overload](Overview8.md#overload-a-warning-sign) is a full head after following too much AI work for too long, for example by keeping many sessions going side by side. It is not a state of its own, because it can happen in Calibrated Use as well as in Overuse. Someone can check everything well and still have more to follow than a head can hold. Rest and a smaller load usually help. If it goes on, it may lead to Burnout.
 
 ## Three ways out
 
 People can also stop. None of these ways out is a failure, and none has to be final.
 
-**Burnout.** *"I don't want to look at any of it any more."* A person with burnout is exhausted, feels distant from the job and gets less done, after work stress that lasted too long. A hobby can run dry in a similar way. Someone who recognises this should involve a doctor and not only a manager.
+**Burnout.** *"I don't want to look at any of it any more."* A person with [burnout](Overview8.md#burnout) is exhausted, feels distant from the job and gets less done, after work stress that lasted too long. A hobby can run dry in a similar way. Someone who recognises this should involve a doctor and not only a manager.
 
-**Displacement.** *"There isn't a version of this job left for me."* A person can conclude, with evidence, that their paid work no longer has a viable place. That is different from the fear of losing it. The way forward is usually a new field.
+**Displacement.** *"There isn't a version of this job left for me."* A person can conclude, with evidence, that their paid work [no longer has a viable place](Overview8.md#displacement). That is different from the fear of losing it. The way forward is usually a new field.
 
-**Disengagement.** *"I stopped bothering with it."* Some people use AI for a while and then stop. The tool let them down, the pressure was too much, or it simply did not help. Someone who stopped on principle belongs under Values Refusal.
+**Disengagement.** *"I stopped bothering with it."* Some people use AI for a while and [then stop](Overview8.md#disengagement). The tool let them down, the pressure was too much, or it simply did not help. Someone who stopped on principle belongs under Values Refusal.
 
 ## How the states connect
 
@@ -152,22 +169,22 @@ The diagram shows the most common moves, and [others are possible](Overview8.md#
 
 ## What makes a state a good place
 
-More AI is not better in this model. A person who uses little AI, or none, can be in a good place, and a person who uses a great deal can be in a bad one. Any state can be a good place to stay if it meets three conditions:
+More AI is not better in this model. A person who uses little AI, or none, can be in a good place, and a person who uses a great deal can be in a bad one. Any state can be a good place to stay if it meets [three conditions](Overview8.md#what-makes-a-state-a-good-place):
 
 - **Sustainable.** The person could go on like this for a year without harm to their health, skill or standards.
 - **Freely chosen.** The person could do it differently, without being punished and without being blocked.
 - **Worthwhile.** This way of doing things gives the person something they value, such as growth, meaning, enjoyment or better work. Only they can say what counts.
 
-AI can add to that. It can bring relief from dull work, make things possible that were out of reach, and be company in thinking something through. A gain and a loss can come from the same tool on the same day.
+AI can add to that. It can bring [relief from dull work](Overview8.md#what-people-gain), make things possible that were out of reach, and be company in thinking something through. A gain and a loss can come from the same tool on the same day.
 
 ## How to use the model
 
-**For yourself,** start with what you do, at work and in your free time, and what you would miss. Pick one activity and see which state sounds like you. If it is a good place by the three conditions above, nothing needs to change. If it is not, [What helps](WhatHelps8.md) has advice for each state.
+**For yourself,** start with what you do, [at work and in your free time](Overview8.md#work-and-hobbies), and what you would miss. Pick one activity and see which state sounds like you. If it is a good place by the three conditions above, nothing needs to change. If it is not, [What helps](WhatHelps8.md) has advice for each state.
 
 **With someone else,** offer the descriptions and let them choose. They know things you cannot see, and sometimes the honest answer is "not known yet".
 
 **For a team,** look at the conditions and not at the people. Workload, barriers, time to practise and the freedom to say no often matter as much as arguments. There are also [other uses](Uses8.md).
 
-Opinions about AI go out of date, because the tools change quickly. "I tried it and it was useless" may have been right two years ago. So always ask which tool someone means and when they last tried it.
+Opinions about AI go out of date, because [the tools change quickly](Overview8.md#when-the-tools-keep-changing). "I tried it and it was useless" may have been right two years ago. So always ask which tool someone means and when they last tried it.
 
 Do not use the model for [decisions about someone's job, pay or reputation](Warning8.md#do-not-use-it-against-people).

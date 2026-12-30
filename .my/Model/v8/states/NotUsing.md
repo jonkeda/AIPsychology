@@ -19,6 +19,7 @@ For some there is a small unease: everybody seems to be further along. For other
 **Not able to.** A barrier is in the way. That can be:
 
 - no tool or no licence
+- a tool that is not good enough for the job
 - no money, or a plan with too few credits
 - rules that forbid it, or rules nobody can explain
 - no time to learn and nobody to ask
