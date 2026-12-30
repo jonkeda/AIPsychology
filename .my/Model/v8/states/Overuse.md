@@ -22,7 +22,7 @@ Most people have more than one. The reason matters more than the amount, because
 
 **Fitting in.** *"Everyone here uses it for everything."* It feels like not wanting to be left behind. People can describe what the team does with AI, but not what it does for them. It helps when respected colleagues say openly that they do some things without it. Ask: "What would you do with it if nobody could see?"
 
-**Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted. Coaching the person will not help. It helps to stop counting.
+**Obligation.** *"They track whether we use it."* It feels like filling in a form. People use AI where it adds nothing, because the use is counted, and they stop looking at the result. Coaching the person will not help. It helps to stop counting.
 
 ## What you might hear
 
@@ -30,7 +30,7 @@ Most people have more than one. The reason matters more than the amount, because
 - **Anxiety:** "I run every message past it now, even the ones to my sister."
 - **Pressure to produce:** "No idea if anyone checked it, but it looks good and it has to go out."
 - **Fitting in:** "If you're not using it for everything, you're behind."
-- **Obligation:** "I let it write a summary nobody reads, because it counts."
+- **Obligation:** "It has to go through the tool, so it goes through the tool. I stopped looking at what comes out."
 - **Any reason:** "I couldn't tell you why it says that. It usually knows."
 
 **Listen for:** much about speed and amount, little about what was wrong or thrown away.
@@ -67,13 +67,13 @@ Someone who is excited may start to convince everyone else. If they cannot say w
 
 - **Calibrated Use:** the person can say how the work was checked and what they threw away. Ask: "What did it get wrong this week?"
 - **Open Evaluation:** the person is trying many things for a while, in order to form a view. Ask: "What have you decided not to use it for?"
-- **Going along:** the person would stop if nobody counted. Ask: "What would you do if nobody checked?"
+- **Going along:** the person would stop if nobody counted, and still knows whether the work is right. Once they stop checking, it is Overuse. Ask: "What would you do if nobody checked?"
 
 ## How people get here, and where it can lead
 
-People come from Calibrated Use when volume outruns judgement, or straight from a first encounter when use is compulsory. A new version can also start it, because old habits of checking no longer fit the new tool.
+People come from Calibrated Use when volume outruns judgement, or from Open Evaluation when the testing stops and the use goes on. When use is compulsory, that can happen within days. A new version can also start it, because old habits of checking no longer fit the new tool.
 
-It leads back to Calibrated Use when the reason falls away, or to Burnout when the cost gets too high. Running out of credits only pauses it.
+It leads back to Calibrated Use when the reason falls away and the person checks again, or to Burnout when the cost gets too high. Running out of credits only pauses it.
 
 ## What helps
 

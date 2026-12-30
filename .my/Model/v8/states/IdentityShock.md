@@ -49,7 +49,7 @@ A model cannot tell these apart from depression. A doctor can look into that.
 
 It often follows Guarded Evaluation, when a result can no longer be explained away. It can also strike someone who was at ease with AI, after a sudden jump in what the tools can do.
 
-Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes it leads straight to Calibrated Use, and sometimes to Displacement if the work really is disappearing.
+Most often it leads to Scope Boundary: the person finds the part that is still theirs. Sometimes the person starts to look at AI afresh, which is Open Evaluation, and sometimes it leads to Displacement if the work really is disappearing.
 
 Some people later describe a gain as well, such as a clearer idea of what they are good at. That is not a reason to rush anyone, and not everyone finds one.
 
@@ -68,7 +68,7 @@ Some people later describe a gain as well, such as a clearer idea of what they a
 
 - Say: "This is a lot. Which part of the work do you want to keep hold of?"
 - Do not say: "You'll always be needed", unless you can back it up.
-- Keep giving credit for their judgement, in front of others. In one survey, loss of status predicted a sense of threat and loss of skill did not [3].
+- Keep giving credit for their judgement, in front of others.
 - Slow down changes in the work that matters most to them.
 
 Before you use this page with someone else, read the [warnings](../Warning8.md). The numbers refer to the [source list](../Evidence8.md#sources).

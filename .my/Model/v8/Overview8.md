@@ -9,7 +9,7 @@ The model describes how people respond when AI enters their work or their hobbie
 1. **A state belongs to one activity, not to a whole person.** An activity is a part of someone's work or a hobby. Someone can happily use AI for reports at work and want nothing to do with it in the poems they write at home. The first question is always "which activity are we talking about?" Trust belongs to a tool as well: a person can rely on one AI tool and doubt another for the same activity.
 2. **Identity decides how heavy it gets.** AI that takes over an unimportant task is convenient. AI that takes over the thing a person is known for, or loves doing, can hurt, even when it works well. The same tool can also give someone an ability they never had.
 3. **People move in both directions.** Setbacks are normal, because the tools and the world around them keep changing. A person who has been through a state can enter it again.
-4. **Conditions move people more than arguments do.** Workload, freedom to choose and the chance to practise matter more than being told to change.
+4. **Conditions often matter as much as arguments.** Workload, freedom to choose and the chance to practise can count as much as being told to change.
 
 ## What "better" means here
 
@@ -139,6 +139,8 @@ AI is not only a threat. Three gains come up often:
 
 A gain and a loss can come from the same tool on the same day. Someone may enjoy the reach and miss the craft. Asking only about the loss gives half the picture.
 
+Relief can matter for health as well. In one survey of US workers, burnout was about 15% lower when AI took over repetitive tasks [10]. In another, software professionals who were more positive about AI also reported less burnout [61]. Both are links and not causes.
+
 Gains occur in any state, but they last best in Calibrated Use, where the person knows what the tool did and what they did themselves. Enjoying AI is not a sign of Overuse.
 
 ## When the tools keep changing
@@ -153,7 +155,9 @@ So three questions come before any state: **which activity, which tool, and when
 
 ## The eight states
 
-Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead.
+Each state also has [its own page](Model8.md#the-eight-states) with examples and advice. The states are patterns and not boxes. Some describe what a person does, some what they feel or want, and some how well they use AI. So someone can fit two at once, even for the same activity. The useful question is which one matters most right now.
+
+The states are described in the same order each time: how it sounds, what it is, how to recognise it, when it is fine and where it can lead.
 
 ### Not Using
 
@@ -166,7 +170,7 @@ The person has not used AI for this activity in any serious way. They may have o
 
 - **Recognise it by:** no real use, and no strong need to defend that. Ask about barriers before drawing conclusions.
 - **Fine when:** the person could use AI and has other priorities, or AI has little to offer in this work. Being blocked is not freely chosen, so it does not count as a good place yet.
-- **Leads to:** a first real encounter. That is an event, not a state: the first time AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. With low stakes and earlier experience they may go straight to Calibrated Use. When use is compulsory they may go straight to Overuse.
+- **Leads to:** a first real encounter. That is an event, not a state: the first time AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. With low stakes, Open Evaluation may take only an afternoon.
 
 Do not mistake Not Using for resistance. Nothing is being resisted.
 
@@ -188,7 +192,7 @@ The person is testing AI while protecting something. Failures count as proof. Su
 
 - **Recognise it by:** the pattern over several conversations. In one conversation it looks the same as well-founded doubt.
 - **Fine when:** the caution protects quality and the person is not under strain.
-- **Leads to:** Scope Boundary when part of the defence holds. Calibrated Use when the person's own tests change their view. Identity Shock when the evidence can no longer be explained away.
+- **Leads to:** Scope Boundary when part of the defence holds. Open Evaluation when good results start to count as well. Identity Shock when the evidence can no longer be explained away.
 
 ### Values Refusal
 
@@ -198,17 +202,17 @@ The person declines AI for reasons that do not depend on how well it works. Exam
 
 - **Recognise it by:** the objection also holds for work where the person has nothing to lose. If it only appears around their own craft, Guarded Evaluation or Scope Boundary may fit better. Two states can be true at once.
 - **Fine when:** it is the person's own choice and they can keep working without being punished. It can be a lasting, good outcome.
-- **Leads to:** often nowhere, and that is acceptable. It can lead to Calibrated Use if the concern is resolved, or to Guarded Evaluation if a threat to skill was underneath.
+- **Leads to:** often nowhere, and that is acceptable.
 
 ### Identity Shock
 
 > *"I spent fifteen years learning to do that."*
 
-AI does the thing the person's working life was built around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
+AI does the thing the person built their working life or their free time around, well enough to shake them. AI does not have to be better. It only has to come close enough that the years of practice seem to mean less.
 
 - **Recognise it by:** withdrawal, irritation, tiredness or compulsive testing. People rarely say "my identity is shaken" while it is happening.
 - **Fine when:** it passes. It is painful, common and not a weakness.
-- **Leads to:** Scope Boundary most often. Sometimes directly to Calibrated Use. To Displacement if there really is no viable work left.
+- **Leads to:** Scope Boundary most often. To Displacement if there really is no viable work left.
 
 If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough. Talk to a doctor or psychologist.
 
@@ -216,11 +220,11 @@ If low mood, poor sleep or withdrawal lasts for weeks, this model is not enough.
 
 > *"Fine for the first draft. Not for the parts that matter."*
 
-The person has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, on enjoyment or on principle.
+The person has drawn a line: AI here, not there. The line sits around what makes the work theirs. It can rest on skill, enjoyment, principle or standing.
 
 - **Recognise it by:** asking what they would do if a better model came out for the part they keep. Someone with a Scope Boundary usually answers at once. Someone in Calibrated Use says they would test it.
 - **Fine when:** the line works and the person can live with it. It can last a whole career.
-- **Leads to:** Calibrated Use if the person tests the line and chooses to move it. Displacement if the protected part disappears.
+- **Leads to:** often nowhere, because the line works. Displacement if the protected part disappears.
 
 ### Calibrated Use
 
@@ -232,9 +236,9 @@ Calibrated Use can mean using AI a lot or very little. Someone who tested it fai
 
 - **Recognise it by:** reasons. They can name specific ways the tool fails and what they do about it. They know what they read themselves and which checks they rely on for the rest. Smooth, ordinary use is not enough. If it is unclear how someone checks the output, or why they use AI at all, the honest answer is "not known yet".
 - **Fine when:** the use is freely chosen.
-- **Leads to:** Overuse when volume outruns judgement. Burnout when the checking becomes too much. Back to Guarded Evaluation or Identity Shock when tools or conditions change sharply.
+- **Leads to:** Overuse when volume outruns judgement. Burnout when too much checking or Overload goes on too long. Back to Open Evaluation when the tool changes.
 
-**Going along** looks like Calibrated Use but is not a state. The person does what is required, and their own view has not changed. To find the state underneath, ask: "What would you do if nobody checked?" The answer may point to Guarded Evaluation, Values Refusal or something else.
+**Going along** looks like Calibrated Use but is not a state. The person does what is required, and their own view has not changed. To find the state underneath, ask: "What would you do if nobody checked?" The answer may point to Guarded Evaluation, Values Refusal or something else. Someone who goes along still knows whether the work is right. When they stop checking as well, it becomes Overuse.
 
 ### Overuse
 
@@ -254,7 +258,7 @@ There is always something that keeps it going, and usually more than one thing:
 
 - **Recognise it by:** asking how a week without AI would feel. The answer often reveals the reason.
 - **Fine when:** it is a short phase of trying things out.
-- **Leads to:** Calibrated Use when the reason falls away. Burnout when the cost becomes too high.
+- **Leads to:** Calibrated Use when the reason falls away and the person checks again. Burnout when the cost becomes too high.
 
 Running out of credits often does not end Overuse. It pauses it. The pause is informative: relief, mild annoyance and real unease point to different reasons. Running out is not proof of Overuse either, because a small plan runs out under sensible use too.
 
@@ -288,7 +292,7 @@ The model does not define burnout itself. It follows the World Health Organizati
 
 The World Health Organization uses the word only for work. A hobby can run dry in a similar way: what used to give energy now only costs it. Putting it aside for a while is then a sensible choice. If the tiredness reaches the rest of life, the advice below applies just the same.
 
-Recovery usually leads back to Calibrated Use, often with a lower volume. Anyone who recognises this should involve a doctor, not only a manager.
+Recovery usually leads back through Open Evaluation, often with a lower volume. Anyone who recognises this should involve a doctor, not only a manager.
 
 ### Displacement
 
@@ -302,18 +306,32 @@ The person concludes, with evidence, that their work no longer has a viable plac
 
 > *"I stopped bothering with it."*
 
-The person used AI and stopped. That can be a sound conclusion: they tried it and it did not help. Two questions show what kind of stop it was. Each is answered as low, medium or high:
+The person used AI and stopped, for any reason except principle. Someone who stopped on principle belongs under Values Refusal. Stopping can be a sound conclusion: they tried it and it did not help. Two questions show what kind of stop it was. Each is answered as low, medium or high:
 
 - **Practical:** how badly did the tool let them down?
 - **Emotional:** how much did pressure, threat or exhaustion play a part?
 
-Disengagement can happen from any state. A person can return through Open Evaluation.
+Disengagement can happen from any state in which the person used AI. A person can return through Open Evaluation.
 
 Check for barriers first. Someone whose licence was withdrawn did not disengage. They were stopped, and may go straight back to their old state when access returns.
 
 ## How the states connect
 
-The diagram shows the moves the model expects most. Two groups of moves are left out to keep it readable. Any state can lead to Disengagement. Calibrated Use and Overuse can both fall back to Guarded Evaluation or Identity Shock.
+People can move directly from one state to another in many ways. The diagram shows the moves the model expects to be the most common. Three things stand out:
+
+- **Most people reach Calibrated Use through Open Evaluation.** Trust can only match what AI can do after a fair test. That test can be short, and people may hardly notice it.
+- **Nobody goes straight from Not Using to Overuse.** They pass through another state first, even if only briefly. Someone who has to use AI usually tries it out first, and then the use grows faster than the checking.
+- **Two states have no arrow to another state.** People often stay in Values Refusal or Scope Boundary, and both can be good places to stay.
+
+Other moves are possible but expected to be less common, so they are not in the diagram:
+
+- From Values Refusal to Open Evaluation, when the concern is resolved.
+- From Scope Boundary to Open Evaluation, when the person decides to test the line.
+- From Identity Shock to Open Evaluation, when the person starts to look at AI afresh.
+- From Calibrated Use to Identity Shock, after a sudden jump in what AI can do.
+- From Open Evaluation to Overuse, when the testing stops and the use goes on.
+
+Disengagement is left out as well.
 
 ```mermaid
 flowchart TD
@@ -321,29 +339,26 @@ flowchart TD
     FE --> OE[Open Evaluation]
     FE --> GE[Guarded Evaluation]
     FE --> VR[Values Refusal]
-    FE -.-> CU[Calibrated Use]
-    FE -.-> OU[Overuse]
-    OE --> CU
+    OE --> CU[Calibrated Use]
     OE --> GE
-    VR -.-> CU
-    VR -.-> GE
+    GE --> OE
     GE --> SB[Scope Boundary]
     GE --> IS[Identity Shock]
-    GE -.-> CU
     IS --> SB
-    IS -.-> CU
     IS -.-> SD[/Displacement/]
-    SB --> CU
     SB -.-> SD
-    CU --> OU
+    CU --> OE
+    CU --> OU[Overuse]
     OU --> CU
     CU -.-> BO[/Burnout/]
     OU --> BO
-    BO --> CU
+    BO --> OE
     SD -.-> NW((New field))
 ```
 
 Solid arrows are the moves the model expects to be common. Dotted arrows are expected to be less common. Slanted boxes are ways out.
+
+**Calibrated Use is not the finish.** Any state can be a good place to stay if it is sustainable, freely chosen and worthwhile.
 
 ### What sets off a setback ⚡
 

@@ -52,9 +52,9 @@ Motives are often mixed. Someone can be right about consent *and* afraid for the
 
 ## How people get here, and where it can lead
 
-Some people decide this before they ever try AI. Others use it for a while, learn more about how it is made, and stop.
+Some people decide this before they ever try AI. Others use it for a while, learn more about how it is made, and stop. Both belong here, because the reason is a principle. Someone who stopped for another reason belongs under Disengagement.
 
-Often it leads nowhere else, and that is acceptable. It can lead to Calibrated Use if the concern is resolved, for example by a tool with clear consent. It can lead to Guarded Evaluation if a threat to skill was underneath.
+Often it leads nowhere else, and that is acceptable. It can lead to Open Evaluation if the concern is resolved, for example by a tool with clear consent.
 
 ## What people gain, and give up
 

@@ -42,7 +42,7 @@ From people who aren't able to:
 
 **Listen for:** no story about a result, good or bad.
 
-**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement, and the conclusion may be out of date.
+**Sounds like it, but isn't:** "I tried it once and it was rubbish." That is Disengagement. Someone who tried AI and drew a conclusion has left Not Using, however short the try was. The conclusion may be out of date.
 
 ## Example cases
 
@@ -65,7 +65,9 @@ From people who aren't able to:
 
 Everyone starts here for every activity. Someone can use AI every day for one task and be in Not Using for another.
 
-What ends it is a first real encounter: the moment AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. If the work matters little to them, they may go straight to Calibrated Use.
+What ends it is a first real encounter: the moment AI does something in the person's own field that they have to take seriously. From there people usually go to Open Evaluation, Guarded Evaluation or Values Refusal. If the work matters little to them, Open Evaluation may take only an afternoon.
+
+Nobody goes from here straight to Overuse. Someone who suddenly has to use AI tries it out first, even if only briefly.
 
 Many people never leave, and that can be fine. A piano tuner may have nothing to gain.
 

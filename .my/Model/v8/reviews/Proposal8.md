@@ -1,10 +1,10 @@
 # Proposed Reviews — Version 8
 
-This page proposes eight reviews of [the model](../Model8.md). Each one asks a different question, because one reviewer looking for everything tends to find the easy things. None of them has been done yet.
+This page proposes eight reviews of [the model](../Model8.md). Each one asks a different question, because one reviewer looking for everything tends to find the easy things. Reviews 1, 2 and 3 have been done: [consistency](001-consistency.md), [sources](002-sources.md) and [opponent](003-opponent.md). The others have not been started.
 
-Start with reviews 1, 2 and 3. AI can prepare them now, and they catch mistakes that would waste the time of the people needed for the others.
+Reviews 1, 2 and 3 come first. AI can prepare them, and they catch mistakes that would waste the time of the people needed for the others.
 
-## Reviews AI can prepare now
+## Reviews AI can prepare
 
 An AI helped to write the model, so an AI reviewer may share its blind spots. These three reviews can find mistakes. They cannot show that the model is right.
 
@@ -66,8 +66,8 @@ The [first test](../tests/Results8.md) used AI readers only. The descriptions of
 
 This is the most important question, and it takes the longest.
 
-- **Who:** about five people who use the model for themselves, and later one or two managers.
-- **How:** they use it once. A month later, ask whether they went back to it, whether they decided something differently, and whether it did any harm.
+- **Who:** about ten people who use the model for themselves, and later one or two managers.
+- **How:** half of them get the full model, and the other half only the five general rules and the part on barriers. They use it once. A month later, ask whether they went back to it, whether they decided something differently, and whether it did any harm.
 - **Result:** what was used and what was ignored. If nobody did anything with it, better wording will not solve that.
 
 ## Suggested order
