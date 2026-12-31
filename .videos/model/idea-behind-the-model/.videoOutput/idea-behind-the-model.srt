@@ -1,0 +1,144 @@
+1
+00:00:00,500 --> 00:00:02,652
+This is the AI Adaptation Model.
+
+2
+00:00:02,652 --> 00:00:07,546
+It describes how people respond when AI enters their work, or their hobby.
+
+3
+00:00:07,546 --> 00:00:11,330
+It is a set of well-grounded guesses, not a tested theory.
+
+4
+00:00:12,430 --> 00:00:19,028
+Take a programmer. At work, AI writes all the code. On Sunday, the same person
+
+5
+00:00:19,028 --> 00:00:25,460
+paints, without any AI. AI can make a painting in seconds. So why not use it?
+
+6
+00:00:26,560 --> 00:00:31,957
+People often ask: can I trust AI? At work, this programmer does.
+
+7
+00:00:31,957 --> 00:00:34,448
+That trust grew step by step:
+
+8
+00:00:34,448 --> 00:00:40,510
+small tasks first, then bigger ones, and a step back after a bad mistake.
+
+9
+00:00:42,014 --> 00:00:46,390
+But there is a second question: what does AI mean for me?
+
+10
+00:00:46,390 --> 00:00:52,201
+On Sunday, the painting itself is the fun. A better AI does not change that.
+
+11
+00:00:52,201 --> 00:00:58,314
+Whether people trust AI, and what AI means for them, are two different questions.
+
+12
+00:00:59,414 --> 00:01:03,126
+What AI means for people depends on what is at stake.
+
+13
+00:01:03,126 --> 00:01:06,151
+The painting is part of who this person is.
+
+14
+00:01:06,151 --> 00:01:10,964
+The code just needs to work. The model calls this the identity stakes.
+
+15
+00:01:12,364 --> 00:01:18,557
+There is also the delegation level: how much people hand over. That can be a
+
+16
+00:01:18,557 --> 00:01:25,314
+summary, or a whole job. Then they answer for something they did not see being made.
+
+17
+00:01:26,414 --> 00:01:31,579
+What AI makes has to be checked, and that can become a job of its own.
+
+18
+00:01:31,579 --> 00:01:37,109
+That is the verification burden. And sometimes people would like to use AI,
+
+19
+00:01:37,109 --> 00:01:42,784
+but something stands in their way, such as rules or money. Those are barriers.
+
+20
+00:01:44,629 --> 00:01:47,718
+The place where people are is called a state.
+
+21
+00:01:47,718 --> 00:01:52,150
+It belongs to one activity, so the programmer can be in one state
+
+22
+00:01:52,150 --> 00:01:56,918
+at work and in another while painting. And the states are not a ladder.
+
+23
+00:01:58,018 --> 00:02:03,930
+There are eight. "I spent fifteen years learning to do that." That is Identity
+
+24
+00:02:03,930 --> 00:02:10,067
+Shock. "It's good for this and useless for that, and I know which is which." That
+
+25
+00:02:10,067 --> 00:02:15,978
+is Calibrated Use. "I just run everything through it now." That can be Overuse.
+
+26
+00:02:17,879 --> 00:02:21,173
+Too much, for too long, can end in burnout.
+
+27
+00:02:21,173 --> 00:02:25,889
+Then it is time to talk to a doctor, and not only to a manager.
+
+28
+00:02:26,989 --> 00:02:32,390
+More AI is not always better. People are in a good place when they can keep it up,
+
+29
+00:02:32,390 --> 00:02:37,009
+when they chose it freely, and when it gives them something they value.
+
+30
+00:02:38,143 --> 00:02:42,521
+People can use the model to see where they are. Take one activity,
+
+31
+00:02:42,521 --> 00:02:47,944
+and see which state sounds familiar. Coaches and managers can use it to understand
+
+32
+00:02:47,944 --> 00:02:52,976
+people better. Show the states, ask what they recognise, and offer help they
+
+33
+00:02:52,976 --> 00:02:58,333
+can refuse. It can also be a basis for courses, and for help from an AI assistant.
+
+34
+00:02:59,433 --> 00:03:03,250
+So there are two questions. Can I trust AI? And:
+
+35
+00:03:03,250 --> 00:03:07,923
+what does AI mean for me? The answers can be very different.
+
+36
+00:03:09,023 --> 00:03:13,183
+Talk about it with others, and tell the author on GitHub what fits.
+

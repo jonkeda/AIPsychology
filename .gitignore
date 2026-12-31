@@ -1,0 +1,5 @@
+# What a video script makes is committed, in Git LFS, except its draft and its slides' pages (bruinet video lfs).
+**/.videoOutput/**/*.draft.*
+**/.videoOutput/**/*.draft.frames/
+!**/.videoOutput/**/*.scenes/
+**/.videoOutput/**/slide.html
