@@ -4,11 +4,11 @@
 | --- | --- |
 | Length | 3:30: 468 words, counted by a script, of about 483 |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 6 |
+| State | accepted |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 
-## 1. What it is (0:30)
+## What it is (0:30)
 
 ### 1. The model (10 s, 19 of 23 words)
 
@@ -31,7 +31,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > Take a programmer. At work, AI writes all the code. On Sunday, the same person paints, without any AI. AI can make a painting in seconds. So why not use it?
 
-## 2. Two questions (0:30)
+## Two questions (0:30)
 
 ### 4. Can I trust AI? (14 s, 32 of 32 words)
 
@@ -47,7 +47,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > But there is a second question: what does AI mean for me? On Sunday, the painting itself is the fun. A better AI does not change that. Whether people trust AI, and what AI means for them, are two different questions.
 
-## 3. What lies behind it (0:50)
+## What lies behind it (0:50)
 
 ### 6. Identity stakes (15 s, 33 of 34 words)
 
@@ -70,7 +70,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > What AI makes has to be checked, and that can become a job of its own. That is the verification burden. And sometimes people would like to use AI, but something stands in their way, such as rules or money. Those are barriers.
 
-## 4. Where people are (0:45)
+## Where people are (0:45)
 
 ### 9. A state (15 s, 36 of 34 words)
 
@@ -93,7 +93,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > Too much, for too long, can end in burnout. Then it is time to talk to a doctor, and not only to a manager.
 
-## 5. A good place (0:15)
+## A good place (0:15)
 
 ### 12. A good place (15 s, 31 of 34 words)
 
@@ -102,7 +102,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > More AI is not always better. People are in a good place when they can keep it up, when they chose it freely, and when it gives them something they value.
 
-## 6. What it can be used for (0:25)
+## What it can be used for (0:25)
 
 ### 13. For people themselves (9 s, 19 of 21 words)
 
@@ -125,7 +125,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > It can also be a basis for courses, and for help from an AI assistant.
 
-## 7. In short (0:15)
+## In short (0:15)
 
 ### 16. The two questions (9 s, 22 of 21 words)
 

@@ -14,9 +14,9 @@
 | App | none: slides only |
 | Voice | English; which voice is chosen when the video is made |
 | Left out | a tour of all eight states, the five delegation levels, people moving between states, Overload, Displacement and Disengagement: they are in [the video on the whole model](../whole-model/010-Brief.md) |
-| State | draft 6 |
+| State | accepted |
 
-The choices behind this brief are in [005-Choices](005-Choices.md). The source is version 8 of the model: [Model8](../../../.my/Model/v8/Model8.md), and [the warnings](../../../.my/Model/v8/Warning8.md) for what must not be said. The diagram is [states.png](../../../.my/Model/v8/images/states.png). It is used as it is, with Burnout in it.
+The choices behind this brief are in [005-Choices](005-Choices.md). The source is version 8 of the model: [Model8](../../../.my/Model/v8/Model8.md), and [the warnings](../../../.my/Model/v8/Warning8.md) for what must not be said. The diagram is [states.png](../../../.my/Model/v8/images/states.png), drawn wider for the video, with Burnout in it.
 
 ## The story
 
