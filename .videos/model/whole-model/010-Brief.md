@@ -26,7 +26,7 @@ Two possible lines, of which one stays. A is recommended.
 
 ## The acts
 
-Written on line A and the recommended answers below. About 965 words. One example runs through it: a novelist, with an invoice and a chapter to write. The first video uses the same example in short; this one follows it through every part, and goes past all eight states.
+Written on line A and the recommended answers below. About 965 words. One example runs through it: a novelist, with an invoice and a chapter to write. The first video follows a programmer; this one goes deeper, and past all eight states.
 
 | Act | Time | Points |
 | --- | --- | --- |

@@ -2,132 +2,141 @@
 
 | Field | Value |
 | --- | --- |
-| Length | 3:00: 392 words, counted by a script, of about 414 |
+| Length | 3:30: 469 words, counted by a script, of about 483 |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 4 |
+| State | draft 5 |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 
-## 1. What it is (0:28)
+## 1. What it is (0:30)
 
-### 1. The model (9 s, 19 of 21 words)
+### 1. The model (10 s, 19 of 23 words)
 
 - **Says:** name the model and say what it is, in the first words.
 - **How:** calm; slower on the name.
 
 > This is the AI Adaptation Model. It describes how people respond when AI enters their work, or their hobby.
 
-### 2. The novelist (14 s, 30 of 32 words)
-
-- **Says:** the same tool can help and hurt the same person.
-- **How:** light at the invoice; slower at the chapter.
-
-> Take a novelist. AI writes an invoice, and that is convenient. Then AI writes a good chapter, and that can hurt. It is the same tool, and the same person.
-
-### 3. Guesses (5 s, 12 of 12 words)
+### 2. Guesses (5 s, 11 of 12 words)
 
 - **Says:** honest about what it is, early.
 - **How:** plain, no apology.
 
-> The model is a set of well-grounded guesses, not a tested theory.
+> It is a set of well-grounded guesses, not a tested theory.
 
-## 2. The idea behind it (0:51)
+### 3. The programmer (15 s, 33 of 34 words)
 
-### 4. Two questions (17 s, 37 of 39 words)
+- **Says:** the example, and the question that carries the video.
+- **How:** light; a real question at the end, then a pause.
 
-- **Says:** the second question is the one people miss.
-- **How:** weight on "mean for me".
+> Take a programmer. At work, AI writes all the code. On Sunday, the same programmer writes every line by hand. The AI is just as good on Sunday. So why not use it?
 
-> Behind it are two questions. Can I trust AI? And: what does AI mean for me? People often talk about the first, while the second is what bothers them. A better tool does not answer that one.
+## 2. Two questions (0:30)
 
-### 5. What is at stake (12 s, 23 of 28 words)
+### 4. Can I trust AI? (14 s, 32 of 32 words)
 
-- **Says:** why the chapter hurts and the invoice does not.
-- **How:** a pause between the chapter and the invoice.
+- **Says:** the first question, and how trust grows.
+- **How:** even; a little slower on the question.
 
-> So it matters what is at stake. The chapter is part of who the novelist is. The invoice just needs to be done.
+> People often ask: can I trust AI? At work, this programmer does. That trust grew step by step: small tasks first, then bigger ones, and a step back after a bad mistake.
 
-### 6. Three more things (22 s, 43 of 51 words)
+### 5. What does AI mean for me? (16 s, 40 of 37 words)
 
-- **Says:** the other factors, in plain words.
-- **How:** a short pause before each of the three.
+- **Says:** the second question, and the one idea.
+- **How:** weight on "mean for me"; a pause before the last sentence.
 
-> Three more things make it lighter or heavier. How much you hand over: a summary, or the whole job. How much you have to check. And what stands in your way, such as rules, money, or an AI that is not good enough.
+> But there is a second question: what does AI mean for me? On Sunday, the making is the fun. A better AI does not change that. Whether people trust AI, and what AI means for them, are two different questions.
 
-## 3. Where you are (0:41)
+## 3. What lies behind it (0:50)
 
-### 7. A state (14 s, 35 of 32 words)
+### 6. Identity stakes (15 s, 33 of 34 words)
+
+- **Says:** why the same code matters on one day and not on the other.
+- **How:** a pause between Sunday and Monday.
+
+> What AI means for people depends on what is at stake. Sunday's code is part of who the programmer is. Monday's code just needs to work. The model calls this the identity stakes.
+
+### 7. Delegation level (15 s, 31 of 34 words)
+
+- **Says:** how much people hand over.
+- **How:** matter-of-fact; slower at the end.
+
+> There is also the delegation level: how much people hand over. That can be a summary, or a whole job. Then they answer for something they did not see being made.
+
+### 8. Checking and barriers (20 s, 43 of 46 words)
+
+- **Says:** the two other factors, a sentence each.
+- **How:** a clear pause between the two.
+
+> What AI makes has to be checked, and that can become a job of its own. That is the verification burden. And sometimes people would like to use AI, but something stands in their way, such as rules or money. Those are barriers.
+
+## 4. Where people are (0:45)
+
+### 9. A state (15 s, 36 of 34 words)
 
 - **Says:** a state is a place, not a label and not a level.
-- **How:** weight on "one thing you do".
+- **How:** weight on "one activity".
 
-> The place where you are, the model calls a state. There are eight, and they are not steps on a ladder. Each belongs to one thing you do, and not to you as a person.
+> The place where people are is called a state. It belongs to one activity, so the programmer can be in one state on Monday and in another on Sunday. And the states are not a ladder.
 
-### 8. Two examples (10 s, 23 of 23 words)
+### 10. Three examples (20 s, 44 of 46 words)
 
-- **Says:** two states anyone can recognise.
-- **How:** each as someone would say it; a pause between them.
+- **Says:** three states anyone can recognise.
+- **How:** each sentence as someone would say it; a pause after each name.
 
-> In one state, people say: "I spent fifteen years learning to do that." In another: "It's good for this and useless for that."
+> There are eight. "I spent fifteen years learning to do that." That is Identity Shock. "It's good for this and useless for that, and I know which is which." That is Calibrated Use. "I just run everything through it now." That can be Overuse.
 
-### 9. Too much (13 s, 30 of 30 words)
+### 11. Too much (10 s, 24 of 23 words)
 
 - **Says:** when it is too much, and where to go then.
-- **How:** serious from "too much"; a pause before "Then".
+- **How:** serious.
 
-> And in another: "I just run everything through it now." Too much, for too long, can end in burnout. Then talk to a doctor, and not only to your manager.
+> Too much, for too long, can end in burnout. Then it is time to talk to a doctor, and not only to a manager.
 
-### 10. People move (4 s, 8 of 9 words)
+## 5. A good place (0:15)
 
-- **Says:** a state is not for ever.
-- **How:** lighter.
-
-> People move between states, and sometimes back again.
-
-## 4. A good place (0:13)
-
-### 11. A good place (13 s, 29 of 30 words)
+### 12. A good place (15 s, 31 of 34 words)
 
 - **Says:** more AI is not the goal.
 - **How:** a short pause before each of the three.
 
-> More AI is not always better. A state is a good place when you can keep it up, you chose it freely, and it gives you something you value.
+> More AI is not always better. People are in a good place when they can keep it up, when they chose it freely, and when it gives them something they value.
 
-## 5. What it can be used for (0:30)
+## 6. What it can be used for (0:25)
 
-### 12. For yourself (8 s, 18 of 18 words)
+### 13. For people themselves (9 s, 19 of 21 words)
 
 - **Says:** the first use.
 - **How:** inviting.
 
-> What can you use it for? For yourself: pick one activity, and see which state sounds like you.
+> People can use the model to see where they are. Take one activity, and see which state sounds familiar.
 
-### 13. For coaches and managers (12 s, 25 of 28 words)
+### 14. For coaches and managers (10 s, 23 of 23 words)
 
 - **Says:** understand and offer, not decide.
 - **How:** weight on "ask".
 
-> For coaches and managers: understand what someone may be going through. Show them the states, ask what they recognise, and offer help they can refuse.
+> Coaches and managers can use it to understand people better. Show the states, ask what they recognise, and offer help they can refuse.
 
-### 14. Courses and skills (10 s, 21 of 23 words)
+### 15. Courses and skills (6 s, 15 of 14 words)
 
 - **Says:** what can be built on it.
 - **How:** lighter.
 
-> And it can be a basis for more: for courses, and for skills that teach an AI assistant to help people.
+> It can also be a basis for courses, and for help from an AI assistant.
 
-## 6. In short (0:17)
+## 7. In short (0:15)
 
-### 15. Summary (9 s, 21 of 21 words)
+### 16. The two questions (9 s, 22 of 21 words)
 
-- **Says:** the one idea.
+- **Says:** the one idea again.
 - **How:** slow and clear.
 
-> In short: the model helps you see where you are with AI, what is happening to you, and what could help.
+> So there are two questions. Can I trust AI? And: what does AI mean for me? The answers can be very different.
 
-### 16. Talk about it (8 s, 18 of 18 words)
+### 17. Talk about it (6 s, 13 of 14 words)
 
 - **Says:** the action.
 - **How:** warm; nothing after it.
 
-> So talk about it with your colleagues, and tell the author on GitHub what fits and what doesn't.
+> Talk about it with others, and tell the author on GitHub what fits.

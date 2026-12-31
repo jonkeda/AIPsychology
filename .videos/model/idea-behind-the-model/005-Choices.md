@@ -1,6 +1,6 @@
 # Choices: The idea behind the model
 
-What is ticked is Claude's proposal, and it adds up to 3:15. Move an `x` to change it, or answer in the chat with numbers and letters, such as "4b, 8c, 12 out". Everything you don't mention stays as proposed.
+What is ticked are the choices for this video, and they add up to 3:30. Move an `x` to change it, or answer in the chat with numbers and letters, such as "4b, 8c, 12 out". Everything you don't mention stays as it is.
 
 Pick one answer per question, unless it says "tick any". The seconds show what each answer costs.
 
@@ -16,8 +16,8 @@ Pick one answer per question, unless it says "tick any". The seconds show what e
 
 **2. What is the main message?**
 
-- [x] a. The model helps you see where you are with AI, what is happening to you, and what could help.
-- [ ] b. Whether you trust AI and what AI means for you are two different questions.
+- [ ] a. The model helps you see where you are with AI, what is happening to you, and what could help.
+- [x] b. Whether people trust AI and what AI means for them are two different questions.
 - [ ] c. More AI is not always better. A good place is sustainable, freely chosen and worthwhile.
 - [ ] d. How you respond to AI differs per activity, so look at one activity at a time.
 - [ ] e. In your own words:
@@ -31,8 +31,8 @@ Pick one answer per question, unless it says "tick any". The seconds show what e
 
 **4. Which example runs through it?** (15 s)
 
-- [x] a. A novelist. AI writes an invoice, which is convenient. Then it writes a good chapter, and that can hurt.
-- [ ] b. A programmer. At work AI writes everything. On Sunday they write every line by hand, because that is the fun.
+- [ ] a. A novelist. AI writes an invoice, which is convenient. Then it writes a good chapter, and that can hurt.
+- [x] b. A programmer. At work AI writes everything. On Sunday they write every line by hand, because that is the fun.
 - [ ] c. A hobby musician. AI makes the poster for a concert, which is convenient. Then it makes a good song.
 - [ ] d. A teacher. AI makes a quiz, which saves an evening. Then it writes the feedback on a pupil's essay.
 - [ ] e. Two people with the same tool and the same job. One enjoys it, and the other feels a loss.
@@ -63,8 +63,8 @@ Pick one answer per question, unless it says "tick any". The seconds show what e
 **8. The two questions: "Can I trust AI?" and "What does AI mean for me?"**
 
 - [ ] a. Only named (5 s)
-- [x] b. Named, with why people mix them up (15 s)
-- [ ] c. The same, and how trust grows with experience (30 s)
+- [ ] b. Named, with why people mix them up (15 s)
+- [x] c. The same, and how trust grows with experience (30 s)
 - [ ] d. Out
 
 **9. Identity stakes**
