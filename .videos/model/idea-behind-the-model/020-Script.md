@@ -2,9 +2,9 @@
 
 | Field | Value |
 | --- | --- |
-| Length | 3:30: 469 words, counted by a script, of about 483 |
+| Length | 3:30: 468 words, counted by a script, of about 483 |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 5 |
+| State | draft 6 |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 
@@ -24,12 +24,12 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > It is a set of well-grounded guesses, not a tested theory.
 
-### 3. The programmer (15 s, 33 of 34 words)
+### 3. The programmer (15 s, 31 of 34 words)
 
 - **Says:** the example, and the question that carries the video.
 - **How:** light; a real question at the end, then a pause.
 
-> Take a programmer. At work, AI writes all the code. On Sunday, the same programmer writes every line by hand. The AI is just as good on Sunday. So why not use it?
+> Take a programmer. At work, AI writes all the code. On Sunday, the same person paints, without any AI. AI can make a painting in seconds. So why not use it?
 
 ## 2. Two questions (0:30)
 
@@ -40,21 +40,21 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > People often ask: can I trust AI? At work, this programmer does. That trust grew step by step: small tasks first, then bigger ones, and a step back after a bad mistake.
 
-### 5. What does AI mean for me? (16 s, 40 of 37 words)
+### 5. What does AI mean for me? (16 s, 41 of 37 words)
 
 - **Says:** the second question, and the one idea.
 - **How:** weight on "mean for me"; a pause before the last sentence.
 
-> But there is a second question: what does AI mean for me? On Sunday, the making is the fun. A better AI does not change that. Whether people trust AI, and what AI means for them, are two different questions.
+> But there is a second question: what does AI mean for me? On Sunday, the painting itself is the fun. A better AI does not change that. Whether people trust AI, and what AI means for them, are two different questions.
 
 ## 3. What lies behind it (0:50)
 
 ### 6. Identity stakes (15 s, 33 of 34 words)
 
-- **Says:** why the same code matters on one day and not on the other.
-- **How:** a pause between Sunday and Monday.
+- **Says:** why the painting matters in another way than the code.
+- **How:** a pause between the painting and the code.
 
-> What AI means for people depends on what is at stake. Sunday's code is part of who the programmer is. Monday's code just needs to work. The model calls this the identity stakes.
+> What AI means for people depends on what is at stake. The painting is part of who this person is. The code just needs to work. The model calls this the identity stakes.
 
 ### 7. Delegation level (15 s, 31 of 34 words)
 
@@ -77,7 +77,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 - **Says:** a state is a place, not a label and not a level.
 - **How:** weight on "one activity".
 
-> The place where people are is called a state. It belongs to one activity, so the programmer can be in one state on Monday and in another on Sunday. And the states are not a ladder.
+> The place where people are is called a state. It belongs to one activity, so the programmer can be in one state at work and in another while painting. And the states are not a ladder.
 
 ### 10. Three examples (20 s, 44 of 46 words)
 

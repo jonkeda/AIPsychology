@@ -32,7 +32,7 @@ Pick one answer per question, unless it says "tick any". The seconds show what e
 **4. Which example runs through it?** (15 s)
 
 - [ ] a. A novelist. AI writes an invoice, which is convenient. Then it writes a good chapter, and that can hurt.
-- [x] b. A programmer. At work AI writes everything. On Sunday they write every line by hand, because that is the fun.
+- [x] b. A programmer. At work AI writes all the code. On Sunday they paint, without AI, because the painting itself is the fun.
 - [ ] c. A hobby musician. AI makes the poster for a concert, which is convenient. Then it makes a good song.
 - [ ] d. A teacher. AI makes a quiz, which saves an evening. Then it writes the feedback on a pupil's essay.
 - [ ] e. Two people with the same tool and the same job. One enjoys it, and the other feels a loss.
