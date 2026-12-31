@@ -24,7 +24,7 @@ People ask whether AI can be trusted, and at work a programmer trusts it with al
 
 ## The acts
 
-About 480 words. It is told layer by layer: a map builds up on screen, one part at a time. One example runs through it: a programmer, who uses AI at work and paints without it on Sunday. The voice speaks about "people" and "them".
+About 480 words. It is told layer by layer, one part at a time. One example runs through it: a programmer, who uses AI at work and paints without it on Sunday. The voice speaks about "people" and "them".
 
 | Act | Time | Points |
 | --- | --- | --- |

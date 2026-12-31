@@ -10,7 +10,6 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 
 - **The programmer.** At a screen of code and at an easel, from b on: the two questions (c, d), the balance (e), the states (h) and the end (m).
 - **Two colours.** Blue is trust and work. Coral is what AI means for people, and painting.
-- **The map.** The band under the drawing fills one layer at a time: two questions (c, d), what lies behind it (e, f, g), where people are (h, i, j) and a good place (k). From l on it is complete.
 - **The diagram of the states.** Four times the same drawing: with the programmer's two activities (h), three examples (i), Burnout (j) and the good places (n).
 
 ## Questions
@@ -169,7 +168,7 @@ None open. Decided by the author:
 
 | | |
 | --- | --- |
-| Seen | The code with the first question and the easel with the second, over the whole map |
+| Seen | The code with the first question and the easel with the second |
 | Heard | So there are two questions. Can I trust AI? And: what does AI mean for me? The answers can be very different. |
 | Made | Diagram, drawn |
 

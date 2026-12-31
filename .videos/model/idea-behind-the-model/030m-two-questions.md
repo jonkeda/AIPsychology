@@ -9,7 +9,7 @@ Shot m of 14 · [All shots](./030-Storyboard.md) · [Previous: l. What it can be
 | --- | --- |
 | Act | In short (0:15), beat 16 |
 | Seconds | 10 (about, from its words) |
-| Seen | The code with the first question and the easel with the second, over the whole map |
+| Seen | The code with the first question and the easel with the second |
 | Heard | So there are two questions. Can I trust AI? And: what does AI mean for me? The answers can be very different. |
 | Made | Diagram, drawn |
 
