@@ -4,7 +4,7 @@
 | --- | --- |
 | Length | 6:55: 961 words, counted by a script, at 2.3 words a second |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 1 |
+| State | accepted |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 

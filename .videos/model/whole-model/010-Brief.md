@@ -14,7 +14,7 @@
 | App | none: slides only |
 | Voice | gemini:Sulafat |
 | Left out | why "just show them that it works" fails, when each state is fine, advice per state, use with someone else or with a team, the evidence and its sources |
-| State | draft 2 |
+| State | accepted |
 
 The choices behind this brief are in [005-Choices](005-Choices.md). This is the second video. It goes deeper than the first, and it can be watched without it. The source is version 8 of the model: [Model8](../../../.my/Model/v8/Model8.md), with detail from [Overview8](../../../.my/Model/v8/Overview8.md), and [the warnings](../../../.my/Model/v8/Warning8.md) for what must not be said.
 
