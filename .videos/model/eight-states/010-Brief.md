@@ -28,11 +28,11 @@ About 410 words.
 
 | Act | Time | Points |
 | --- | --- | --- |
-| 1. What it is | 0:25 | a model of how people respond when AI enters their work or hobby · same tool, very different experiences · often hard to put into words |
+| 1. What it is | 0:28 | a model of how people respond when AI enters their work or hobby · same tool, very different experiences · often hard to put into words · well-grounded guesses, not a tested theory |
 | 2. Where you are | 1:20 | eight states, one typical sentence each · Not Using · Open and Guarded Evaluation · Values Refusal · Identity Shock · Scope Boundary · Calibrated Use · Overuse, which can end in Burnout: talk to a doctor · a state belongs to one activity |
 | 3. What is happening to you | 0:25 | "Can I trust AI?" and "What does AI mean for me?" · more AI is not always better · a good place: sustainable, freely chosen, worthwhile |
 | 4. What it can be used for | 0:30 | for yourself: see where you are · for coaches and managers: understand people better, ask, and offer help they may refuse · as a basis for courses, and for skills that let an AI assistant help people |
-| 5. In short | 0:20 | well-grounded guesses, not a tested theory · where you are, what is happening, what could help · talk about it, and tell the author what fits |
+| 5. In short | 0:17 | where you are, what is happening, what could help · talk about it, and tell the author what fits |
 
 ## Must not be said
 
