@@ -2,34 +2,34 @@
 
 | Field | Value |
 | --- | --- |
-| Length | 3:00: 403 words, counted by a script, of about 414 |
+| Length | 3:00: 405 words, counted by a script, of about 414 |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 2 |
+| State | draft 3 |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 
 ## 1. What it is (0:28)
 
-### 1. Same tool, two people (9 s, 19 of 21 words)
+### 1. The model (9 s, 19 of 21 words)
 
-- **Says:** catch the viewer with something they know.
-- **How:** calm; a short pause between the two people.
+- **Says:** name the model and say what it is, in the first words.
+- **How:** calm; slower on the name.
 
-> Two people get the same AI tool, for the same job. One enjoys it. The other feels a loss.
+> This is the AI Adaptation Model. It describes how people respond when AI enters their work, or their hobby.
 
-### 2. The model (14 s, 30 of 32 words)
+### 2. Same tool, two people (14 s, 31 of 32 words)
 
-- **Says:** say what the model is and why it is useful.
-- **How:** slower on the name.
+- **Says:** why it is useful, with something the viewer knows.
+- **How:** a short pause between the two people.
 
-> The AI Adaptation Model describes how people respond when AI enters their work, or their hobby. It gives words to something that is often hard to explain, even to yourself.
+> Two people get the same AI tool, for the same job. One enjoys it. The other feels a loss. It is hard to explain why. The model gives words to it.
 
-### 3. Guesses (5 s, 11 of 12 words)
+### 3. Guesses (5 s, 12 of 12 words)
 
 - **Says:** honest about what it is, early.
 - **How:** plain, no apology.
 
-> It is a set of well-grounded guesses, not a tested theory.
+> The model is a set of well-grounded guesses, not a tested theory.
 
 ## 2. Where you are (1:20)
 
