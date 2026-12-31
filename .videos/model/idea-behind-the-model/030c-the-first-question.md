@@ -9,7 +9,7 @@ Shot c of 14 · [All shots](./030-Storyboard.md) · [Previous: b. A programmer w
 | --- | --- |
 | Act | Two questions (0:30), beat 4 |
 | Seconds | 14 (about, from its words) |
-| Seen | Trust as stairs: small tasks, bigger ones, a step back after a mistake, and then higher |
+| Seen | The programmer at work, and trust as stairs: small tasks, bigger ones, a step back after a mistake, and then higher |
 | Heard | People often ask: can I trust AI? At work, this programmer does. That trust grew step by step: small tasks first, then bigger ones, and a step back after a bad mistake. |
 | Made | Diagram, drawn |
 
@@ -18,4 +18,4 @@ Shot c of 14 · [All shots](./030-Storyboard.md) · [Previous: b. A programmer w
 | Field | Value |
 | --- | --- |
 | Image | pictures/trust.svg |
-| Build | question "can I trust AI", small "small tasks", bigger "bigger ones", back "step back", on "bad mistake" |
+| Build | question "can I trust AI", work "At work", small "small tasks", bigger "bigger ones", back "step back", on "bad mistake" |

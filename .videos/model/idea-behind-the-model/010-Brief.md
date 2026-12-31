@@ -12,7 +12,7 @@
 | Ends on | the diagram of the states, all eight by name, with several marked as a good place |
 | Product | The AI Adaptation Model |
 | App | none: slides only |
-| Voice | English; which voice is chosen when the video is made |
+| Voice | gemini:Sulafat |
 | Left out | a tour of all eight states, the five delegation levels, people moving between states, Overload, Displacement and Disengagement: they are in [the video on the whole model](../whole-model/010-Brief.md) |
 | State | accepted |
 

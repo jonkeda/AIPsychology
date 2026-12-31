@@ -102,6 +102,7 @@ xs, hs = (190, 450, 710, 970, 1230), (90, 190, 290, 190, 380)
 stairs = [r(x, 530 - h, 240, h, PANEL if n != 3 else "#fbe1da", BLUE if n != 3 else CORAL, 5, 8) for n, (x, h) in enumerate(zip(xs, hs))]
 save("trust",
      g("question", bubble(20, 10, 560, 100, BLUE, ["Can I trust AI?"], 120, 46)),
+     g("work", person(720, 165, 130), screen(810, 20, 230, 150)),
      g("small", stairs[0], t(310, 495, "small tasks", 32, INK, 600)),
      g("bigger", stairs[1], stairs[2], t(570, 495, "bigger tasks", 32, INK, 600), t(830, 495, "bigger still", 32, INK, 600)),
      g("back", stairs[3], t(1090, 440, "a step back", 32, CORAL, 700), t(1090, 484, "after a mistake", 30, CORAL)),
@@ -196,8 +197,8 @@ states("end", now=9, mark=g("good", *[f'<circle cx="{S[k][0] + W - 8}" cy="{S[k]
                          f'<circle cx="1080" cy="70" r="30" fill="{GOOD}"/>', i("heart", 1062, 52, 36, "#ffffff"), t(1125, 81, "can be a good place", 34, GOOD, 700, "start")))
 
 
-def three(name, now, items):
-    out = []
+def three(name, now, items, *more):
+    out = list(more)
     for n, (id_, icon, c, lines) in enumerate(items):
         x = 280 + n * 520
         out.append(g(id_, f'<circle cx="{x}" cy="190" r="130" fill="{c}"/>', i(icon, x - 70, 120, 140, "#ffffff"),
@@ -207,7 +208,8 @@ def three(name, now, items):
 
 three("goodplace", 3, [("sustainable", "repeat", BLUE, ["Sustainable", "they can keep it up"]),
                        ("chosen", "signpost", BLUE, ["Freely chosen", "it was their own choice"]),
-                       ("worthwhile", "heart", CORAL, ["Worthwhile", "it gives them something"])])
+                       ("worthwhile", "heart", CORAL, ["Worthwhile", "it gives them something"])],
+      g("more", tag(480, 490, 640, "More AI is not always better", INK)))
 three("uses", 9, [("self", "user", BLUE, ["For people themselves", "one activity, one state"]),
                   ("helpers", "users", BLUE, ["Coaches, managers", "ask, and offer help"]),
                   ("courses", "graduation-cap", CORAL, ["Courses, AI help", "built on the model"])])

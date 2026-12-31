@@ -9,7 +9,7 @@ Shot k of 14 · [All shots](./030-Storyboard.md) · [Previous: j. Too much, for 
 | --- | --- |
 | Act | A good place (0:15), beat 12 |
 | Seconds | 14 (about, from its words) |
-| Seen | Three signs: sustainable, freely chosen, worthwhile |
+| Seen | More AI is not always better; then three signs: sustainable, freely chosen, worthwhile |
 | Heard | More AI is not always better. People are in a good place when they can keep it up, when they chose it freely, and when it gives them something they value. |
 | Made | Diagram, drawn |
 
@@ -18,4 +18,4 @@ Shot k of 14 · [All shots](./030-Storyboard.md) · [Previous: j. Too much, for 
 | Field | Value |
 | --- | --- |
 | Image | pictures/goodplace.svg |
-| Build | sustainable "keep it up", chosen "chose it freely", worthwhile "something they value" |
+| Build | more "More AI", sustainable "keep it up", chosen "chose it freely", worthwhile "something they value" |

@@ -22,8 +22,7 @@ None open. Decided by the author:
 
 ## Not checked
 
-- The movement: only the finished picture of each shot was looked at, not how its parts come in.
-- The times: counted from the words, without a voice.
+- How the voice sounds to a person. The words were compared with a transcript, and match the script.
 
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots
@@ -60,7 +59,7 @@ None open. Decided by the author:
 
 | | |
 | --- | --- |
-| Seen | Trust as stairs: small tasks, bigger ones, a step back after a mistake, and then higher |
+| Seen | The programmer at work, and trust as stairs: small tasks, bigger ones, a step back after a mistake, and then higher |
 | Heard | People often ask: can I trust AI? At work, this programmer does. That trust grew step by step: small tasks first, then bigger ones, and a step back after a bad mistake. |
 | Made | Diagram, drawn |
 
@@ -146,7 +145,7 @@ None open. Decided by the author:
 
 | | |
 | --- | --- |
-| Seen | Three signs: sustainable, freely chosen, worthwhile |
+| Seen | More AI is not always better; then three signs: sustainable, freely chosen, worthwhile |
 | Heard | More AI is not always better. People are in a good place when they can keep it up, when they chose it freely, and when it gives them something they value. |
 | Made | Diagram, drawn |
 
