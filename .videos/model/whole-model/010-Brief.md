@@ -10,12 +10,12 @@
 | Length | 7:00 |
 | Checks | to be asked (question 4) |
 | Ends on | the map of the whole model from act 1, now with every part filled in |
-| Product | the same name as in [the first video](../eight-states/010-Brief.md) |
+| Product | the same name as in [the first video](../idea-behind-the-model/010-Brief.md) |
 | App | none: slides only |
 | Voice | to be asked; the first video's voice and language are the proposal |
 | State | draft 1 |
 
-This is the second video. It is made after [the model in eight states](../eight-states/010-Brief.md) and can be watched without it. The source is version 8 of the model: [Model8](../../../.my/Model/v8/Model8.md), with detail from [Overview8](../../../.my/Model/v8/Overview8.md), and [the warnings](../../../.my/Model/v8/Warning8.md) for what must not be said.
+This is the second video. It is made after [the idea behind the model](../idea-behind-the-model/010-Brief.md) and can be watched without it. The source is version 8 of the model: [Model8](../../../.my/Model/v8/Model8.md), with detail from [Overview8](../../../.my/Model/v8/Overview8.md), and [the warnings](../../../.my/Model/v8/Warning8.md) for what must not be said.
 
 ## The story
 
@@ -26,7 +26,7 @@ Two possible lines, of which one stays. A is recommended.
 
 ## The acts
 
-Written on line A and the recommended answers below. About 965 words. One example runs through it: a novelist, with an invoice and a chapter to write.
+Written on line A and the recommended answers below. About 965 words. One example runs through it: a novelist, with an invoice and a chapter to write. The first video uses the same example in short; this one follows it through every part, and goes past all eight states.
 
 | Act | Time | Points |
 | --- | --- | --- |
