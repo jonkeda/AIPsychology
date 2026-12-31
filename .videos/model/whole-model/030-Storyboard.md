@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| State | draft 2 |
+| State | accepted |
 
 What the viewer sees at each line of the words. A shot is written once, in the maker's file (`040.video.md`). The list below and the pages `030*-*.md` are written from it by `bruinet video shots`. The pictures are drawn by [draw.py](pictures/draw.py), with the shapes both videos share in [drawing.py](../drawing.py), and the colours are in [slides.css](slides.css).
 
@@ -15,15 +15,12 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 
 ## Questions
 
-1. In t, the same four states as in the first video are marked as good places: Not Using, Values Refusal, Scope Boundary and Calibrated Use. Proposal: yes.
-2. The last picture but one (zb) is the only one with the whole model on it, so it has many words. It is on screen for 10 seconds. Proposal: keep it, as people can pause there.
-
-3. New in this draft: za, with the four ideas for skills that Daan asked for. Is this the right set, in the right words?
+None open. The proposals were accepted: in t four states are marked as good places, zb keeps its many words, and za has the four ideas for skills.
 
 ## Not checked
 
-- The movement: only the finished picture of each shot was looked at.
-- The times: counted from the words, without a voice.
+- How the voice sounds to a person. The words were compared with a transcript, and match the script.
+- The pace: in five shots (g, s, v, x, za) the voice says 2.7 to 2.8 words a second, a little faster than the 2.6 that was planned.
 
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots

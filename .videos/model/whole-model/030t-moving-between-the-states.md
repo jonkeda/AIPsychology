@@ -18,4 +18,4 @@ Shot t of 29 · [All shots](./030-Storyboard.md) · [Previous: s. State 8 of 8](
 | Field | Value |
 | --- | --- |
 | Image | pictures/moves.svg |
-| Build | openlit "Open Evaluation", calibratedlit "Calibrated Use", shocklit "Identity Shock", scopelit "Scope Boundary", overuselit "Overuse", good "just as good" |
+| Build | openlit "Open Evaluation", calibratedlit "Calibrated Use", shocklit "Identity Shock", scopelit "Scope Boundary", overuselit "Overuse", good "not the finish" |

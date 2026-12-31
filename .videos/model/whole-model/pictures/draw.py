@@ -32,8 +32,8 @@ faces = [("smile", BLUE), ("circle-help", MUTED), ("frown", CORAL), ("heart", CO
 save("title", g("ai", ai(800, 200, 104)),
      g("people", *[person(x, 340, 130) + i(n, x - 30, 120, 60, c) for x, (n, c) in zip((130, 340, 550, 1050, 1260, 1470), faces)]),
      g("guesses", tag(390, 480, 820, "Well-grounded guesses, not a tested theory", INK)))
-save("programmer",
-     g("work", t(400, 50, "At work", 44, BLUE, 700), screen(290, 90, 400, 260), person(170, 390, 210), tag(385, 375, 210, "with AI")),
+save("programmer", person(170, 390, 210),
+     g("work", t(400, 50, "At work", 44, BLUE, 700), screen(290, 90, 400, 260), tag(385, 375, 210, "with AI")),
      g("line", p("M800 40 V430", LINE, 4)),
      g("sunday", t(1300, 50, "On Sunday", 44, CORAL, 700), easel(1150, 100, 300, 210), person(990, 390, 210)),
      g("without", tag(1170, 430, 260, "without AI", CORAL)),
@@ -73,7 +73,7 @@ save("stakes", g("name", tag(20, 10, 380, "Identity stakes", INK, 40)),
 steps = ["Information", "Execution", "Creation", "Partnership", "Objective"]
 sx, sh = [30 + n * 312 for n in range(5)], [90, 150, 210, 270, 330]
 save("delegation", g("name", tag(20, 10, 400, "Delegation level", INK, 40)),
-     g("levels", *[r(x, 570 - h, 296, h, PANEL, BLUE, 5, 8) + t(x + 148, 545, s, 34, INK, 700) for x, h, s in zip(sx, sh, steps)]),
+     *[r(x, 570 - h, 296, h, PANEL, BLUE, 5, 8) + t(x + 148, 545, s, 34, INK, 700) for x, h, s in zip(sx, sh, steps)],
      *[g(id_, r(sx[k], 570 - sh[k], 296, sh[k], BLUE, BLUE, 5, 8) + t(sx[k] + 148, 545, steps[k], 34, "#ffffff", 700)
          + lines(sx[k] + 148, 570 - sh[k] - 22 - 40 * (len(q) - 1), q, 31, BLUE, 700, "middle"))
        for id_, k, q in [("info", 0, ["“Look this up.”"]), ("draft", 2, ["“Make a draft.”"]), ("done", 4, ["“Get this done,", "and report back.”"])]],
@@ -145,6 +145,7 @@ save("waysout",
 three("goodplace", [("sustainable", "repeat", BLUE, ["Sustainable", "a year, without harm"]),
                     ("chosen", "signpost", BLUE, ["Freely chosen", "they could do it differently"]),
                     ("worthwhile", "heart", CORAL, ["Worthwhile", "it gives them something"])],
+      *[f'<circle cx="{280 + n * 520}" cy="190" r="127" fill="none" stroke="{LINE}" stroke-width="6"/>' for n in range(3)],
       g("most", tag(430, 490, 740, "Not simply the most AI", INK, 40)))
 three("gains", [("relief", "feather", BLUE, ["Relief", "from dull work"]), ("reach", "telescope", BLUE, ["New things", "become possible"]),
                 ("company", "messages-square", CORAL, ["Company", "in thinking"])])

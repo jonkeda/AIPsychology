@@ -18,4 +18,4 @@ Shot h of 29 · [All shots](./030-Storyboard.md) · [Previous: g. What is at sta
 | Field | Value |
 | --- | --- |
 | Image | pictures/delegation.svg |
-| Build | name "delegation level", levels "five levels", info "On the first", draft "In the middle", done "On the last", unseen "did not see" |
+| Build | name "delegation level", info "On the first", draft "In the middle", done "On the last", unseen "did not see" |

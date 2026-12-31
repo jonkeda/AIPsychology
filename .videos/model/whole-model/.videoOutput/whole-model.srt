@@ -1,0 +1,324 @@
+1
+00:00:00,500 --> 00:00:06,684
+The AI Adaptation Model describes how people respond to AI. This is the whole model,
+
+2
+00:00:06,684 --> 00:00:12,650
+one part at a time. It is a set of well-grounded guesses, and not a tested theory.
+
+3
+00:00:13,750 --> 00:00:20,665
+Take a programmer. At work, AI writes all the code, and that feels fine. On Sunday,
+
+4
+00:00:20,665 --> 00:00:27,251
+the same person paints, without any AI. One person, two very different answers.
+
+5
+00:00:27,251 --> 00:00:33,920
+So the model does not look at a whole person. It looks at one activity at a time.
+
+6
+00:00:35,019 --> 00:00:40,580
+The first question is: can I trust AI? Trust usually starts small.
+
+7
+00:00:40,580 --> 00:00:47,551
+People look at everything AI makes. When that goes well, they let go, step by step.
+
+8
+00:00:47,551 --> 00:00:51,120
+After a bad mistake, they take a step back.
+
+9
+00:00:52,623 --> 00:00:58,597
+Trust needs a good reason, such as a good record, or tests that catch mistakes.
+
+10
+00:00:58,597 --> 00:01:02,703
+The more is at stake, the better that reason should be.
+
+11
+00:01:03,804 --> 00:01:09,802
+The second question is: what does AI mean for me? More trust does not answer that.
+
+12
+00:01:09,802 --> 00:01:14,643
+People can trust AI completely, and still want to paint without it.
+
+13
+00:01:15,914 --> 00:01:19,974
+Four things help to explain why people respond so differently.
+
+14
+00:01:21,074 --> 00:01:23,706
+The first is called the identity stakes:
+
+15
+00:01:23,706 --> 00:01:28,391
+how much an activity is part of who someone is. The stakes are high when
+
+16
+00:01:28,391 --> 00:01:33,333
+a skill took years to learn, when others respect people for it, or when they
+
+17
+00:01:33,333 --> 00:01:38,018
+simply love doing it. For this programmer, the painting has high stakes,
+
+18
+00:01:38,018 --> 00:01:43,344
+and the code has low stakes. For another programmer, it can be the other way round.
+
+19
+00:01:44,817 --> 00:01:49,573
+The second is the delegation level: how much people hand over.
+
+20
+00:01:49,573 --> 00:01:55,915
+There are five levels. On the first, AI looks something up, and people do the rest.
+
+21
+00:01:55,915 --> 00:02:01,728
+In the middle, AI makes a draft, and people judge whether it is good enough.
+
+22
+00:02:01,728 --> 00:02:06,408
+On the last, people only say: get this done, and report back.
+
+23
+00:02:06,408 --> 00:02:12,447
+That is the biggest step. They answer for something they did not see being made.
+
+24
+00:02:13,547 --> 00:02:16,074
+The third is the verification burden.
+
+25
+00:02:16,074 --> 00:02:20,396
+What AI makes has to be checked, and that takes time and energy.
+
+26
+00:02:20,396 --> 00:02:26,048
+The trouble starts when more arrives than people can check. Then work gets approved,
+
+27
+00:02:26,048 --> 00:02:30,037
+and nobody knows how it was checked. That wears people down.
+
+28
+00:02:31,340 --> 00:02:37,453
+The fourth is barriers. There is no access, no money or no time. Rules forbid it,
+
+29
+00:02:37,453 --> 00:02:43,342
+others look down on it, or the AI is not good enough. From the outside, people
+
+30
+00:02:43,342 --> 00:02:49,380
+who are blocked look just like people who are not interested. So it helps to ask.
+
+31
+00:02:50,911 --> 00:02:56,699
+The model has eight states. A state belongs to one activity, and not to a whole
+
+32
+00:02:56,699 --> 00:03:02,341
+person. States are patterns and not boxes, and they are not steps on a ladder.
+
+33
+00:03:03,539 --> 00:03:09,228
+"I haven't really tried it." That is Not Using. It is not resistance.
+
+34
+00:03:09,228 --> 00:03:13,859
+People have other priorities, or a barrier is in the way.
+
+35
+00:03:14,959 --> 00:03:19,251
+"Let me see what it can do." That is Open Evaluation.
+
+36
+00:03:19,251 --> 00:03:22,589
+People test AI, and either answer is fine.
+
+37
+00:03:23,689 --> 00:03:29,459
+"It looks impressive until you check the details." That is Guarded Evaluation.
+
+38
+00:03:29,459 --> 00:03:34,279
+People test AI while they protect something, such as their skill.
+
+39
+00:03:34,279 --> 00:03:36,689
+Their criticism is often correct.
+
+40
+00:03:38,167 --> 00:03:43,549
+"I know what it can do. That isn't the point." That is Values Refusal.
+
+41
+00:03:43,549 --> 00:03:48,247
+People say no on principle, and a better tool changes nothing.
+
+42
+00:03:49,347 --> 00:03:55,062
+"I spent fifteen years learning to do that." That is Identity Shock.
+
+43
+00:03:55,062 --> 00:04:01,935
+AI comes close to what people are proud of, and all those years seem to mean less.
+
+44
+00:04:01,935 --> 00:04:05,247
+It is painful, and it is not a weakness.
+
+45
+00:04:06,347 --> 00:04:12,709
+"Fine for the first draft. Not for the parts that matter." That is a Scope Boundary.
+
+46
+00:04:12,709 --> 00:04:18,247
+People draw a line: AI here, and not there. That line can last a lifetime.
+
+47
+00:04:19,550 --> 00:04:22,727
+"It's good for this and useless for that,
+
+48
+00:04:22,727 --> 00:04:26,659
+and I know which is which." That is Calibrated Use.
+
+49
+00:04:26,659 --> 00:04:32,860
+It is a bit like driving a car. People are at ease, and they still watch the road.
+
+50
+00:04:33,960 --> 00:04:39,775
+"I just run everything through it now." That can be Overuse. Using AI a lot is not
+
+51
+00:04:39,775 --> 00:04:45,590
+the problem. The sign is that people can no longer say why the work can be trusted.
+
+52
+00:04:46,690 --> 00:04:52,565
+People move between the states. Open Evaluation can lead to Calibrated Use. Identity
+
+53
+00:04:52,565 --> 00:04:58,163
+Shock most often leads to a Scope Boundary. And people in Overuse can find their
+
+54
+00:04:58,163 --> 00:05:03,760
+way back. But Calibrated Use is not the finish. Other states can be just as good.
+
+55
+00:05:04,860 --> 00:05:10,241
+Sometimes it gets too much. A full head, after following too much AI work
+
+56
+00:05:10,241 --> 00:05:15,695
+for too long, is called Overload. It is a warning sign. It can happen even
+
+57
+00:05:15,695 --> 00:05:20,930
+when people check everything well. Rest and a smaller load usually help.
+
+58
+00:05:22,030 --> 00:05:25,043
+If it goes on, it may lead to Burnout.
+
+59
+00:05:25,043 --> 00:05:29,910
+Then it is time to talk to a doctor, and not only to a manager.
+
+60
+00:05:31,010 --> 00:05:33,191
+There are two other ways out.
+
+61
+00:05:33,191 --> 00:05:38,789
+In Displacement, people's paid work no longer has a place. In Disengagement,
+
+62
+00:05:38,789 --> 00:05:44,240
+people stop using AI. None of these is a failure, and none has to be final.
+
+63
+00:05:45,340 --> 00:05:49,658
+So what is a good place? Not simply the place with the most AI.
+
+64
+00:05:49,658 --> 00:05:54,515
+It is a place where people could stay for a year, without harm to their
+
+65
+00:05:54,515 --> 00:05:59,911
+health or their skills. They chose it freely, and could also do it differently.
+
+66
+00:05:59,911 --> 00:06:04,700
+And it gives them something they value. Only they can say what that is.
+
+67
+00:06:05,800 --> 00:06:09,470
+AI can take away dull work, make new things possible,
+
+68
+00:06:09,470 --> 00:06:12,460
+or be company in thinking something through.
+
+69
+00:06:13,560 --> 00:06:16,486
+People can use the model for themselves.
+
+70
+00:06:16,486 --> 00:06:20,482
+Take one activity, and see which state sounds familiar.
+
+71
+00:06:20,482 --> 00:06:23,765
+If it is a good place, nothing has to change.
+
+72
+00:06:23,765 --> 00:06:28,260
+It is not for decisions about someone's job, pay or reputation.
+
+73
+00:06:29,975 --> 00:06:35,060
+The model can also be a basis for skills: instructions for an AI assistant.
+
+74
+00:06:35,060 --> 00:06:39,207
+One skill can interview people, and say which states may fit.
+
+75
+00:06:39,207 --> 00:06:41,548
+One can suggest a small next step.
+
+76
+00:06:41,548 --> 00:06:46,432
+For managers, one can look for what makes AI work or not work in a team.
+
+77
+00:06:46,432 --> 00:06:52,051
+And one can help to prepare an open conversation. But a skill never tells a manager
+
+78
+00:06:52,051 --> 00:06:57,335
+which state a team member is in. These are first ideas, and not finished tools.
+
+79
+00:06:58,435 --> 00:07:01,581
+So, look at one activity at a time.
+
+80
+00:07:01,581 --> 00:07:06,385
+See what lies behind it. And ask if it is a good place.
+
+81
+00:07:07,749 --> 00:07:12,449
+Every state has its own page on GitHub. Read the one that sounds familiar.
+

@@ -18,4 +18,4 @@ Shot w of 29 · [All shots](./030-Storyboard.md) · [Previous: v. When it goes o
 | Field | Value |
 | --- | --- |
 | Image | pictures/waysout.svg |
-| Build | displacement "In Displacement", disengagement "In Disengagement", nofailure "a failure" |
+| Build | displacement "In Displacement", disengagement "In Disengagement", nofailure "None of these" |
