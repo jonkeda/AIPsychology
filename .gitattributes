@@ -1,0 +1,7 @@
+# What a video script makes, and every voice clip, kept in Git LFS (bruinet video lfs).
+**/.videoOutput/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+**/.videoOutput/**/*.webm filter=lfs diff=lfs merge=lfs -text
+**/.videoOutput/**/*.wav filter=lfs diff=lfs merge=lfs -text
+**/.videoOutput/**/*.png filter=lfs diff=lfs merge=lfs -text
+**/.videoOutput/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+**/speech/*.opus filter=lfs diff=lfs merge=lfs -text
