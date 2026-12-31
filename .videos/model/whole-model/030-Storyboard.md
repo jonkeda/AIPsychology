@@ -16,7 +16,7 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 ## Questions
 
 1. In t, the same four states as in the first video are marked as good places: Not Using, Values Refusal, Scope Boundary and Calibrated Use. Proposal: yes.
-2. The last picture but one (aa) is the only one with the whole model on it, so it has many words. It is on screen for 10 seconds. Proposal: keep it, as people can pause there.
+2. The last picture but one (za) is the only one with the whole model on it, so it has many words. It is on screen for 10 seconds. Proposal: keep it, as people can pause there.
 
 ## Not checked
 
