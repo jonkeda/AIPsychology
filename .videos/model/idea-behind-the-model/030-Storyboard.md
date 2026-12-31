@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| State | draft 1 |
+| State | accepted |
 
 What the viewer sees at each line of the words. A shot is written once, in the maker's file (`040.video.md`). The list below and the pages `030<letter>-*.md` are written from it by `bruinet video shots`. The pictures are drawn by [draw.py](pictures/draw.py), and the colours are in [slides.css](slides.css).
 
@@ -15,8 +15,10 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 
 ## Questions
 
-1. In h, the programmer's work stands at Calibrated Use and the painting at Not Using. Is that right? The voice does not name these states. Proposal: yes.
-2. In n, four states are marked "can be a good place": Not Using, Values Refusal, Scope Boundary and Calibrated Use. The model says any state can be one. Proposal: these four, as examples.
+None open. Decided by the author:
+
+- In h, the programmer's work stands at Calibrated Use and the painting at Not Using. The voice does not name these states.
+- In n, four states are marked "can be a good place", as examples: Not Using, Values Refusal, Scope Boundary and Calibrated Use.
 
 ## Not checked
 
