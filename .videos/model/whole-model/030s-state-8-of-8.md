@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # s. State 8 of 8
 
-Shot s of 28 · [All shots](./030-Storyboard.md) · [Previous: r. State 7 of 8](./030r-state-7-of-8.md) · [Next: t. Moving between the states](./030t-moving-between-the-states.md)
+Shot s of 29 · [All shots](./030-Storyboard.md) · [Previous: r. State 7 of 8](./030r-state-7-of-8.md) · [Next: t. Moving between the states](./030t-moving-between-the-states.md)
 
 ![s](./shots/030s-state-8-of-8.jpg)
 

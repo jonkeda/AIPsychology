@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # c. The first question
 
-Shot c of 28 · [All shots](./030-Storyboard.md) · [Previous: b. One person, two answers](./030b-one-person-two-answers.md) · [Next: d. A reason for trust](./030d-a-reason-for-trust.md)
+Shot c of 29 · [All shots](./030-Storyboard.md) · [Previous: b. One person, two answers](./030b-one-person-two-answers.md) · [Next: d. A reason for trust](./030d-a-reason-for-trust.md)
 
 ![c](./shots/030c-the-first-question.jpg)
 

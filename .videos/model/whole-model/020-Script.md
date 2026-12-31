@@ -2,9 +2,9 @@
 
 | Field | Value |
 | --- | --- |
-| Length | 6:55: 961 words, counted by a script, at 2.3 words a second |
+| Length | 7:29: 1040 words, counted by a script, at 2.3 words a second |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | accepted |
+| State | draft 2: beat 30 is new, the rest is accepted |
 
 Example sentences stand in quotes. They are typical sentences from the model, not quotes from real people.
 
@@ -209,7 +209,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > AI can take away dull work, make new things possible, or be company in thinking something through.
 
-## Using the model (0:31)
+## Using the model (1:05)
 
 ### 28. For people themselves (11 s, 26 words)
 
@@ -225,14 +225,21 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > It is not for decisions about someone's job, pay or reputation.
 
-### 30. In short (9 s, 21 words)
+### 30. Skills for an AI assistant (34 s, 79 words)
+
+- **Says:** four ideas for skills, and that they are still ideas.
+- **How:** practical; the two halves apart; plain on the last sentence.
+
+> The model can also be a basis for skills: instructions for an AI assistant. One skill can interview people, and say which states may fit. One can suggest a small next step. For managers, one can look for what makes AI work or not work in a team. And one can help to prepare an open conversation. But a skill never tells a manager which state a team member is in. These are first ideas, and not finished tools.
+
+### 31. In short (9 s, 21 words)
 
 - **Says:** the summary in three sentences.
 - **How:** slow; each sentence on its own.
 
 > So, look at one activity at a time. See what lies behind it. And ask if it is a good place.
 
-### 31. The next step (6 s, 14 words)
+### 32. The next step (6 s, 14 words)
 
 - **Says:** read the page of one state.
 - **How:** friendly, open end.

@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # w. Two other ways out
 
-Shot w of 28 · [All shots](./030-Storyboard.md) · [Previous: v. When it goes on](./030v-when-it-goes-on.md) · [Next: x. A good place](./030x-a-good-place.md)
+Shot w of 29 · [All shots](./030-Storyboard.md) · [Previous: v. When it goes on](./030v-when-it-goes-on.md) · [Next: x. A good place](./030x-a-good-place.md)
 
 ![w](./shots/030w-two-other-ways-out.jpg)
 

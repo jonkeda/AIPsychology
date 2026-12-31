@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # d. A reason for trust
 
-Shot d of 28 · [All shots](./030-Storyboard.md) · [Previous: c. The first question](./030c-the-first-question.md) · [Next: e. The second question](./030e-the-second-question.md)
+Shot d of 29 · [All shots](./030-Storyboard.md) · [Previous: c. The first question](./030c-the-first-question.md) · [Next: e. The second question](./030e-the-second-question.md)
 
 ![d](./shots/030d-a-reason-for-trust.jpg)
 

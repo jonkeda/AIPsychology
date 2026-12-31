@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # f. Four things behind it
 
-Shot f of 28 · [All shots](./030-Storyboard.md) · [Previous: e. The second question](./030e-the-second-question.md) · [Next: g. What is at stake](./030g-what-is-at-stake.md)
+Shot f of 29 · [All shots](./030-Storyboard.md) · [Previous: e. The second question](./030e-the-second-question.md) · [Next: g. What is at stake](./030g-what-is-at-stake.md)
 
 ![f](./shots/030f-four-things-behind-it.jpg)
 

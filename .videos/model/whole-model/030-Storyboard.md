@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| State | draft 1 |
+| State | draft 2 |
 
 What the viewer sees at each line of the words. A shot is written once, in the maker's file (`040.video.md`). The list below and the pages `030*-*.md` are written from it by `bruinet video shots`. The pictures are drawn by [draw.py](pictures/draw.py), with the shapes both videos share in [drawing.py](../drawing.py), and the colours are in [slides.css](slides.css).
 
@@ -16,7 +16,9 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 ## Questions
 
 1. In t, the same four states as in the first video are marked as good places: Not Using, Values Refusal, Scope Boundary and Calibrated Use. Proposal: yes.
-2. The last picture but one (za) is the only one with the whole model on it, so it has many words. It is on screen for 10 seconds. Proposal: keep it, as people can pause there.
+2. The last picture but one (zb) is the only one with the whole model on it, so it has many words. It is on screen for 10 seconds. Proposal: keep it, as people can pause there.
+
+3. New in this draft: za, with the four ideas for skills that Daan asked for. Is this the right set, in the right words?
 
 ## Not checked
 
@@ -26,7 +28,7 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots
 
-28 shots, 6:55 (about, from their words); 0 real, 28 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
+29 shots, 7:27 (about, from their words); 0 real, 29 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
 
 ### The start (0:34)
 
@@ -290,7 +292,7 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 | Heard | AI can take away dull work, make new things possible, or be company in thinking something through. |
 | Made | Diagram, drawn |
 
-### Using the model (0:31)
+### Using the model (1:05)
 
 #### [z. Using the model](./030z-using-the-model.md) · beats 28, 29 · 16 s
 
@@ -302,9 +304,19 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 | Heard | People can use the model for themselves. Take one activity, and see which state sounds familiar. If it is a good place, nothing has to change. It is not for decisions about someone's job, pay or reputation. |
 | Made | Diagram, drawn |
 
-#### [za. In short](./030za-in-short.md) · beat 30 · 10 s
+#### [za. Skills for an AI assistant](./030za-skills-for-an-ai-assistant.md) · beat 30 · 33 s
 
-![za](./shots/030za-in-short.jpg)
+![za](./shots/030za-skills-for-an-ai-assistant.jpg)
+
+| | |
+| --- | --- |
+| Seen | Two skills for people themselves and two for managers; under them, what a manager is never told, and that these are first ideas |
+| Heard | The model can also be a basis for skills: instructions for an AI assistant. One skill can interview people, and say which states may fit. One can suggest a small next step. For managers, one can look for what makes AI work or not work in a team. And one can help to prepare an open conversation. But a skill never tells a manager which state a team member is in. These are first ideas, and not finished tools. |
+| Made | Diagram, drawn |
+
+#### [zb. In short](./030zb-in-short.md) · beat 31 · 10 s
+
+![zb](./shots/030zb-in-short.jpg)
 
 | | |
 | --- | --- |
@@ -312,9 +324,9 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 | Heard | So, look at one activity at a time. See what lies behind it. And ask if it is a good place. |
 | Made | Diagram, drawn |
 
-#### [zb. One page to read](./030zb-one-page-to-read.md) · beat 31 · 7 s
+#### [zc. One page to read](./030zc-one-page-to-read.md) · beat 32 · 7 s
 
-![zb](./shots/030zb-one-page-to-read.jpg)
+![zc](./shots/030zc-one-page-to-read.jpg)
 
 | | |
 | --- | --- |

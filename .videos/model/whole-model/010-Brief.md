@@ -7,7 +7,7 @@
 | Audience | people who saw [the first video](../idea-behind-the-model/010-Brief.md) and want to know more |
 | One idea | People respond to AI differently in each activity, so look at one activity at a time. |
 | Action | pick one activity, and read the page of the state that sounds familiar |
-| Length | 7:00 |
+| Length | 7:30 |
 | Checks | no |
 | Ends on | the whole model on one picture: the two questions, the four things behind them, the eight states and the three signs of a good place |
 | Product | The AI Adaptation Model |
@@ -24,7 +24,7 @@ People are called "for" or "against" AI, **but** the same programmer lets AI wri
 
 ## The acts
 
-961 words. It is told along one road, and the programmer of the first video is the example. The voice speaks about "people" and "them".
+1040 words. It is told along one road, and the programmer of the first video is the example. The voice speaks about "people" and "them".
 
 | Act | Time | Points |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ People are called "for" or "against" AI, **but** the same programmer lets AI wri
 | 4. The eight states | 2:14 | a state belongs to one activity, and is not a step on a ladder · all eight, each with a typical sentence and what is going on · the most common moves · Calibrated Use is not the finish |
 | 5. When it gets too much | 0:43 | Overload, a warning sign · Burnout, and a doctor · Displacement and Disengagement |
 | 6. A good place | 0:32 | not simply the most AI · sustainable, freely chosen, worthwhile · what people gain |
-| 7. Using the model | 0:31 | for people themselves · not for judging people · in short · the next step |
+| 7. Using the model | 1:05 | for people themselves · not for judging people · ideas for skills for an AI assistant: two for people themselves, two for managers · in short · the next step |
 
 ## Must not be said
 
@@ -46,6 +46,8 @@ People are called "for" or "against" AI, **but** the same programmer lets AI wri
 - That using AI a lot, or leaving something unread, is Overuse by itself.
 - That the model can diagnose burnout or depression, or replace a doctor or psychologist.
 - That it can be used for hiring, dismissal, pay or performance reviews.
+- That the skills for an AI assistant are finished, tried or free to download. They are first ideas.
+- That a skill tells a manager which state a team member is in.
 - That the example sentences are quotes from real people, or that the programmer is one.
 
 ## Questions

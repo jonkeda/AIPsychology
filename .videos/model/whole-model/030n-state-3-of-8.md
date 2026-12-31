@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # n. State 3 of 8
 
-Shot n of 28 · [All shots](./030-Storyboard.md) · [Previous: m. State 2 of 8](./030m-state-2-of-8.md) · [Next: o. State 4 of 8](./030o-state-4-of-8.md)
+Shot n of 29 · [All shots](./030-Storyboard.md) · [Previous: m. State 2 of 8](./030m-state-2-of-8.md) · [Next: o. State 4 of 8](./030o-state-4-of-8.md)
 
 ![n](./shots/030n-state-3-of-8.jpg)
 

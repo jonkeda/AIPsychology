@@ -161,6 +161,14 @@ save("use", t(400, 50, "For people themselves", 44, BLUE, 700),
        enumerate([("job", "briefcase-business", "a job"), ("pay", "coins", "pay"), ("reputation", "star", "a reputation")])])
 
 
+save("skills", g("basis", t(400, 50, "For people themselves", 44, BLUE, 700), t(1200, 50, "For managers", 44, CORAL, 700), p("M800 20 V440", LINE, 4)),
+     *[g(id_, dot(n, x, y, 70, c), lines(x + 105, y + 14 - 24 * (len(ss) - 1), ss, 38)) for id_, n, x, y, c, ss in
+       [("interview", "message-circle-question", 110, 170, BLUE, ["an interview: which", "states may fit?"]), ("step", "footprints", 110, 350, BLUE, ["a small next step"]),
+        ("team", "users", 930, 170, CORAL, ["what makes AI work,", "or not, in a team?"]), ("talk", "messages-square", 930, 350, CORAL, ["prepare an open", "conversation"])]],
+     g("never", i("eye-off", 850, 480, 60, CORAL), t(930, 522, "never: a team member's state", 38, CORAL, 700, "start")),
+     g("ideas", tag(60, 478, 660, "First ideas, not finished tools", INK, 38)))
+
+
 def pill(x, y, w, s, c, size=30, h=58, ink="#ffffff", line=None):
     return r(x, y, w, h, c, line or c, 4, h / 2) + t(x + w / 2, y + h / 2 + size * .35, s, size, ink, 600)
 
