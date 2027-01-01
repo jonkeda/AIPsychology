@@ -8,7 +8,7 @@ Shot b of 12 · [All shots](./030-Storyboard.md) · [Previous: a. The coaching s
 | | |
 | --- | --- |
 | Act | It listens first (0:45), beat 3 |
-| Seconds | 14 (about, from its words) |
+| Seconds | 14 (in the made video) |
 | Seen | The teacher asks the question beside three good lessons made by AI; the usual advice is struck out |
 | Heard | A teacher types: "The lessons AI makes are good. So what am I still for?" Most advice would now explain how to use AI better. But this teacher already knows that AI works. |
 | Made | Diagram, drawn |

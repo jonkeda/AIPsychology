@@ -8,7 +8,7 @@ Shot i of 12 · [All shots](./030-Storyboard.md) · [Previous: h. Not more, not 
 | | |
 | --- | --- |
 | Act | What it does not do (0:30), beat 10 |
-| Seconds | 10 (about, from its words) |
+| Seconds | 9 (in the made video) |
 | Seen | A circle around the teacher and the AI assistant; the colleagues stay outside it |
 | Heard | It coaches only the person who asks. It does not help them to change a colleague, or to put a label on someone. |
 | Made | Diagram, drawn |

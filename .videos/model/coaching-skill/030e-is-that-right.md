@@ -8,7 +8,7 @@ Shot e of 12 · [All shots](./030-Storyboard.md) · [Previous: d. Two questions]
 | | |
 | --- | --- |
 | Act | One small step (0:35), beat 6 |
-| Seconds | 10 (about, from its words) |
+| Seconds | 9 (in the made video) |
 | Seen | The AI assistant asks whether it understood; then one step, and no plan |
 | Heard | The skill says what it heard, and asks if that is right. Then it suggests one small step, and not a plan. |
 | Made | Diagram, drawn |

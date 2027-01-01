@@ -8,7 +8,7 @@ Shot a of 12 · [All shots](./030-Storyboard.md) · [Next: b. What am I still fo
 | | |
 | --- | --- |
 | Act | What it is (0:20), beats 1, 2 |
-| Seconds | 20 (about, from its words) |
+| Seconds | 18 (in the made video) |
 | Seen | An AI assistant beside a person; then the two places it is for, work and hobby |
 | Heard | This is the coaching skill: a set of instructions for an AI assistant. It coaches people on how they deal with AI, at work or in a hobby. It is based on the AI Adaptation Model. That is a set of well-grounded guesses, not a tested theory. |
 | Made | Diagram, drawn |
@@ -18,5 +18,6 @@ Shot a of 12 · [All shots](./030-Storyboard.md) · [Next: b. What am I still fo
 | Field | Value |
 | --- | --- |
 | Subtitle | For people themselves |
+| Tail | 1.5 |
 | Image | pictures/title.svg |
 | Build | coaches "It coaches people", where "at work", guesses "guesses" |

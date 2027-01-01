@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | Words | [020-Script.md](020-Script.md) |
-| State | draft 1 |
+| State | accepted |
 
 What the viewer sees at each line of the words. A shot is written once, in the maker's file (`040.video.md`). The list below and the pages `030*-*.md` are written from it by `bruinet video shots`. The pictures are drawn by [draw.py](pictures/draw.py), with the shapes all videos share in [drawing.py](../drawing.py), and the colours are in [slides.css](slides.css). The stills show each picture when everything in it has appeared.
 
@@ -20,7 +20,7 @@ All twelve shots are pictures with a few words in them.
 
 ## What the maker lacks
 
-Nothing. The four quiet seconds at the end of l are made with `Tail` (pull request 15 of Bruinet).
+Nothing. The four quiet seconds at the end of l, and short rests after a, c, d, j and k, are made with `Tail` (pull request 15 of Bruinet).
 
 ## Questions
 
@@ -28,16 +28,16 @@ None open.
 
 ## Not checked
 
-- The movement and the voice. They can only be checked in the video.
+- How the voice sounds to a person. The words were compared with a transcript.
 
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots
 
-12 shots, 2:33 (about, from their words); 0 real, 12 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
+12 shots, 2:26 (in the made video); 0 real, 12 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
 
 ### What it is (0:20)
 
-#### [a. The coaching skill](./030a-the-coaching-skill.md) · beats 1, 2 · 20 s
+#### [a. The coaching skill](./030a-the-coaching-skill.md) · beats 1, 2 · 18 s
 
 ![a](./shots/030a-the-coaching-skill.jpg)
 
@@ -69,7 +69,7 @@ None open.
 | Heard | So the skill asks first. "Which part of making a lesson do you love?" The teacher answers: "Finding the story. The one that makes a class go quiet." And when was the last time? "Before the summer." |
 | Made | Diagram, drawn |
 
-#### [d. Two questions](./030d-two-questions.md) · beat 5 · 16 s
+#### [d. Two questions](./030d-two-questions.md) · beat 5 · 15 s
 
 ![d](./shots/030d-two-questions.jpg)
 
@@ -81,7 +81,7 @@ None open.
 
 ### One small step (0:35)
 
-#### [e. Is that right?](./030e-is-that-right.md) · beat 6 · 10 s
+#### [e. Is that right?](./030e-is-that-right.md) · beat 6 · 9 s
 
 ![e](./shots/030e-is-that-right.jpg)
 
@@ -91,7 +91,7 @@ None open.
 | Heard | The skill says what it heard, and asks if that is right. Then it suggests one small step, and not a plan. |
 | Made | Diagram, drawn |
 
-#### [f. One lesson](./030f-one-lesson.md) · beat 7 · 12 s
+#### [f. One lesson](./030f-one-lesson.md) · beat 7 · 11 s
 
 ![f](./shots/030f-one-lesson.jpg)
 
@@ -101,7 +101,7 @@ None open.
 | Heard | "Make one lesson this week yourself, without AI. Take the one you would miss the most." AI can still help with the others, so the free evenings stay. |
 | Made | Diagram, drawn |
 
-#### [g. What to watch for](./030g-what-to-watch-for.md) · beat 8 · 10 s
+#### [g. What to watch for](./030g-what-to-watch-for.md) · beat 8 · 9 s
 
 ![g](./shots/030g-what-to-watch-for.jpg)
 
@@ -123,7 +123,7 @@ None open.
 | Heard | The skill does not push people towards more AI, or towards less. Sometimes its advice is simply: leave it as it is. |
 | Made | Diagram, drawn |
 
-#### [i. Only the person who asks](./030i-only-the-person-who-asks.md) · beat 10 · 10 s
+#### [i. Only the person who asks](./030i-only-the-person-who-asks.md) · beat 10 · 9 s
 
 ![i](./shots/030i-only-the-person-who-asks.jpg)
 

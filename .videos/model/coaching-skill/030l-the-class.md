@@ -8,7 +8,7 @@ Shot l of 12 · [All shots](./030-Storyboard.md) · [Previous: k. Friday](./030k
 | | |
 | --- | --- |
 | Act | Friday (0:20), beat 13 |
-| Seconds | 14 (about, from its words) |
+| Seconds | 14 (in the made video) |
 | Seen | The teacher before a class that chats; the story begins, and the chatting stops. The picture stays for four quiet seconds |
 | Heard | What am I still for? The question is still there. But the teacher begins to tell the story. And the class goes quiet. |
 | Made | Diagram, drawn |

@@ -8,7 +8,7 @@ Shot f of 12 · [All shots](./030-Storyboard.md) · [Previous: e. Is that right?
 | | |
 | --- | --- |
 | Act | One small step (0:35), beat 7 |
-| Seconds | 12 (about, from its words) |
+| Seconds | 11 (in the made video) |
 | Seen | Five empty places for the lessons of a week: one in the teacher's own handwriting, and four made with AI |
 | Heard | "Make one lesson this week yourself, without AI. Take the one you would miss the most." AI can still help with the others, so the free evenings stay. |
 | Made | Diagram, drawn |

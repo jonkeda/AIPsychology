@@ -8,7 +8,7 @@ Shot g of 12 · [All shots](./030-Storyboard.md) · [Previous: f. One lesson](./
 | | |
 | --- | --- |
 | Act | One small step (0:35), beat 8 |
-| Seconds | 10 (about, from its words) |
+| Seconds | 9 (in the made video) |
 | Seen | The handwritten lesson, and two ways on from it |
 | Heard | It also says what to watch for. Does the teacher look forward to that lesson? If not, they can stop, and look again. |
 | Made | Diagram, drawn |

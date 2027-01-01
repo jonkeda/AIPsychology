@@ -8,7 +8,7 @@ Shot h of 12 · [All shots](./030-Storyboard.md) · [Previous: g. What to watch 
 | | |
 | --- | --- |
 | Act | What it does not do (0:30), beat 9 |
-| Seconds | 10 (about, from its words) |
+| Seconds | 10 (in the made video) |
 | Seen | The teacher between more AI and less AI, both struck out |
 | Heard | The skill does not push people towards more AI, or towards less. Sometimes its advice is simply: leave it as it is. |
 | Made | Diagram, drawn |

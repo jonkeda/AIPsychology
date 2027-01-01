@@ -105,7 +105,7 @@ def pupil(x, y):
 
 
 pupils = [170 + n * 252 for n in range(6)]
-save("class", r(560, 10, 980, 300, "#2f6660", "#8a5a3c", 10, 6), person(345, 275, 220, TEACHER), written(440, 130, 108, 142),
+save("class", r(560, 10, 980, 300, "#2f6660", "#8a5a3c", 10, 6), person(345, 255, 215, TEACHER), written(440, 130, 108, 142),
      g("question", t(1050, 95, "What am I still for?", 52, "#ffffff", 600)),
      g("story", i("book-open", 960, 125, 160, "#fbe3c0")),
      *[pupil(x, 450) for x in pupils],
