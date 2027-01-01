@@ -13,10 +13,10 @@
 | Product | the coaching skill (its file is called `ai-next-step`) |
 | App | none: slides only, with the conversation drawn as speech bubbles |
 | Voice | gemini:Sulafat |
-| Left out | the eight states by name, the four things behind them, the interview skill, the two skills for managers, how the skill was made |
+| Left out | the eight states by name, the four things behind them, the interview skill, how the skill was made |
 | State | draft 1 |
 
-The choices behind this brief are in [005-Choices](005-Choices.md). The video can be watched without the other two. The source is the latest draft of the skill `ai-next-step`, which takes its advice from [What helps](../../../.my/Model/v8/WhatHelps8.md). [The warnings](../../../.my/Model/v8/Warning8.md) say what must not be said.
+The choices behind this brief are in [005-Choices](005-Choices.md). It is made as a set with [the team skill](../team-skill/010-Brief.md) and [the conversation skill](../conversation-skill/010-Brief.md), and each can be watched alone. The source is the latest draft of the skill `ai-next-step`, which takes its advice from [What helps](../../../.my/Model/v8/WhatHelps8.md). [The warnings](../../../.my/Model/v8/Warning8.md) say what must not be said.
 
 ## The story
 
