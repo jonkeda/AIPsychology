@@ -1,9 +1,9 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
-# h. What it does not do
+# i. What it does not do
 
-Shot h of 11 · [All shots](./030-Storyboard.md) · [Previous: g. Practise first](./030g-practise-first.md) · [Next: i. Nothing changes](./030i-nothing-changes.md)
+Shot i of 13 · [All shots](./030-Storyboard.md) · [Previous: h. Practise first](./030h-practise-first.md) · [Next: j. Nothing changes](./030j-nothing-changes.md)
 
-![h](./shots/030h-what-it-does-not-do.jpg)
+![i](./shots/030i-what-it-does-not-do.jpg)
 
 | | |
 | --- | --- |

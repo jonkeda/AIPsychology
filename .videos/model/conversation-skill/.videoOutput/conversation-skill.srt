@@ -1,0 +1,112 @@
+1
+00:00:00,500 --> 00:00:06,284
+This is the conversation skill: a set of instructions for an AI assistant. It helps
+
+2
+00:00:06,284 --> 00:00:11,792
+managers prepare a talk about AI with someone in their team. It is based on the
+
+3
+00:00:11,792 --> 00:00:17,370
+AI Adaptation Model. That is a set of well-grounded guesses, not a tested theory.
+
+4
+00:00:18,470 --> 00:00:23,817
+A manager types: "I'm talking to a senior tomorrow who keeps finding fault with AI.
+
+5
+00:00:23,817 --> 00:00:28,018
+How do I convince them?" The skill does not start with arguments.
+
+6
+00:00:28,018 --> 00:00:29,610
+It starts with questions.
+
+7
+00:00:31,155 --> 00:00:37,236
+What happened? The senior sent a list of eleven mistakes in reports that AI wrote.
+
+8
+00:00:37,236 --> 00:00:42,805
+And what does this work mean to them? Clients ask for their reports by name.
+
+9
+00:00:43,905 --> 00:00:47,064
+So the skill offers another way to look at it.
+
+10
+00:00:47,064 --> 00:00:52,709
+The list may simply be right. And these reports may be what the senior is proud of.
+
+11
+00:00:52,709 --> 00:00:56,205
+Then the first step is to find out, not to convince.
+
+12
+00:00:57,305 --> 00:01:01,277
+Then it writes half a page to take along. It opens with:
+
+13
+00:01:01,277 --> 00:01:04,275
+"I read your list, and I'd like to use it."
+
+14
+00:01:05,375 --> 00:01:08,617
+And then it asks: "Which mistakes worry you most?
+
+15
+00:01:08,617 --> 00:01:12,315
+Which part of these reports do you want to keep hold of?"
+
+16
+00:01:13,414 --> 00:01:17,297
+It names one thing to avoid: showing what AI can do.
+
+17
+00:01:17,297 --> 00:01:21,839
+That answers a question nobody asked. And one thing to offer:
+
+18
+00:01:21,839 --> 00:01:25,794
+the senior helps decide which reports stay without AI.
+
+19
+00:01:26,895 --> 00:01:31,668
+Managers can also practise. The AI assistant then plays the senior:
+
+20
+00:01:31,668 --> 00:01:37,425
+not impossible, and not easily convinced. It is a character, and not a prediction.
+
+21
+00:01:38,524 --> 00:01:44,856
+Some things the skill does not do. It does not tell managers what state someone is
+
+22
+00:01:44,856 --> 00:01:51,264
+in. It does not help to wear down a no. And it is not for pay, reviews or dismissal.
+
+23
+00:01:52,365 --> 00:01:56,600
+Sometimes a good talk ends with: nothing changes. That is fine.
+
+24
+00:01:56,600 --> 00:02:01,365
+The manager now understands something that was not clear the day before.
+
+25
+00:02:02,465 --> 00:02:08,274
+The next morning, the list lies on the table between them. The manager wanted
+
+26
+00:02:08,274 --> 00:02:13,935
+to bring arguments, and brought a question. "Which mistakes worry you most?"
+
+27
+00:02:15,035 --> 00:02:20,495
+And then the manager says nothing. It is quiet for a moment.
+
+28
+00:02:22,995 --> 00:02:27,195
+The senior picks up the list, looks at it, and begins to talk.
+

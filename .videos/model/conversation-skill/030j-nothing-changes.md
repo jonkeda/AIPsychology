@@ -1,9 +1,9 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
-# i. Nothing changes
+# j. Nothing changes
 
-Shot i of 11 · [All shots](./030-Storyboard.md) · [Previous: h. What it does not do](./030h-what-it-does-not-do.md) · [Next: j. The next morning](./030j-the-next-morning.md)
+Shot j of 13 · [All shots](./030-Storyboard.md) · [Previous: i. What it does not do](./030i-what-it-does-not-do.md) · [Next: k. The next morning](./030k-the-next-morning.md)
 
-![i](./shots/030i-nothing-changes.jpg)
+![j](./shots/030j-nothing-changes.jpg)
 
 | | |
 | --- | --- |

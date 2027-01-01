@@ -63,8 +63,10 @@ save("another-look", mistakes(670, 10, 260, 340),
      g("findout", struck(390, 500, "convince", 54, 232), p("M680 482 H850 M822 458 L850 482 L822 506", INK, 7), tag(900, 445, 320, "find out", GREEN, 46).replace('height="64"', 'height="76"').replace("489", "498")))
 
 # Half a page.
-save("plan", r(330, 10, 940, 560, PANEL, INK, 6, 12),
-     g("opening", dot("door-open", 420, 110, 52, BLUE), lines(510, 96, ["“I read your list, and", "I'd like to use it.”"], 42)),
+page = r(330, 10, 940, 560, PANEL, INK, 6, 12)
+opening = dot("door-open", 420, 110, 52, BLUE) + lines(510, 96, ["“I read your list, and", "I'd like to use it.”"], 42)
+save("plan", page, g("opening", opening))
+save("plan-questions", page, opening,
      g("first", dot("message-circle-question", 420, 285, 52, BLUE), lines(510, 300, ["“Which mistakes worry you most?”"], 42)),
      g("second", dot("message-circle-question", 420, 450, 52, BLUE), lines(510, 436, ["“Which part do you want", "to keep hold of?”"], 42)))
 save("avoid-offer", g("avoid", screen(200, 60, 420, 290), i("sparkles", 360, 150, 110, CORAL), p("M170 380 L650 30", CORAL, 16), t(410, 470, "avoid: a demonstration", 42, CORAL, 700)),
@@ -79,7 +81,8 @@ save("practice", person(300, 440, 270, MANAGER), g("ask", bubble(420, 30, 300, 1
 
 # What it does not do.
 three("limits", [("state", "eye-off", CORAL, ["No state", "for a team member"]), ("no", "hand", CORAL, ["No pressure", "on a “no”"]),
-                 ("pay", "briefcase-business", CORAL, ["No decisions", "on pay, reviews, dismissal"])])
+                 ("pay", "briefcase-business", CORAL, ["No decisions", "on pay, reviews, dismissal"])],
+      *[f'<circle cx="{280 + n * 520}" cy="190" r="127" fill="none" stroke="{LINE}" stroke-width="6"/>' for n in range(3)])
 save("nothing", person(480, 390, 250, MANAGER), person(1120, 390, 250, SENIOR),
      g("changes", tag(560, 500, 480, "Nothing changes", INK, 42)), g("fine", dot("check", 800, 300, 84, GREEN)),
      g("understands", i("lightbulb", 420, 0, 110, MANAGER), lines(550, 72, ["understands more"], 40, MANAGER, 700)))
@@ -94,6 +97,7 @@ def table(on_table=True):
 
 save("morning", table(False), g("list", table().replace(table(False), "")),
      g("question", bubble(10, 20, 720, 110, MANAGER, ["“Which mistakes worry you most?”"], 480, 38)))
-save("silence", table(),
+save("silence", table())
+save("talk", table(),
      g("picks", f'<rect x="660" y="425" width="280" height="120" fill="{WOOD}"/>', mistakes(930, 250, 170, 220, 7)),
      g("talk", bubble(1290, 20, 290, 120, SENIOR, ["“Well …”"], 1330, 48)))

@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # a. The conversation skill
 
-Shot a of 11 · [All shots](./030-Storyboard.md) · [Next: b. How do I convince them?](./030b-how-do-i-convince-them.md)
+Shot a of 13 · [All shots](./030-Storyboard.md) · [Next: b. How do I convince them?](./030b-how-do-i-convince-them.md)
 
 ![a](./shots/030a-the-conversation-skill.jpg)
 

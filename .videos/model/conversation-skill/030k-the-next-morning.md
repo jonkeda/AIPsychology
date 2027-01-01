@@ -1,9 +1,9 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
-# j. The next morning
+# k. The next morning
 
-Shot j of 11 · [All shots](./030-Storyboard.md) · [Previous: i. Nothing changes](./030i-nothing-changes.md) · [Next: k. A moment of silence](./030k-a-moment-of-silence.md)
+Shot k of 13 · [All shots](./030-Storyboard.md) · [Previous: j. Nothing changes](./030j-nothing-changes.md) · [Next: l. A moment of silence](./030l-a-moment-of-silence.md)
 
-![j](./shots/030j-the-next-morning.jpg)
+![k](./shots/030k-the-next-morning.jpg)
 
 | | |
 | --- | --- |

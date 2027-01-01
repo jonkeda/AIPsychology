@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # c. What happened
 
-Shot c of 11 · [All shots](./030-Storyboard.md) · [Previous: b. How do I convince them?](./030b-how-do-i-convince-them.md) · [Next: d. Another look](./030d-another-look.md)
+Shot c of 13 · [All shots](./030-Storyboard.md) · [Previous: b. How do I convince them?](./030b-how-do-i-convince-them.md) · [Next: d. Another look](./030d-another-look.md)
 
 ![c](./shots/030c-what-happened.jpg)
 

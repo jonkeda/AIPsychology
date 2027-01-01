@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # d. Another look
 
-Shot d of 11 · [All shots](./030-Storyboard.md) · [Previous: c. What happened](./030c-what-happened.md) · [Next: e. Half a page](./030e-half-a-page.md)
+Shot d of 13 · [All shots](./030-Storyboard.md) · [Previous: c. What happened](./030c-what-happened.md) · [Next: e. Half a page](./030e-half-a-page.md)
 
 ![d](./shots/030d-another-look.jpg)
 

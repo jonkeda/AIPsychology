@@ -3,23 +3,23 @@
 | Field | Value |
 | --- | --- |
 | Words | [020-Script.md](020-Script.md) |
-| State | draft 1 |
+| State | accepted |
 
 What the viewer sees at each line of the words. A shot is written once, in the maker's file (`040.video.md`). The list below and the pages `030*-*.md` are written from it by `bruinet video shots`. The pictures are drawn by [draw.py](pictures/draw.py), with the shapes all videos share in [drawing.py](../drawing.py), and the colours are in [slides.css](slides.css). The stills show each picture when everything in it has appeared.
 
 ## What comes back
 
-- **The two people.** The manager is blue and the senior is coral, from a to k.
-- **The list of mistakes.** It is a complaint in c, a question in d, and lies between them on the table in j. In k the senior picks it up.
-- **The question "Which mistakes worry you most?"** On the half page in e, and said aloud in j.
+- **The two people.** The manager is blue and the senior is coral, from a to m.
+- **The list of mistakes.** It is a complaint in c, a question in d, and lies between them on the table in k and l. In m the senior picks it up.
+- **The question "Which mistakes worry you most?"** On the half page in f, and said aloud in k.
 
 ## Pictures and text
 
-Ten of the eleven shots are pictures. Shot e is a page with three sentences, because the words on that page are what the skill makes.
+Eleven of the thirteen shots are pictures. Shots e and f are one page with three sentences, because the words on that page are what the skill makes.
 
 ## What the maker lacks
 
-- The last picture should stay for about four seconds after the voice. That is added to the made video with ffmpeg, as in the second video.
+Nothing. The two silences, 2 seconds at the end of l and 4 seconds at the end of m, are made with `Tail`, a new field of a slide (pull request 15 of Bruinet).
 
 ## Questions
 
@@ -27,12 +27,12 @@ None open.
 
 ## Not checked
 
-- How the pictures move. That can be seen once the video is made with the voice.
+- How the voice sounds to a person. The words were compared with a transcript.
 
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots
 
-11 shots, 2:32 (about, from their words); 0 real, 11 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
+13 shots, 2:39 (about, from their words); 0 real, 13 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
 
 ### What it is (0:20)
 
@@ -80,19 +80,29 @@ None open.
 
 ### Half a page (0:40)
 
-#### [e. Half a page](./030e-half-a-page.md) · beat 6 · 18 s
+#### [e. Half a page](./030e-half-a-page.md) · beat 6 · 10 s
 
 ![e](./shots/030e-half-a-page.jpg)
 
 | | |
 | --- | --- |
-| Seen | A page that fills: the first sentence, and then two questions |
-| Heard | Then it writes half a page to take along. It opens with: "I read your list, and I'd like to use it." And then it asks: "Which mistakes worry you most? Which part of these reports do you want to keep hold of?" |
+| Seen | An empty page, and then its first sentence |
+| Heard | Then it writes half a page to take along. It opens with: "I read your list, and I'd like to use it." |
 | Made | Diagram, drawn |
 
-#### [f. Avoid and offer](./030f-avoid-and-offer.md) · beat 7 · 14 s
+#### [f. The questions](./030f-the-questions.md) · beat 6 · 10 s
 
-![f](./shots/030f-avoid-and-offer.jpg)
+![f](./shots/030f-the-questions.jpg)
+
+| | |
+| --- | --- |
+| Seen | The same page, with two questions under the first sentence |
+| Heard | And then it asks: "Which mistakes worry you most? Which part of these reports do you want to keep hold of?" |
+| Made | Diagram, drawn |
+
+#### [g. Avoid and offer](./030g-avoid-and-offer.md) · beat 7 · 14 s
+
+![g](./shots/030g-avoid-and-offer.jpg)
 
 | | |
 | --- | --- |
@@ -100,9 +110,9 @@ None open.
 | Heard | It names one thing to avoid: showing what AI can do. That answers a question nobody asked. And one thing to offer: the senior helps decide which reports stay without AI. |
 | Made | Diagram, drawn |
 
-#### [g. Practise first](./030g-practise-first.md) · beat 8 · 11 s
+#### [h. Practise first](./030h-practise-first.md) · beat 8 · 11 s
 
-![g](./shots/030g-practise-first.jpg)
+![h](./shots/030h-practise-first.jpg)
 
 | | |
 | --- | --- |
@@ -112,9 +122,9 @@ None open.
 
 ### What it does not do (0:25)
 
-#### [h. What it does not do](./030h-what-it-does-not-do.md) · beat 9 · 15 s
+#### [i. What it does not do](./030i-what-it-does-not-do.md) · beat 9 · 15 s
 
-![h](./shots/030h-what-it-does-not-do.jpg)
+![i](./shots/030i-what-it-does-not-do.jpg)
 
 | | |
 | --- | --- |
@@ -122,9 +132,9 @@ None open.
 | Heard | Some things the skill does not do. It does not tell managers what state someone is in. It does not help to wear down a no. And it is not for pay, reviews or dismissal. |
 | Made | Diagram, drawn |
 
-#### [i. Nothing changes](./030i-nothing-changes.md) · beat 10 · 10 s
+#### [j. Nothing changes](./030j-nothing-changes.md) · beat 10 · 10 s
 
-![i](./shots/030i-nothing-changes.jpg)
+![j](./shots/030j-nothing-changes.jpg)
 
 | | |
 | --- | --- |
@@ -134,9 +144,9 @@ None open.
 
 ### The next morning (0:25)
 
-#### [j. The next morning](./030j-the-next-morning.md) · beat 11 · 12 s
+#### [k. The next morning](./030k-the-next-morning.md) · beat 11 · 12 s
 
-![j](./shots/030j-the-next-morning.jpg)
+![k](./shots/030k-the-next-morning.jpg)
 
 | | |
 | --- | --- |
@@ -144,14 +154,24 @@ None open.
 | Heard | The next morning, the list lies on the table between them. The manager wanted to bring arguments, and brought a question. "Which mistakes worry you most?" |
 | Made | Diagram, drawn |
 
-#### [k. A moment of silence](./030k-a-moment-of-silence.md) · beat 12 · 11 s
+#### [l. A moment of silence](./030l-a-moment-of-silence.md) · beat 12 · 7 s
 
-![k](./shots/030k-a-moment-of-silence.jpg)
+![l](./shots/030l-a-moment-of-silence.jpg)
 
 | | |
 | --- | --- |
-| Seen | The same table, and it is quiet; the senior picks up the list, and begins to talk. The picture stays for a few quiet seconds |
-| Heard | And then the manager says nothing. It is quiet for a moment. The senior picks up the list, looks at it, and begins to talk. |
+| Seen | The same table. The manager has asked, and waits; nothing moves for a moment |
+| Heard | And then the manager says nothing. It is quiet for a moment. |
+| Made | Diagram, drawn |
+
+#### [m. The answer](./030m-the-answer.md) · beat 12 · 10 s
+
+![m](./shots/030m-the-answer.jpg)
+
+| | |
+| --- | --- |
+| Seen | The senior picks up the list, and begins to talk. The picture stays for four quiet seconds |
+| Heard | The senior picks up the list, looks at it, and begins to talk. |
 | Made | Diagram, drawn |
 
 <!-- End of the shots -->

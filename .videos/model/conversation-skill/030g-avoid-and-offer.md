@@ -1,9 +1,9 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
-# f. Avoid and offer
+# g. Avoid and offer
 
-Shot f of 11 · [All shots](./030-Storyboard.md) · [Previous: e. Half a page](./030e-half-a-page.md) · [Next: g. Practise first](./030g-practise-first.md)
+Shot g of 13 · [All shots](./030-Storyboard.md) · [Previous: f. The questions](./030f-the-questions.md) · [Next: h. Practise first](./030h-practise-first.md)
 
-![f](./shots/030f-avoid-and-offer.jpg)
+![g](./shots/030g-avoid-and-offer.jpg)
 
 | | |
 | --- | --- |

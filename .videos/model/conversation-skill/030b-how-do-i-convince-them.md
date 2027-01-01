@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # b. How do I convince them?
 
-Shot b of 11 · [All shots](./030-Storyboard.md) · [Previous: a. The conversation skill](./030a-the-conversation-skill.md) · [Next: c. What happened](./030c-what-happened.md)
+Shot b of 13 · [All shots](./030-Storyboard.md) · [Previous: a. The conversation skill](./030a-the-conversation-skill.md) · [Next: c. What happened](./030c-what-happened.md)
 
 ![b](./shots/030b-how-do-i-convince-them.jpg)
 
