@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="260" cy="278.8" r="70.2" fill="#d9482b"/><path d="M143.0 518.0 a117.0 130.0 0 0 1 234.0 0 z" fill="#d9482b"/>
+<g id="weeks"><use href="#icon-calendar-days" x="470" y="130" width="170" height="170" color="var(--slide-muted)"/><text x="555" y="370" font-size="44" font-weight="700" text-anchor="middle" fill="var(--slide-foreground)">for weeks</text></g>
+<g id="doctor"><path d="M710 270 H860 M832 246 L860 270 L832 294" fill="none" stroke="var(--slide-foreground)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><circle cx="1040" cy="260" r="120" fill="#d9482b"/><use href="#icon-stethoscope" x="974.0" y="194.0" width="132.0" height="132.0" color="#ffffff"/><text x="1200" y="250.0" font-size="42" font-weight="600" text-anchor="start" fill="var(--slide-foreground)">talk to a doctor</text><text x="1200" y="304.6" font-size="42" font-weight="600" text-anchor="start" fill="var(--slide-foreground)">or a psychologist</text></g>
+</svg>
