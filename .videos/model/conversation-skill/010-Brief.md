@@ -14,7 +14,7 @@
 | App | none: slides only, with the conversation drawn as speech bubbles |
 | Voice | gemini:Sulafat |
 | Left out | the eight states, the full list of questions, what to do when a role really changes, the other skills except one mention |
-| State | draft 1 |
+| State | accepted |
 
 The choices behind this brief are in [005-Choices](005-Choices.md). It is made as a set with [the coaching skill](../coaching-skill/010-Brief.md) and [the team skill](../team-skill/010-Brief.md), and each can be watched alone. The source is the latest draft of the skill `ai-conversation-prep`, and the example comes from that skill. [The warnings](../../../.my/Model/v8/Warning8.md) say what must not be said.
 
@@ -46,4 +46,4 @@ About 345 words. The manager and the senior are the example from beginning to en
 
 ## Questions
 
-The two questions of [the coaching skill's brief](../coaching-skill/010-Brief.md#questions), about how viewers get the skill and where the conversation comes from, count for this video too. No others are open.
+The conversation comes from [one run of the skill](015-Run.md). One question is open, and it does not change the words: how viewers get the skill. The recommendation is to put it in this repository before the video comes out. Until then, no address is shown.
