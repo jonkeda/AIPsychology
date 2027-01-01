@@ -8,24 +8,25 @@ What the viewer sees at each line of the words. A shot is written once, in the m
 
 ## What comes back
 
-- **The programmer of the first video.** At the screen and at the easel in b, and in the balance of g.
+- **The programmer of the first video.** At the screen and at the easel in b, in the balance of g, and again in the ending (zc and zd).
 - **Two colours.** Blue is trust and work. Coral is what AI means for people.
 - **One form for the eight states** (l to s): a person says the sentence, then the name comes, then two signs of what is going on. The title counts along and does not give the name away.
 - **The diagram of the states.** Twice: before the eight states (k), and after them with the moves (t).
 
 ## Questions
 
-None open. The proposals were accepted: in t four states are marked as good places, zb keeps its many words, and za has the four ideas for skills.
+None open. The proposals were accepted: in t four states are marked as good places, and za has the four ideas for skills. The ending (zc and zd) combines two of five proposals: back to the programmer, and it goes on. It replaces the summary of the whole model on one picture.
 
 ## Not checked
 
 - How the voice sounds to a person. The words were compared with a transcript, and match the script.
+- The last picture stays for about four seconds after the voice, and then fades. That is added to the made video with ffmpeg, not by `bruinet`.
 - The pace: in five shots (g, s, v, x, za) the voice says 2.7 to 2.8 words a second, a little faster than the 2.6 that was planned.
 
 <!-- Written by 'bruinet video shots': the shots, from the maker's file. Edit that file, not these lines. -->
 ## The shots
 
-29 shots, 7:27 (about, from their words); 0 real, 29 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
+30 shots, 7:48 (about, from their words); 0 real, 30 drawn. The acts and beats are those of [020-Script.md](./020-Script.md).
 
 ### The start (0:34)
 
@@ -289,7 +290,7 @@ None open. The proposals were accepted: in t four states are marked as good plac
 | Heard | AI can take away dull work, make new things possible, or be company in thinking something through. |
 | Made | Diagram, drawn |
 
-### Using the model (1:05)
+### Using the model (0:56)
 
 #### [z. Using the model](./030z-using-the-model.md) · beats 28, 29 · 16 s
 
@@ -311,24 +312,36 @@ None open. The proposals were accepted: in t four states are marked as good plac
 | Heard | The model can also be a basis for skills: instructions for an AI assistant. One skill can interview people, and say which states may fit. One can suggest a small next step. For managers, one can look for what makes AI work or not work in a team. And one can help to prepare an open conversation. But a skill never tells a manager which state a team member is in. These are first ideas, and not finished tools. |
 | Made | Diagram, drawn |
 
-#### [zb. In short](./030zb-in-short.md) · beat 31 · 10 s
+#### [zb. One page to read](./030zb-one-page-to-read.md) · beat 31 · 7 s
 
-![zb](./shots/030zb-in-short.jpg)
-
-| | |
-| --- | --- |
-| Seen | The whole model on one picture, built up from one activity to a good place |
-| Heard | So, look at one activity at a time. See what lies behind it. And ask if it is a good place. |
-| Made | Diagram, drawn |
-
-#### [zc. One page to read](./030zc-one-page-to-read.md) · beat 32 · 7 s
-
-![zc](./shots/030zc-one-page-to-read.jpg)
+![zb](./shots/030zb-one-page-to-read.jpg)
 
 | | |
 | --- | --- |
 | Seen | Eight pages, one per state, and one of them picked out |
 | Heard | Every state has its own page on GitHub. Read the one that sounds familiar. |
+| Made | Diagram, drawn |
+
+### Back to the programmer (0:30)
+
+#### [zc. Sunday evening](./030zc-sunday-evening.md) · beat 32 · 14 s
+
+![zc](./shots/030zc-sunday-evening.jpg)
+
+| | |
+| --- | --- |
+| Seen | The programmer at the easel again, in the evening; tomorrow's screen beside it; both can be a good place |
+| Heard | It is Sunday evening. The painting is not perfect, and the programmer loves it. Tomorrow, AI writes the code again. The same person, two different answers. And both can be a good place. |
+| Made | Diagram, drawn |
+
+#### [zd. It goes on](./030zd-it-goes-on.md) · beat 33 · 16 s
+
+![zd](./shots/030zd-it-goes-on.jpg)
+
+| | |
+| --- | --- |
+| Seen | The programmer between the easel and the screen; something new comes, and the two questions return; the last picture stays for a few seconds |
+| Heard | Next year, AI can do something new. Then the programmer will ask the same two questions again. Can I trust AI? And what does AI mean for me? The answers may change. And that is fine. |
 | Made | Diagram, drawn |
 
 <!-- End of the shots -->

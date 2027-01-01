@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # x. A good place
 
-Shot x of 29 · [All shots](./030-Storyboard.md) · [Previous: w. Two other ways out](./030w-two-other-ways-out.md) · [Next: y. What people gain](./030y-what-people-gain.md)
+Shot x of 30 · [All shots](./030-Storyboard.md) · [Previous: w. Two other ways out](./030w-two-other-ways-out.md) · [Next: y. What people gain](./030y-what-people-gain.md)
 
 ![x](./shots/030x-a-good-place.jpg)
 

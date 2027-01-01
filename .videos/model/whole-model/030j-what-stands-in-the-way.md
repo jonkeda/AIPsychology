@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # j. What stands in the way
 
-Shot j of 29 · [All shots](./030-Storyboard.md) · [Previous: i. Checking is work](./030i-checking-is-work.md) · [Next: k. Eight states](./030k-eight-states.md)
+Shot j of 30 · [All shots](./030-Storyboard.md) · [Previous: i. Checking is work](./030i-checking-is-work.md) · [Next: k. Eight states](./030k-eight-states.md)
 
 ![j](./shots/030j-what-stands-in-the-way.jpg)
 

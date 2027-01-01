@@ -311,14 +311,30 @@ And one can help to prepare an open conversation. But a skill never tells a mana
 which state a team member is in. These are first ideas, and not finished tools.
 
 79
-00:06:58,435 --> 00:07:01,581
-So, look at one activity at a time.
+00:06:58,435 --> 00:07:03,135
+Every state has its own page on GitHub. Read the one that sounds familiar.
 
 80
-00:07:01,581 --> 00:07:06,385
-See what lies behind it. And ask if it is a good place.
+00:07:04,619 --> 00:07:11,154
+It is Sunday evening. The painting is not perfect, and the programmer loves it.
 
 81
-00:07:07,749 --> 00:07:12,449
-Every state has its own page on GitHub. Read the one that sounds familiar.
+00:07:11,154 --> 00:07:14,094
+Tomorrow, AI writes the code again.
+
+82
+00:07:14,094 --> 00:07:19,729
+The same person, two different answers. And both can be a good place.
+
+83
+00:07:20,829 --> 00:07:23,753
+Next year, AI can do something new.
+
+84
+00:07:23,753 --> 00:07:29,844
+Then the programmer will ask the same two questions again. Can I trust AI?
+
+85
+00:07:29,844 --> 00:07:35,609
+And what does AI mean for me? The answers may change. And that is fine.
 

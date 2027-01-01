@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Length | 7:29: 1040 words, counted by a script, at 2.3 words a second |
+| Length | 7:50: 1088 words, counted by a script, at 2.3 words a second |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
 | State | accepted |
 
@@ -209,7 +209,7 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > AI can take away dull work, make new things possible, or be company in thinking something through.
 
-## Using the model (1:05)
+## Using the model (0:56)
 
 ### 28. For people themselves (11 s, 26 words)
 
@@ -232,16 +232,25 @@ Example sentences stand in quotes. They are typical sentences from the model, no
 
 > The model can also be a basis for skills: instructions for an AI assistant. One skill can interview people, and say which states may fit. One can suggest a small next step. For managers, one can look for what makes AI work or not work in a team. And one can help to prepare an open conversation. But a skill never tells a manager which state a team member is in. These are first ideas, and not finished tools.
 
-### 31. In short (9 s, 21 words)
-
-- **Says:** the summary in three sentences.
-- **How:** slow; each sentence on its own.
-
-> So, look at one activity at a time. See what lies behind it. And ask if it is a good place.
-
-### 32. The next step (6 s, 14 words)
+### 31. The next step (6 s, 14 words)
 
 - **Says:** read the page of one state.
 - **How:** friendly, open end.
 
 > Every state has its own page on GitHub. Read the one that sounds familiar.
+
+## Back to the programmer (0:30)
+
+### 32. Sunday evening (14 s, 33 words)
+
+- **Says:** the programmer again, and both answers are right.
+- **How:** slower and warmer, as the end of a story; a small smile on "loves it".
+
+> It is Sunday evening. The painting is not perfect, and the programmer loves it. Tomorrow, AI writes the code again. The same person, two different answers. And both can be a good place.
+
+### 33. It goes on (16 s, 36 words)
+
+- **Says:** the two questions come back; the answers may change.
+- **How:** quiet; a pause before the last sentence, then silence.
+
+> Next year, AI can do something new. Then the programmer will ask the same two questions again. Can I trust AI? And what does AI mean for me? The answers may change. And that is fine.

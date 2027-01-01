@@ -170,22 +170,20 @@ save("skills", g("basis", t(400, 50, "For people themselves", 44, BLUE, 700), t(
      g("ideas", tag(60, 478, 660, "First ideas, not finished tools", INK, 38)))
 
 
-def pill(x, y, w, s, c, size=30, h=58, ink="#ffffff", line=None):
-    return r(x, y, w, h, c, line or c, 4, h / 2) + t(x + w / 2, y + h / 2 + size * .35, s, size, ink, 600)
-
-
-save("whole",
-     g("activity", r(20, 0, 1560, 108, PANEL, BLUE, 4, 20), t(50, 65, "One activity", 34, BLUE, 700, "start"),
-       pill(370, 24, 400, "Can I trust AI?", BLUE), pill(800, 24, 560, "What does AI mean for me?", CORAL)),
-     g("behind", r(20, 128, 1560, 108, PANEL, BLUE, 4, 20), t(50, 193, "Behind it", 34, BLUE, 700, "start"),
-       *[pill(x, 152, w, s, INK, 28) for x, w, s in ((370, 260, "Identity stakes"), (645, 270, "Delegation level"), (930, 320, "Verification burden"), (1265, 180, "Barriers"))]),
-     g("states", r(20, 256, 1560, 186, PANEL, BLUE, 4, 20), t(50, 360, "Eight states", 34, BLUE, 700, "start"),
-       *[pill(370 + (k % 4) * 298, 276 + (k // 4) * 76, 284, s, PANEL, 27, 62, INK, INK) for k, s in
-         enumerate(["Not Using", "Open Evaluation", "Guarded Evaluation", "Values Refusal", "Identity Shock", "Scope Boundary", "Calibrated Use", "Overuse"])]),
-     g("place", r(20, 462, 1560, 108, PANEL, GREEN, 4, 20), t(50, 527, "A good place?", 34, GREEN, 700, "start"),
-       *[pill(370 + k * 330, 486, 310, s, GREEN) for k, s in enumerate(["Sustainable", "Freely chosen", "Worthwhile"])]))
 names = [s for _, _, s in S.values()]
 save("pages", g("pages", *[r(60 + (k % 4) * 380, 10 + (k // 4) * 285, 340, 260, PANEL, INK, 5, 10) + t(230 + (k % 4) * 380, 70 + (k // 4) * 285, s, 32, INK, 700)
                            + "".join(f'<rect x="{95 + (k % 4) * 380}" y="{110 + n * 36 + (k // 4) * 285}" width="{(270, 240, 255, 180)[n]}" height="12" rx="6" fill="{LINE}"/>' for n in range(4))
                            for k, s in enumerate(names)]),
      g("one", r(60 + 380, 10, 340, 260, "none", CORAL, 12, 10), i("book-open", 700, 180, 76, CORAL)), h=580)
+
+# The ending: the programmer again.
+save("evening", i("moon", 60, 20, 110, MUTED), person(330, 440, 250), easel(560, 110, 400, 270),
+     g("loves", i("heart", 440, 130, 90, CORAL)),
+     g("tomorrow", t(1330, 70, "Tomorrow", 44, BLUE, 700), screen(1150, 110, 360, 240), tag(1225, 375, 210, "with AI")),
+     g("good", tag(500, 510, 600, "Both can be a good place", GREEN, 40)))
+save("goeson", person(800, 430, 220), easel(150, 290, 250, 160), screen(1190, 290, 300, 190),
+     g("new", i("sparkles", 540, 2, 60, INK), t(620, 48, "Next year: something new", 42, INK, 700, "start")),
+     g("trust", bubble(130, 100, 560, 96, BLUE, ["Can I trust AI?"], 620, 42)),
+     g("meaning", bubble(910, 100, 620, 96, CORAL, ["What does AI mean for me?"], 980, 42)),
+     g("change", tag(520, 510, 560, "The answers may change", GREEN, 40)),
+     g("link", t(1590, 570, "github.com/jonkeda/AIPsychology", 26, MUTED, 400, "end")))

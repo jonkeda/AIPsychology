@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # i. Checking is work
 
-Shot i of 29 · [All shots](./030-Storyboard.md) · [Previous: h. How much people hand over](./030h-how-much-people-hand-over.md) · [Next: j. What stands in the way](./030j-what-stands-in-the-way.md)
+Shot i of 30 · [All shots](./030-Storyboard.md) · [Previous: h. How much people hand over](./030h-how-much-people-hand-over.md) · [Next: j. What stands in the way](./030j-what-stands-in-the-way.md)
 
 ![i](./shots/030i-checking-is-work.jpg)
 

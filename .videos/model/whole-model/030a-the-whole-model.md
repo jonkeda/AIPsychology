@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # a. The whole model
 
-Shot a of 29 · [All shots](./030-Storyboard.md) · [Next: b. One person, two answers](./030b-one-person-two-answers.md)
+Shot a of 30 · [All shots](./030-Storyboard.md) · [Next: b. One person, two answers](./030b-one-person-two-answers.md)
 
 ![a](./shots/030a-the-whole-model.jpg)
 

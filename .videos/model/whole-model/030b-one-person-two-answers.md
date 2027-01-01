@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # b. One person, two answers
 
-Shot b of 29 · [All shots](./030-Storyboard.md) · [Previous: a. The whole model](./030a-the-whole-model.md) · [Next: c. The first question](./030c-the-first-question.md)
+Shot b of 30 · [All shots](./030-Storyboard.md) · [Previous: a. The whole model](./030a-the-whole-model.md) · [Next: c. The first question](./030c-the-first-question.md)
 
 ![b](./shots/030b-one-person-two-answers.jpg)
 

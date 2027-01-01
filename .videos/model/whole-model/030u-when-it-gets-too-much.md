@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # u. When it gets too much
 
-Shot u of 29 · [All shots](./030-Storyboard.md) · [Previous: t. Moving between the states](./030t-moving-between-the-states.md) · [Next: v. When it goes on](./030v-when-it-goes-on.md)
+Shot u of 30 · [All shots](./030-Storyboard.md) · [Previous: t. Moving between the states](./030t-moving-between-the-states.md) · [Next: v. When it goes on](./030v-when-it-goes-on.md)
 
 ![u](./shots/030u-when-it-gets-too-much.jpg)
 

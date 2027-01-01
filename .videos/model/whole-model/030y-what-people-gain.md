@@ -1,7 +1,7 @@
 <!-- Written by 'bruinet video shots' from 040.video.md. Do not edit: it is written again, and removed when its part is gone. -->
 # y. What people gain
 
-Shot y of 29 · [All shots](./030-Storyboard.md) · [Previous: x. A good place](./030x-a-good-place.md) · [Next: z. Using the model](./030z-using-the-model.md)
+Shot y of 30 · [All shots](./030-Storyboard.md) · [Previous: x. A good place](./030x-a-good-place.md) · [Next: z. Using the model](./030z-using-the-model.md)
 
 ![y](./shots/030y-what-people-gain.jpg)
 

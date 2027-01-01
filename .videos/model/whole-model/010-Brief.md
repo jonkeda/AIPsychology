@@ -9,7 +9,7 @@
 | Action | pick one activity, and read the page of the state that sounds familiar |
 | Length | 7:30 |
 | Checks | no |
-| Ends on | the whole model on one picture: the two questions, the four things behind them, the eight states and the three signs of a good place |
+| Ends on | the programmer again, between the painting and the code: the same two questions come back next year, and the answers may change |
 | Product | The AI Adaptation Model |
 | App | none: slides only |
 | Voice | gemini:Sulafat |
@@ -24,7 +24,7 @@ People are called "for" or "against" AI, **but** the same programmer lets AI wri
 
 ## The acts
 
-1040 words. It is told along one road, and the programmer of the first video is the example. The voice speaks about "people" and "them".
+1088 words. It is told along one road, and the programmer of the first video is the example. The voice speaks about "people" and "them".
 
 | Act | Time | Points |
 | --- | --- | --- |
@@ -34,7 +34,8 @@ People are called "for" or "against" AI, **but** the same programmer lets AI wri
 | 4. The eight states | 2:14 | a state belongs to one activity, and is not a step on a ladder · all eight, each with a typical sentence and what is going on · the most common moves · Calibrated Use is not the finish |
 | 5. When it gets too much | 0:43 | Overload, a warning sign · Burnout, and a doctor · Displacement and Disengagement |
 | 6. A good place | 0:32 | not simply the most AI · sustainable, freely chosen, worthwhile · what people gain |
-| 7. Using the model | 1:05 | for people themselves · not for judging people · ideas for skills for an AI assistant: two for people themselves, two for managers · in short · the next step |
+| 7. Using the model | 0:56 | for people themselves · not for judging people · ideas for skills for an AI assistant: two for people themselves, two for managers · the page of each state, on GitHub |
+| 8. Back to the programmer | 0:30 | Sunday evening at the easel; tomorrow AI writes the code again · both can be a good place · next year the same two questions, and the answers may change |
 
 ## Must not be said
 
