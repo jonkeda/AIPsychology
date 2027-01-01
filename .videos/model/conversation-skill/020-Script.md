@@ -4,7 +4,7 @@
 | --- | --- |
 | Length | 2:30: 352 words, counted by a script, of about 345 |
 | Voice | calm and warm, as someone explaining it to a friend; never selling |
-| State | draft 1 |
+| State | accepted |
 
 What the skill says comes from [one run with this example](015-Run.md), shortened. The manager and the senior are not real people.
 
