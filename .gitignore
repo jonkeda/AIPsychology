@@ -3,3 +3,4 @@
 **/.videoOutput/**/*.draft.frames/
 !**/.videoOutput/**/*.scenes/
 **/.videoOutput/**/slide.html
+__pycache__/

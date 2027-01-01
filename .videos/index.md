@@ -14,6 +14,6 @@ under a migration's record and Test elsewhere.
 | [The conversation skill](model/conversation-skill/040.video.md) | Model | explainer | `.videos/model/conversation-skill` |
 | [The idea behind the model](model/idea-behind-the-model/040.video.md) | Model | explainer | `.videos/model/idea-behind-the-model` |
 | [The team skill](model/team-skill/010-Brief.md) | Model | explainer | `.videos/model/team-skill`, no script yet |
-| [The whole model](model/whole-model/010-Brief.md) | Model | walkthrough | `.videos/model/whole-model`, no script yet |
+| [The whole model](model/whole-model/040.video.md) | Model | walkthrough | `.videos/model/whole-model` |
 
 5 videos in 1 category.
