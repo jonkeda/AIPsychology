@@ -46,4 +46,7 @@ About 345 words. The manager and the team are the example from beginning to end.
 
 ## Questions
 
-The two questions of [the coaching skill's brief](../coaching-skill/010-Brief.md#questions), about how viewers get the skill and where the conversation comes from, count for this video too. No others are open.
+Both count for all three videos about the skills.
+
+1. **How do viewers get the skill?** The recommendation is to put it in this repository before the video comes out.
+2. **Where does the conversation come from?** The recommendation is to run the skill once with this example, and use what it really says, shortened.
