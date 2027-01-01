@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="300" cy="352.6" r="72.9" fill="var(--slide-foreground)"/><path d="M178.5 601.0 a121.5 135.0 0 0 1 243.0 0 z" fill="var(--slide-foreground)"/>
+<g id="battery"><use href="#icon-battery-low" x="480" y="210" width="200" height="200" color="#d9482b"/></g>
+<g id="name"><rect x="800" y="30" width="780" height="96" rx="20" fill="#d9482b" stroke="#d9482b" stroke-width="0"/><text x="1190" y="97" font-size="54" font-weight="700" text-anchor="middle" fill="#ffffff">Burnout</text></g>
+<g id="doctor"><circle cx="900" cy="330" r="100" fill="#d9482b"/><use href="#icon-stethoscope" x="845.0" y="275.0" width="110.00000000000001" height="110.00000000000001" color="#ffffff"/><text x="1040" y="320.0" font-size="44" font-weight="600" text-anchor="start" fill="var(--slide-foreground)">talk to a doctor, and</text><text x="1040" y="377.2" font-size="44" font-weight="600" text-anchor="start" fill="var(--slide-foreground)">not only to a manager</text></g>
+</svg>
