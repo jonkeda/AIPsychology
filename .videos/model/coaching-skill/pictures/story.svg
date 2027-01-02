@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="160" cy="420" r="100" fill="var(--slide-foreground)"/><text x="160" y="452.0" font-size="90.0" font-weight="700" text-anchor="middle" fill="#ffffff">AI</text>
+<circle cx="1420" cy="285.0" r="67.5" fill="#d9482b"/><path d="M1307.5 515.0 a112.5 125.0 0 0 1 225.0 0 z" fill="#d9482b"/>
+<g id="asks"><path d="M144 226 L170 274 L204 226 Z" fill="var(--slide-foreground)"/><rect x="40" y="110" width="600" height="120" rx="26" fill="var(--slide-foreground)" stroke="var(--slide-foreground)" stroke-width="0"/><text x="340.0" y="184.28" font-size="42" font-weight="600" text-anchor="middle" fill="#ffffff">“Which part do you love?”</text></g>
+<g id="answers"><path d="M1394 166 L1420 214 L1454 166 Z" fill="#d9482b"/><rect x="980" y="50" width="580" height="120" rx="26" fill="#d9482b" stroke="#d9482b" stroke-width="0"/><text x="1270.0" y="125.64" font-size="46" font-weight="600" text-anchor="middle" fill="#ffffff">“Finding the story.”</text></g>
+<g id="story"><circle cx="790" cy="330" r="120" fill="#d9482b"/><use href="#icon-book-open" x="724.0" y="264.0" width="132.0" height="132.0" color="#ffffff"/></g>
+<g id="when"><rect x="570" y="490" width="440" height="64" rx="32" fill="var(--slide-foreground)" stroke="var(--slide-foreground)" stroke-width="0"/><text x="790.0" y="534" font-size="40" font-weight="600" text-anchor="middle" fill="#ffffff">before the summer</text></g>
+</svg>

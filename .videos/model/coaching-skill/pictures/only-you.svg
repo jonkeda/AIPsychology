@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<g id="self"><circle cx="400" cy="260" r="235" fill="none" stroke="#23795f" stroke-width="10"/></g>
+<circle cx="290" cy="250" r="76" fill="var(--slide-foreground)"/><text x="290" y="274.32" font-size="68.4" font-weight="700" text-anchor="middle" fill="#ffffff">AI</text>
+<circle cx="480" cy="193.6" r="59.400000000000006" fill="#d9482b"/><path d="M381.0 396.0 a99.0 110.0 0 0 1 198.0 0 z" fill="#d9482b"/>
+<circle cx="960" cy="212.2" r="51.300000000000004" fill="#a9b0cc"/><path d="M874.5 387.0 a85.5 95.0 0 0 1 171.0 0 z" fill="#a9b0cc"/>
+<circle cx="1210" cy="212.2" r="51.300000000000004" fill="#a9b0cc"/><path d="M1124.5 387.0 a85.5 95.0 0 0 1 171.0 0 z" fill="#a9b0cc"/>
+<circle cx="1460" cy="212.2" r="51.300000000000004" fill="#a9b0cc"/><path d="M1374.5 387.0 a85.5 95.0 0 0 1 171.0 0 z" fill="#a9b0cc"/>
+<g id="colleague"><use href="#icon-wrench" x="880" y="30" width="90" height="90" color="var(--slide-muted)"/><text x="1125" y="90" font-size="40" font-weight="600" text-anchor="middle" fill="var(--slide-muted)">change them</text><path d="M1007.0 77.2 H1243.0" fill="none" stroke="#d9482b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="label"><use href="#icon-tag" x="880" y="430" width="90" height="90" color="var(--slide-muted)"/><text x="1110" y="490" font-size="40" font-weight="600" text-anchor="middle" fill="var(--slide-muted)">label them</text><path d="M1002.0 477.2 H1218.0" fill="none" stroke="#d9482b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

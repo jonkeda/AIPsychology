@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="480" cy="235.0" r="67.5" fill="var(--slide-accent)"/><path d="M367.5 465.0 a112.5 125.0 0 0 1 225.0 0 z" fill="var(--slide-accent)"/>
+<circle cx="1120" cy="235.0" r="67.5" fill="#d9482b"/><path d="M1007.5 465.0 a112.5 125.0 0 0 1 225.0 0 z" fill="#d9482b"/>
+<g id="changes"><rect x="560" y="500" width="480" height="64" rx="32" fill="var(--slide-foreground)" stroke="var(--slide-foreground)" stroke-width="0"/><text x="800.0" y="544" font-size="42" font-weight="600" text-anchor="middle" fill="#ffffff">Nothing changes</text></g>
+<g id="fine"><circle cx="800" cy="300" r="84" fill="#23795f"/><use href="#icon-check" x="753.8" y="253.8" width="92.4" height="92.4" color="#ffffff"/></g>
+<g id="understands"><use href="#icon-lightbulb" x="420" y="0" width="110" height="110" color="var(--slide-accent)"/><text x="550" y="72.0" font-size="40" font-weight="700" text-anchor="start" fill="var(--slide-accent)">understands more</text></g>
+</svg>

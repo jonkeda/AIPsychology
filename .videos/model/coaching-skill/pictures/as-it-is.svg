@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="800" cy="245.0" r="67.5" fill="#d9482b"/><path d="M687.5 475.0 a112.5 125.0 0 0 1 225.0 0 z" fill="#d9482b"/>
+<g id="more"><use href="#icon-arrow-up" x="230" y="90" width="150" height="150" color="var(--slide-muted)"/><text x="305" y="320" font-size="48" font-weight="600" text-anchor="middle" fill="var(--slide-muted)">more AI</text><path d="M207.0 304.64 H403.0" fill="none" stroke="#d9482b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="less"><use href="#icon-arrow-down" x="1220" y="90" width="150" height="150" color="var(--slide-muted)"/><text x="1295" y="320" font-size="48" font-weight="600" text-anchor="middle" fill="var(--slide-muted)">less AI</text><path d="M1202.0 304.64 H1388.0" fill="none" stroke="#d9482b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="leave"><rect x="530" y="500" width="540" height="64" rx="32" fill="#23795f" stroke="#23795f" stroke-width="0"/><text x="800.0" y="544" font-size="44" font-weight="600" text-anchor="middle" fill="#ffffff">“Leave it as it is.”</text></g>
+</svg>

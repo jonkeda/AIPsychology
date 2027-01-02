@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<circle cx="280" cy="190" r="127" fill="none" stroke="#c3c9e2" stroke-width="6"/>
+<circle cx="800" cy="190" r="127" fill="none" stroke="#c3c9e2" stroke-width="6"/>
+<circle cx="1320" cy="190" r="127" fill="none" stroke="#c3c9e2" stroke-width="6"/>
+<g id="state"><circle cx="280" cy="190" r="130" fill="#d9482b"/><use href="#icon-eye-off" x="210" y="120" width="140" height="140" color="#ffffff"/><text x="280" y="390" font-size="44" font-weight="700" text-anchor="middle" fill="var(--slide-foreground)">No state</text><text x="280" y="440" font-size="34" font-weight="400" text-anchor="middle" fill="var(--slide-muted)">for a team member</text></g>
+<g id="no"><circle cx="800" cy="190" r="130" fill="#d9482b"/><use href="#icon-hand" x="730" y="120" width="140" height="140" color="#ffffff"/><text x="800" y="390" font-size="44" font-weight="700" text-anchor="middle" fill="var(--slide-foreground)">No pressure</text><text x="800" y="440" font-size="34" font-weight="400" text-anchor="middle" fill="var(--slide-muted)">on a “no”</text></g>
+<g id="pay"><circle cx="1320" cy="190" r="130" fill="#d9482b"/><use href="#icon-briefcase-business" x="1250" y="120" width="140" height="140" color="#ffffff"/><text x="1320" y="390" font-size="44" font-weight="700" text-anchor="middle" fill="var(--slide-foreground)">No decisions</text><text x="1320" y="440" font-size="34" font-weight="400" text-anchor="middle" fill="var(--slide-muted)">on pay, reviews, dismissal</text></g>
+</svg>
